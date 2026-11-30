@@ -2,6 +2,10 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## v245 · en prueba, v217.13 · estable y Aula 1.8
+- Al encontrar el baúl del pescador aparece un cartel que te felicita por el hallazgo y explica el buceo: dónde están los lugares, cómo zambullirse con el botón 🤿 y para qué sirve la Bitácora de buceo. Tiene un botón para llevarla abierta.
+- El baúl se encuentra más fácil: alcanza con acercarse despacio (antes había que estar casi encima y casi parado).
+
 ## v244 · en prueba, v217.12 · estable y Aula 1.7
 - Celular acostado: los avisos (pistas, el desafío del barro, los carteles grandes y los mensajitos) van arriba de todo, entre el contador y el botón de la derecha, así no tapan la camioneta. Si hay dos a la vez, se ve el más importante.
 - Celular acostado con poca altura (por ejemplo con la barra del navegador): el volante es un poco más chico y ya no se monta sobre el contador.

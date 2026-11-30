@@ -398,3 +398,6 @@ La versión vigente es index.html (lista como app instalable).
 
 ## v244 / v217.12 / Aula 1.7
 - @media landscape max-height:520px al final del style: #trail,#mudBan,#announce,#zoneBan top safe+6px, left calc(50% + 110px), max-width calc(100vw - 400px) (centrados en el hueco entre #tally y el botón de la derecha); #toasts top safe+60px mismo hueco; #trail envuelve texto y 16px; #mudBan/#announce oculta #trail (y #announce oculta #mudBan) con :has. #wheel 124px bottom safe+96 (la regla vieja quedaba pisada por la base de 150px); con max-height:330px, 108px bottom safe+90. Globito .nbTip en apaisado bajo: top = borde del tally + 10.
+
+## v245 / v217.13 / Aula 1.8
+- Baúl: radio 9→12 m, velocidad <3→<6, y no dispara durante INTRO ni con el libro abierto. El toast + announce diferido se reemplaza por findCard() (#introD.find, mismo estilo que el diario) con botones «Llevar la Bitácora abierta» (SAVE.openNb='buceo') y «Seguir». #introD con overflow-y y versión compacta en apaisado bajo; #trail oculto mientras hay #introD.
