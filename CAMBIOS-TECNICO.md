@@ -389,3 +389,6 @@ La versión vigente es index.html (lista como app instalable).
 - CSS body:has(#zoneBan.show) #trail{opacity:0}. En prueba y estable.
 - Solo prueba: introDiary() (#introD, página de diario) para jugador nuevo (sin SAVE.introD y sin SAVE.found); guarda SAVE.introD. Flag global INTRO frena updateZone() hasta que termina introNotebook (globito 6,5 s). Sin jugador nuevo, sigue el toast de foto y la libreta voladora como en v241.
 - Aula 1.5 = est.html v217.10 con etiqueta «v217.10 · Aula 1.5» (caché aula-1.5-v217.10).
+
+## v243
+- #introD .idp sin el repeating-linear-gradient de renglones.

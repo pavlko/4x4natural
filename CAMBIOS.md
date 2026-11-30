@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## v243 · en prueba
+- La página del diario del arranque va sin renglones, que no coincidían con el texto.
+
 ## v242 · en prueba, v217.10 · estable y Aula 1.5
 - La ✕ para cerrar la libreta de arriba ya no abre el menú de cuadernos.
 - Mientras se ve el nombre de la zona, se esconde la pista de abajo para que no se encimen.
