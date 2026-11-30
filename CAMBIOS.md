@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## v217.11 · estable y Aula 1.6
+- Llega el arranque nuevo: el jugador nuevo empieza con la página del diario y la Libreta de fauna sale volando de la camioneta y queda abierta, con un globito que explica las pistas. Reemplaza los dos avisos de antes.
+
 ## v243 · en prueba
 - La página del diario del arranque va sin renglones, que no coincidían con el texto.
 

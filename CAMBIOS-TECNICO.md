@@ -392,3 +392,6 @@ La versión vigente es index.html (lista como app instalable).
 
 ## v243
 - #introD .idp sin el repeating-linear-gradient de renglones.
+
+## v217.11 / Aula 1.6
+- Portado de prueba v243: introDiary, introNotebook, flag INTRO, CSS #introD/.nbFly/.nbTip, #tally.bump. El estable no tiene #zoneBan ni updateZone, así que no hay que frenar el cartel de zona. Aula 1.6 = est.html v217.11 (caché aula-1.6-v217.11).
