@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## v240 · en prueba, v217.8 · estable y Aula 1.3
+- La ayuda del juego explica bien el doble toque: cambia la cámara entre atrás y libre, y en modo foto saca la foto.
+
 ## Aula 1.2 (v217.7 · Aula 1.2)
 - La edición para el aula queda igual al juego estable de ahora. No incluye nada del territorio nuevo de la versión de prueba (costa, punta, buceo de mar). Suma:
   - el botón de cámara 🔄 Atrás / Libre, con doble toque de ida y vuelta;
