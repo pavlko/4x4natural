@@ -395,3 +395,6 @@ La versión vigente es index.html (lista como app instalable).
 
 ## v217.11 / Aula 1.6
 - Portado de prueba v243: introDiary, introNotebook, flag INTRO, CSS #introD/.nbFly/.nbTip, #tally.bump. El estable no tiene #zoneBan ni updateZone, así que no hay que frenar el cartel de zona. Aula 1.6 = est.html v217.11 (caché aula-1.6-v217.11).
+
+## v244 / v217.12 / Aula 1.7
+- @media landscape max-height:520px al final del style: #trail,#mudBan,#announce,#zoneBan top safe+6px, left calc(50% + 110px), max-width calc(100vw - 400px) (centrados en el hueco entre #tally y el botón de la derecha); #toasts top safe+60px mismo hueco; #trail envuelve texto y 16px; #mudBan/#announce oculta #trail (y #announce oculta #mudBan) con :has. #wheel 124px bottom safe+96 (la regla vieja quedaba pisada por la base de 150px); con max-height:330px, 108px bottom safe+90. Globito .nbTip en apaisado bajo: top = borde del tally + 10.

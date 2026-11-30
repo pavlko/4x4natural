@@ -2,6 +2,10 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## v244 · en prueba, v217.12 · estable y Aula 1.7
+- Celular acostado: los avisos (pistas, el desafío del barro, los carteles grandes y los mensajitos) van arriba de todo, entre el contador y el botón de la derecha, así no tapan la camioneta. Si hay dos a la vez, se ve el más importante.
+- Celular acostado con poca altura (por ejemplo con la barra del navegador): el volante es un poco más chico y ya no se monta sobre el contador.
+
 ## v217.11 · estable y Aula 1.6
 - Llega el arranque nuevo: el jugador nuevo empieza con la página del diario y la Libreta de fauna sale volando de la camioneta y queda abierta, con un globito que explica las pistas. Reemplaza los dos avisos de antes.
 
