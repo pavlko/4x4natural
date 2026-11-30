@@ -379,3 +379,7 @@ La versión vigente es index.html (lista como app instalable).
 
 ## Aula 1.2
 - Fuente: est.html v217.7 con la etiqueta «v217.7 · Aula 1.2» (versiones/aula-1.2.html); caché del sw aula-1.2-v217.7.
+
+## v241 / v217.9 / Aula 1.4
+- #camMode en vertical (≤700px): right 12px, bottom safe+203px (entre #resetBtn y #tU); en apaisado bajo: left 178px, bottom safe+76px. En prueba y estable; Aula 1.4 = est.html v217.9 con etiqueta «v217.9 · Aula 1.4» (caché aula-1.4-v217.9).
+- Solo prueba: introNotebook() reemplaza el toast de la libreta y el announce «Llevá abierta la Libreta de fauna». Primera vez (sin SAVE.openNb ni SAVE.nbTip0): espera a que no haya #announce/#zoneBan visibles ni libro abierto (hasta 14 s), proyecta un punto de la mesa de BED a pantalla, anima .nbFly (libro CSS) hasta #tally, pone SAVE.openNb='campo', nbTally(), updateBed(), bump en #tally y globito .nbTip (top ≥150 px, se va a los 7,5 s o al tocarlo).

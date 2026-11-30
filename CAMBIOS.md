@@ -2,6 +2,10 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## v241 · en prueba, v217.9 · estable y Aula 1.4
+- El botón 🔄 Atrás / Libre en el celular pasa abajo del ↺ y arriba del acelerador: ya no tapa los carteles de arriba.
+- En prueba: al arrancar por primera vez, la Libreta de fauna sale volando de la caja de la camioneta y queda abierta arriba, con un globito que explica que da pistas. Reemplaza los dos avisos de antes.
+
 ## v240 · en prueba, v217.8 · estable y Aula 1.3
 - La ayuda del juego explica bien el doble toque: cambia la cámara entre atrás y libre, y en modo foto saca la foto.
 
