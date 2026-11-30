@@ -2,6 +2,11 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## v242 · en prueba, v217.10 · estable y Aula 1.5
+- La ✕ para cerrar la libreta de arriba ya no abre el menú de cuadernos.
+- Mientras se ve el nombre de la zona, se esconde la pista de abajo para que no se encimen.
+- En prueba: el jugador nuevo arranca con una página del diario (qué vino a hacer y qué es la Libreta de fauna); al tocar «¡A buscar bichos!» la libreta sale de la camioneta y después aparece el nombre de la zona.
+
 ## v241 · en prueba, v217.9 · estable y Aula 1.4
 - El botón 🔄 Atrás / Libre en el celular pasa abajo del ↺ y arriba del acelerador: ya no tapa los carteles de arriba.
 - En prueba: al arrancar por primera vez, la Libreta de fauna sale volando de la caja de la camioneta y queda abierta arriba, con un globito que explica que da pistas. Reemplaza los dos avisos de antes.

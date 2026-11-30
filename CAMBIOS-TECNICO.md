@@ -383,3 +383,9 @@ La versión vigente es index.html (lista como app instalable).
 ## v241 / v217.9 / Aula 1.4
 - #camMode en vertical (≤700px): right 12px, bottom safe+203px (entre #resetBtn y #tU); en apaisado bajo: left 178px, bottom safe+76px. En prueba y estable; Aula 1.4 = est.html v217.9 con etiqueta «v217.9 · Aula 1.4» (caché aula-1.4-v217.9).
 - Solo prueba: introNotebook() reemplaza el toast de la libreta y el announce «Llevá abierta la Libreta de fauna». Primera vez (sin SAVE.openNb ni SAVE.nbTip0): espera a que no haya #announce/#zoneBan visibles ni libro abierto (hasta 14 s), proyecta un punto de la mesa de BED a pantalla, anima .nbFly (libro CSS) hasta #tally, pone SAVE.openNb='campo', nbTally(), updateBed(), bump en #tally y globito .nbTip (top ≥150 px, se va a los 7,5 s o al tocarlo).
+
+## v242 / v217.10 / Aula 1.5
+- #tally pointerdown ignora toques en #tallyX (antes la ✕ cerraba y además abría el libro por el toque simple). En prueba y estable.
+- CSS body:has(#zoneBan.show) #trail{opacity:0}. En prueba y estable.
+- Solo prueba: introDiary() (#introD, página de diario) para jugador nuevo (sin SAVE.introD y sin SAVE.found); guarda SAVE.introD. Flag global INTRO frena updateZone() hasta que termina introNotebook (globito 6,5 s). Sin jugador nuevo, sigue el toast de foto y la libreta voladora como en v241.
+- Aula 1.5 = est.html v217.10 con etiqueta «v217.10 · Aula 1.5» (caché aula-1.5-v217.10).
