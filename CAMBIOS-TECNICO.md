@@ -401,3 +401,7 @@ La versión vigente es index.html (lista como app instalable).
 
 ## v245 / v217.13 / Aula 1.8
 - Baúl: radio 9→12 m, velocidad <3→<6, y no dispara durante INTRO ni con el libro abierto. El toast + announce diferido se reemplaza por findCard() (#introD.find, mismo estilo que el diario) con botones «Llevar la Bitácora abierta» (SAVE.openNb='buceo') y «Seguir». #introD con overflow-y y versión compacta en apaisado bajo; #trail oculto mientras hay #introD.
+
+## v246 / v217.14 / Aula 1.9
+- SPECIES cuervo: name 'Cuervo de cabeza roja' → 'Buitre de cabeza colorada', more reescrito. El id sigue siendo 'cuervo' (saves, EBIRD turvul, tablas de tamaño/sonido sin cambios).
+- Aula: <sup>beta</sup> → <sup>aula</sup> en el h1 de portada (sed al generar aula_src.html).

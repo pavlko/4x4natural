@@ -2,6 +2,10 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## v246 · en prueba, v217.14 · estable y Aula 1.9
+- El “cuervo” ahora se llama por su nombre: Buitre de cabeza colorada (Cathartes aura). Su ficha aclara que mucha gente le dice cuervo, pero es un buitre. Lo que ya tenías fotografiado se mantiene.
+- En la versión Aula, el título dice “aula” en vez de “beta”.
+
 ## v245 · en prueba, v217.13 · estable y Aula 1.8
 - Al encontrar el baúl del pescador aparece un cartel que te felicita por el hallazgo y explica el buceo: dónde están los lugares, cómo zambullirse con el botón 🤿 y para qué sirve la Bitácora de buceo. Tiene un botón para llevarla abierta.
 - El baúl se encuentra más fácil: alcanza con acercarse despacio (antes había que estar casi encima y casi parado).
