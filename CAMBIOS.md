@@ -2,6 +2,10 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## v247 · en prueba, v217.15 · estable y Aula 1.10
+- En la Galería, los Bichos están ordenados por tipo, como en el Herbario: Aves, Mamíferos, Reptiles, Anfibios e Invertebrados.
+- La versión de prueba dice “prueba” en el título en vez de “beta”.
+
 ## v246 · en prueba, v217.14 · estable y Aula 1.9
 - El “cuervo” ahora se llama por su nombre: Buitre de cabeza colorada (Cathartes aura). Su ficha aclara que mucha gente le dice cuervo, pero es un buitre. Lo que ya tenías fotografiado se mantiene.
 - En la versión Aula, el título dice “aula” en vez de “beta”.

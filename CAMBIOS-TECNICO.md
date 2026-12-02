@@ -405,3 +405,7 @@ La versión vigente es index.html (lista como app instalable).
 ## v246 / v217.14 / Aula 1.9
 - SPECIES cuervo: name 'Cuervo de cabeza roja' → 'Buitre de cabeza colorada', more reescrito. El id sigue siendo 'cuervo' (saves, EBIRD turvul, tablas de tamaño/sonido sin cambios).
 - Aula: <sup>beta</sup> → <sup>aula</sup> en el h1 de portada (sed al generar aula_src.html).
+
+## v247 / v217.15 / Aula 1.10
+- galItems: los bichos llevan grp (sp.grp). openGallery crea de entrada los subgrupos .gsub + .ggrid[data-sub] en orden fijo (Aves, Mamíferos, Reptiles, Anfibios, Invertebrados) y cada tarjeta va al suyo. CSS .ggrid>.ggrid{grid-column:1/-1} para que el subgrupo ocupe todo el ancho.
+- Prueba: <sup>beta</sup> → <sup>prueba</sup> en la portada.
