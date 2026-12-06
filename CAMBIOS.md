@@ -2,6 +2,11 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## v248 · en prueba, v217.16 · estable y Aula 1.11
+- Las pistas muestran de qué libreta vienen: llevan una marquita del color de la libreta abierta, y el libro de arriba da un saltito cuando llega una pista nueva.
+- Después de las primeras pistas aparece una sola vez un globito: «Esta pista te la dio tu Libreta de fauna… podés llevar abierta otra libreta». Así se descubre que se pueden cambiar.
+- En celulares lentos el juego se aliviana más: hay un escalón nuevo con menos resolución, menos pasto y los bichos lejanos se dibujan más cerca. Si después anda holgado, vuelve a subir la calidad solo. Y se acuerda del escalón para la próxima vez, así arranca liviano desde el principio.
+
 ## v247 · en prueba, v217.15 · estable y Aula 1.10
 - En la Galería, los Bichos están ordenados por tipo, como en el Herbario: Aves, Mamíferos, Reptiles, Anfibios e Invertebrados.
 - La versión de prueba dice “prueba” en el título en vez de “beta”.

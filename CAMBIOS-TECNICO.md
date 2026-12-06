@@ -409,3 +409,7 @@ La versión vigente es index.html (lista como app instalable).
 ## v247 / v217.15 / Aula 1.10
 - galItems: los bichos llevan grp (sp.grp). openGallery crea de entrada los subgrupos .gsub + .ggrid[data-sub] en orden fijo (Aves, Mamíferos, Reptiles, Anfibios, Invertebrados) y cada tarjeta va al suyo. CSS .ggrid>.ggrid{grid-column:1/-1} para que el subgrupo ocupe todo el ancho.
 - Prueba: <sup>beta</sup> → <sup>prueba</sup> en la portada.
+
+## v248 / v217.16 / Aula 1.11
+- updateTrail → updateTrail0 + trailNb(): #trail.nbc con --tc del NBK abierto (borde izq. 5px + ::before librito). Pista nueva (clave nb + texto hasta la primera coma, máx. 1 cada 4 s) → #tally.bump y SAVE.hintN++. Con hintN≥3, una vez (SAVE.nbTip2), nbTip2(): globito .nbTip debajo del #trail.
+- Rendimiento: applyPerf(l) idempotente con tabla PERF [pixelRatio, sombra, LODK, pasto] para 5 niveles (0–4); nivel 4 nuevo: base×.55, LODK .45, pasto ×.3; sombras apagadas desde 3. Pasto vuelve a su cuenta original (userData.gc0). Baja si fps<34 en 5 s; sube un nivel si fps≥55 durante 30 s; si vuelve a caer antes de 25 s de haber subido, no sube más en la sesión. Ventanas >8 s (pestaña en segundo plano) se descartan. El nivel se guarda en localStorage sg_perf y se aplica al arrancar. trackOnce lento4.
