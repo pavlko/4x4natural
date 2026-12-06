@@ -2,6 +2,12 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## Nuevos nombres: sierra.234 · uy.249 · sierra.aula.234
+- Las tres versiones ahora tienen nombre. **sierra** es el juego principal en las sierras del este (antes v217.17). **uy** es el camino hacia todo Uruguay, empezando por la costa (antes «prueba», v249). **sierra.aula** es la edición para escuelas, con el mismo número que sierra (antes Aula 1.12).
+- El número de cada una cuenta sus versiones desde la v217, donde se separaron: sierra 217 + 17 = 234.
+- En la portada dice «Safari Gaucho sierra», «Safari Gaucho uy» o «Safari Gaucho aula».
+- Los links no cambian.
+
 ## v249 · en prueba, v217.17 · estable y Aula 1.12
 - Abajo a la derecha, arriba del número de versión, unas rayitas chiquitas muestran la calidad gráfica actual (de 1 a 5) y una A cuando es automática. En modo desarrollo se pueden tocar para fijar la calidad o volver a Auto.
 - El botón de la cámara ahora dice 🎥 Seguir / 🎥 Libre (antes «🔄 Atrás», que parecía deshacer o salir).

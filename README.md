@@ -54,12 +54,12 @@ Idea, diseño y dirección: Pablo Bounous (Insight Reality). Programado conversa
 Código bajo licencia MIT (ver `LICENSE`). Si publicás tu propia versión, te pedimos que le pongas otro nombre y que menciones de dónde salió.
 
 
-## Edición aula
+## Versiones
 
-Para escuelas: **https://pavlko.github.io/4x4natural/aula/**  
-Es una versión fija del juego (Aula 1.0), sin aportes, sin contacto por WhatsApp, sin modo colaborador y sin los cuadernos en preparación. Guarda la partida aparte y sus estadísticas se cuentan aparte (rutas `/aula/`). Se actualiza solo cuando se decide pasar una versión nueva al aula.
+Hay tres líneas del juego. Cada una cuenta sus versiones desde la v217, donde se separaron.
 
+- **sierra**: el juego principal, en las sierras y humedales del este. **https://pavlko.github.io/4x4natural/**
+- **sierra.aula**: la edición para escuelas, armada desde sierra, con el mismo número. Va sin aportes, sin contacto por WhatsApp, sin modo colaborador y sin los cuadernos en preparación. Guarda la partida aparte y sus estadísticas se cuentan aparte (rutas `/aula/`). **https://pavlko.github.io/4x4natural/aula/**
+- **uy**: el camino hacia un mapa con los ambientes de todo Uruguay, empezando por la costa. Tiene su propio guardado. **https://pavlko.github.io/4x4natural/prueba/**
 
-## Versión de prueba
-
-Los cambios nuevos se prueban primero en **https://pavlko.github.io/4x4natural/prueba/**, con su propio guardado. El juego de siempre sigue estable hasta que se pasa una versión probada.
+Más adelante habrá también un **uy.aula**.
