@@ -2,6 +2,12 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## v249 · en prueba, v217.17 · estable y Aula 1.12
+- Abajo a la derecha, arriba del número de versión, unas rayitas chiquitas muestran la calidad gráfica actual (de 1 a 5) y una A cuando es automática. En modo desarrollo se pueden tocar para fijar la calidad o volver a Auto.
+- El botón de la cámara ahora dice 🎥 Seguir / 🎥 Libre (antes «🔄 Atrás», que parecía deshacer o salir).
+- Al bucear se abre sola la Bitácora de buceo y da pistas de lo que nada cerca: «Algo que no conocés nada muy cerca, a la izquierda» o «Por acá nada: …». Al salir vuelve la libreta que tenías.
+- Se sacó el link especial de plantas: para opinar están Colaborar y la Galería.
+
 ## v248 · en prueba, v217.16 · estable y Aula 1.11
 - Las pistas muestran de qué libreta vienen: llevan una marquita del color de la libreta abierta, y el libro de arriba da un saltito cuando llega una pista nueva.
 - Después de las primeras pistas aparece una sola vez un globito: «Esta pista te la dio tu Libreta de fauna… podés llevar abierta otra libreta». Así se descubre que se pueden cambiar.

@@ -413,3 +413,9 @@ La versión vigente es index.html (lista como app instalable).
 ## v248 / v217.16 / Aula 1.11
 - updateTrail → updateTrail0 + trailNb(): #trail.nbc con --tc del NBK abierto (borde izq. 5px + ::before librito). Pista nueva (clave nb + texto hasta la primera coma, máx. 1 cada 4 s) → #tally.bump y SAVE.hintN++. Con hintN≥3, una vez (SAVE.nbTip2), nbTip2(): globito .nbTip debajo del #trail.
 - Rendimiento: applyPerf(l) idempotente con tabla PERF [pixelRatio, sombra, LODK, pasto] para 5 niveles (0–4); nivel 4 nuevo: base×.55, LODK .45, pasto ×.3; sombras apagadas desde 3. Pasto vuelve a su cuenta original (userData.gc0). Baja si fps<34 en 5 s; sube un nivel si fps≥55 durante 30 s; si vuelve a caer antes de 25 s de haber subido, no sube más en la sesión. Ventanas >8 s (pestaña en segundo plano) se descartan. El nivel se guarda en localStorage sg_perf y se aplica al arrancar. trackOnce lento4.
+
+## v249 / v217.17 / Aula 1.12
+- #qHud (después de #verHud): 5 barritas (5−perfLvl encendidas) + «A» si es automático; qHud() se llama desde applyPerf y devBanner. Con SAVE.dev o COLAB() tiene pointer-events y qCycle(): Auto → fija 0…4 → Auto, guardado en localStorage sg_perfm; con calidad fija perfCheck no cambia nada.
+- #camMode: «🎥 Seguir» / «🎥 Libre»; toast y ayuda actualizados.
+- Buceo: updateTrail0 llama a diveTrail() si DIVE.on y openNb()==='buceo' (UW.ents con fish/spec; nuevo <35 m, «muy cerca» <16 m; conocido <12 m, salvo cardúmenes que siguen al buzo, con e.G). Dirección relativa a camera.getWorldDirection, más arriba/abajo si |dy|>2. startDive: nbTally + bump + toastOnce bitbuceo; endDive: nbTally. body.cave #trail abajo (bottom safe+150) para no tapar el aire.
+- Fuera el manejo de ?plantas (abrir galería en modo votación y track pagina/plantas). El código de votación queda sin uso.
