@@ -24,7 +24,7 @@ Hoy tiene:
 - 🏅 Hallazgos, logros y desafíos: ganarle una carrera al ñandú, cruzar el barrial.
 
 En preparación:
-- 🌿 Botánica: 44 plantas (13 árboles, 2 palmeras, 5 arbustos, 4 helechos, 12 hierbas y flores, 3 enredaderas y epífitas, 3 acuáticas, 1 musgo y 1 hongo). Podés ayudar a crear el contenido acá: https://pavlko.github.io/4x4natural/?plantas
+- 🌿 Botánica: 44 plantas (13 árboles, 2 palmeras, 5 arbustos, 4 helechos, 12 hierbas y flores, 3 enredaderas y epífitas, 3 acuáticas, 1 musgo y 1 hongo). Podés ayudar a crear el contenido desde «Quiero colaborar» → Galería: en cada planta podés sugerir correcciones ✍️.
 - 🏺 Arqueología: pinturas rupestres, cerámicas, zoolitos
 - 🦴 Paleontología: gliptodonte y la megafauna que vivió acá
 
@@ -33,4 +33,4 @@ Lo hice con ayuda de inteligencia artificial: para crear tu propia versión no h
 
 ---
 
-Ver también: [mensaje para invitar a jugar](#) (el que se publicó en Facebook e Instagram) y las [novedades](CAMBIOS.md).
+Ver también: [mensaje para invitar a jugar](JUGAR-MENSAJE.md) (el que se publicó en Facebook e Instagram), [mensaje para escuelas](AULA-MENSAJE.md) y las [novedades](CAMBIOS.md).

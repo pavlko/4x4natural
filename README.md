@@ -29,7 +29,7 @@ Las versiones en desarrollo, para probar lo nuevo y opinar:
 
 En cualquiera de las dos: ⓘ → **Quiero colaborar**. Desbloquea todo para revisar, muestra la galería con modelos y fotos reales, y permite sugerir correcciones desde cada ficha.
 - Contacto: insightrealitycontact@gmail.com
-- Textos para compartir: [invitar a jugar](JUGAR-MENSAJE.md) · [invitar a colaborar](COLABORAR-MENSAJE.md)
+- Textos para compartir: [invitar a jugar](JUGAR-MENSAJE.md) · [para escuelas](AULA-MENSAJE.md) · [invitar a colaborar](COLABORAR-MENSAJE.md)
 
 ## Apoyar el proyecto
 Safari Gaucho es gratis y sin publicidad, y lo va a seguir siendo. Si querés ayudar a que siga creciendo: 💚 [Aportar con Mercado Pago](https://link.mercadopago.com.uy/insightreality) (monto libre).
