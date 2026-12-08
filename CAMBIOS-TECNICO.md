@@ -434,3 +434,6 @@ La versión vigente es index.html (lista como app instalable).
 
 ## sierra.237 / uy.252 / sierra.aula.237
 - MCUR (espumas del pozo, MPOOL): se creaban visibles en (0,0,0), que cae sobre el arroyo, y updateMCur solo corre a <120 m del pozo. Ahora nacen invisibles y se ubican con updateMCur(0) al crearse.
+
+## sierra.238 / uy.253 / sierra.aula.238
+- GAME_URL sale del og:url de cada edición (ya correcto por build: /, /prueba/, /aula/); GAME_URL_S sin protocolo ni barra final para el pie de las imágenes. #goShare usa GAME_URL. Ya no queda ningún link fijo al juego en el código.

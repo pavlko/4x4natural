@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.238 · uy.253 · sierra.aula.238
+- Compartir lleva siempre a la misma versión que estás jugando: desde el aula, al link del aula; desde uy, al de uy. Lo mismo la dirección que aparece al pie de las fotos compartidas.
+
 ## sierra.237 · uy.252 · sierra.aula.237
 - Arreglado: una «tabla» blanca flotaba en el arroyo cerca del paso. Eran las espumitas de la corriente del pozo de la cascada, que quedaban apiladas en el centro del mapa hasta que te acercabas al pozo.
 
