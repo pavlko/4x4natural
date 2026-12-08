@@ -2,7 +2,7 @@
 
 <p align="center">
   <img src="capturas/cascada-camioneta.jpg" width="200" alt="La camioneta frente a la cascada">
-  <img src="capturas/sacando-foto.jpg" width="200" alt="Sacando una foto a un cuervo de cabeza roja">
+  <img src="capturas/sacando-foto.jpg" width="200" alt="Sacando una foto a un buitre de cabeza colorada">
   <img src="capturas/carrera-nandu.jpg" width="200" alt="La carrera con el ñandú">
   <img src="capturas/buceando.jpg" width="200" alt="Buceando entre mojarras">
 </p>
@@ -18,11 +18,16 @@ Manejá una 4x4 eléctrica por la sierra y el humedal del este de Uruguay y foto
 
 Pensado para chicos de 7 a 12 años: naturaleza uruguaya, un cuaderno de campo con información real y un toque indígena.
 
-**Jugar:** https://pavlko.github.io/4x4natural/
+**Jugar:** https://pavlko.github.io/4x4natural/aula/
+
+Es la edición estable, pensada también para escuelas: sin aportes, sin contacto por WhatsApp y sin partes en preparación. Se puede instalar como app.
 
 ## Para colaborar
-- En el juego: ⓘ → **Quiero colaborar** (desbloquea todo para revisar, muestra la galería con modelos y fotos reales, y permite sugerir correcciones desde cada ficha).
-- Para opinar sobre las plantas (para integrar al juego proximamente): https://pavlko.github.io/4x4natural/?plantas
+Las versiones en desarrollo, para probar lo nuevo y opinar:
+- **sierra**: la versión beta, en las sierras y humedales del este, con lo último antes de pasar al aula. https://pavlko.github.io/4x4natural/
+- **uy**: el camino hacia un mapa con los ambientes de todo Uruguay, empezando por la costa. https://pavlko.github.io/4x4natural/prueba/
+
+En cualquiera de las dos: ⓘ → **Quiero colaborar**. Desbloquea todo para revisar, muestra la galería con modelos y fotos reales, y permite sugerir correcciones desde cada ficha.
 - Contacto: insightrealitycontact@gmail.com
 - Textos para compartir: [invitar a jugar](JUGAR-MENSAJE.md) · [invitar a colaborar](COLABORAR-MENSAJE.md)
 
@@ -55,11 +60,7 @@ Código bajo licencia MIT (ver `LICENSE`). Si publicás tu propia versión, te p
 
 
 ## Versiones
-
 Hay tres líneas del juego. Cada una cuenta sus versiones desde la v217, donde se separaron.
-
-- **sierra**: el juego principal, en las sierras y humedales del este. **https://pavlko.github.io/4x4natural/**
-- **sierra.aula**: la edición para escuelas, armada desde sierra, con el mismo número. Va sin aportes, sin contacto por WhatsApp, sin modo colaborador y sin los cuadernos en preparación. Guarda la partida aparte y sus estadísticas se cuentan aparte (rutas `/aula/`). **https://pavlko.github.io/4x4natural/aula/**
-- **uy**: el camino hacia un mapa con los ambientes de todo Uruguay, empezando por la costa. Tiene su propio guardado. **https://pavlko.github.io/4x4natural/prueba/**
-
-Más adelante habrá también un **uy.aula**.
+- **sierra.aula**: la edición para jugar y para escuelas, armada desde sierra y con su mismo número. Guarda la partida aparte y sus estadísticas se cuentan aparte (rutas `/aula/`).
+- **sierra**: la beta de sierra.
+- **uy**: la línea de todo Uruguay, con su propio guardado. Más adelante tendrá también su **uy.aula**.
