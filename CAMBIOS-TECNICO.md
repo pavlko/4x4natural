@@ -428,3 +428,6 @@ La versión vigente es index.html (lista como app instalable).
 ## sierra.235 / uy.250 / sierra.aula.235
 - stuckCheck(dt) dentro de updateCar: car.tin (acelerador) y car.blkT (último frame con blocked). Activo solo manejando (sin caminar, bucear, foto, cuaderno, mapa, intro ni cueva). Si en la ventana avanzó >1,5 m, se reinicia y se oculta la tarjeta. A los 5 s: 'hit' si hubo blocked en los últimos 1,5 s, '4l' si no, o directo 'reset' si car.low. A los 15 s: 'reset'. #stuckCard (tarjeta papel, se cierra tocándola); #gear.pulse / #resetBtn.pulse. Teclas solo si no es pointer:coarse. track ayuda/4l y ayuda/destrabar. resetCar() envuelve resetCarX() y llama a stuckReset().
 - Agua honda: el bloqueo 'deep' solo aplica si el destino es más hondo que donde está la camioneta (hn<h0-.02), para que nunca quede encerrada en el cauce.
+
+## sierra.236 / uy.251 / sierra.aula.236
+- Bloqueo 'deep': hn<-1.35 && (h0>=-1.35 || hn<h0-.005). Desde fuera del agua honda nunca se entra (antes, con hn<h0-.02, los pasos chicos de cada frame se colaban y se podía cruzar por el fondo); desde adentro solo se puede ir a igual o menor hondura.

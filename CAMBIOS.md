@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.236 · uy.251 · sierra.aula.236
+- Arreglado: con el cambio anterior se podía cruzar el arroyo por el fondo con la camioneta. Ahora la parte honda vuelve a ser infranqueable, y si la camioneta llegara a quedar adentro, igual puede salir hacia la orilla.
+
 ## sierra.235 · uy.250 · sierra.aula.235
 - Si la camioneta se traba (acelerás 5 segundos y casi no avanza), aparece una tarjeta que explica 4H y 4L: 4L tiene más fuerza para el barro, el agua y las subidas. El indicador 4H/4L late para que se vea dónde tocar.
 - Si lo que te frena es un árbol, una roca o una pared, la tarjeta dice «Por acá no se pasa: andá marcha atrás y buscá otro camino».
