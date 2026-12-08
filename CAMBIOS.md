@@ -2,6 +2,12 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.235 · uy.250 · sierra.aula.235
+- Si la camioneta se traba (acelerás 5 segundos y casi no avanza), aparece una tarjeta que explica 4H y 4L: 4L tiene más fuerza para el barro, el agua y las subidas. El indicador 4H/4L late para que se vea dónde tocar.
+- Si lo que te frena es un árbol, una roca o una pared, la tarjeta dice «Por acá no se pasa: andá marcha atrás y buscá otro camino».
+- Si 10 segundos después seguís sin moverte (o ya estabas en 4L), te muestra el botón ↺ Destrabar, también latiendo. En la compu dice además qué tecla usar (Q o R).
+- Arreglado: la camioneta podía quedar atrapada en la parte honda del arroyo sin poder moverse para ningún lado. Ahora siempre puede salir hacia lo menos hondo.
+
 ## Nuevos nombres: sierra.234 · uy.249 · sierra.aula.234
 - Las tres versiones ahora tienen nombre. **sierra** es el juego principal en las sierras del este (antes v217.17). **uy** es el camino hacia todo Uruguay, empezando por la costa (antes «prueba», v249). **sierra.aula** es la edición para escuelas, con el mismo número que sierra (antes Aula 1.12).
 - El número de cada una cuenta sus versiones desde la v217, donde se separaron: sierra 217 + 17 = 234.

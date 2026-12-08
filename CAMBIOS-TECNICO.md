@@ -424,3 +424,7 @@ La versión vigente es index.html (lista como app instalable).
 - data-ver: sierra.234 (ex v217.17), uy.249 (ex v249), sierra.aula.234 (ex v217.17 · Aula 1.12). <sup> de la portada: sierra / uy / aula. version.json y cachés del sw con los nombres nuevos; versiones/<nombre>.html.
 - prueba: manifest «Safari Gaucho · uy» / «Safari uy», apple-mobile-web-app-title «Safari Gaucho uy». Rutas y claves de guardado sin cambios (/prueba/, prueba_natural4x4_v1).
 - Para cada versión nueva: sierra.N+1, sierra.aula.N+1 (si sale junto con sierra), uy.M+1.
+
+## sierra.235 / uy.250 / sierra.aula.235
+- stuckCheck(dt) dentro de updateCar: car.tin (acelerador) y car.blkT (último frame con blocked). Activo solo manejando (sin caminar, bucear, foto, cuaderno, mapa, intro ni cueva). Si en la ventana avanzó >1,5 m, se reinicia y se oculta la tarjeta. A los 5 s: 'hit' si hubo blocked en los últimos 1,5 s, '4l' si no, o directo 'reset' si car.low. A los 15 s: 'reset'. #stuckCard (tarjeta papel, se cierra tocándola); #gear.pulse / #resetBtn.pulse. Teclas solo si no es pointer:coarse. track ayuda/4l y ayuda/destrabar. resetCar() envuelve resetCarX() y llama a stuckReset().
+- Agua honda: el bloqueo 'deep' solo aplica si el destino es más hondo que donde está la camioneta (hn<h0-.02), para que nunca quede encerrada en el cauce.
