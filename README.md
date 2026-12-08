@@ -22,6 +22,12 @@ Pensado para chicos de 7 a 12 años: naturaleza uruguaya, un cuaderno de campo c
 
 Es la edición estable, pensada también para escuelas: sin aportes, sin contacto por WhatsApp y sin partes en preparación. Se puede instalar como app.
 
+## Versiones
+Hay tres líneas del juego. Cada una cuenta sus versiones desde la v217, donde se separaron.
+- **sierra.aula**: la edición para jugar y para escuelas, armada desde sierra y con su mismo número. Guarda la partida aparte y sus estadísticas se cuentan aparte (rutas `/aula/`).
+- **sierra**: la beta de sierra.
+- **uy**: la línea de todo Uruguay, con su propio guardado. Más adelante tendrá también su **uy.aula**.
+
 ## Para colaborar
 Las versiones en desarrollo, para probar lo nuevo y opinar:
 - **sierra**: la versión beta, en las sierras y humedales del este, con lo último antes de pasar al aula. https://pavlko.github.io/4x4natural/
@@ -57,10 +63,3 @@ Idea, diseño y dirección: Pablo Bounous (Insight Reality). Programado conversa
 
 ## Licencia
 Código bajo licencia MIT (ver `LICENSE`). Si publicás tu propia versión, te pedimos que le pongas otro nombre y que menciones de dónde salió.
-
-
-## Versiones
-Hay tres líneas del juego. Cada una cuenta sus versiones desde la v217, donde se separaron.
-- **sierra.aula**: la edición para jugar y para escuelas, armada desde sierra y con su mismo número. Guarda la partida aparte y sus estadísticas se cuentan aparte (rutas `/aula/`).
-- **sierra**: la beta de sierra.
-- **uy**: la línea de todo Uruguay, con su propio guardado. Más adelante tendrá también su **uy.aula**.
