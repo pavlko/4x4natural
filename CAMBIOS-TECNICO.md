@@ -431,3 +431,6 @@ La versión vigente es index.html (lista como app instalable).
 
 ## sierra.236 / uy.251 / sierra.aula.236
 - Bloqueo 'deep': hn<-1.35 && (h0>=-1.35 || hn<h0-.005). Desde fuera del agua honda nunca se entra (antes, con hn<h0-.02, los pasos chicos de cada frame se colaban y se podía cruzar por el fondo); desde adentro solo se puede ir a igual o menor hondura.
+
+## sierra.237 / uy.252 / sierra.aula.237
+- MCUR (espumas del pozo, MPOOL): se creaban visibles en (0,0,0), que cae sobre el arroyo, y updateMCur solo corre a <120 m del pozo. Ahora nacen invisibles y se ubican con updateMCur(0) al crearse.

@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.237 · uy.252 · sierra.aula.237
+- Arreglado: una «tabla» blanca flotaba en el arroyo cerca del paso. Eran las espumitas de la corriente del pozo de la cascada, que quedaban apiladas en el centro del mapa hasta que te acercabas al pozo.
+
 ## sierra.236 · uy.251 · sierra.aula.236
 - Arreglado: con el cambio anterior se podía cruzar el arroyo por el fondo con la camioneta. Ahora la parte honda vuelve a ser infranqueable, y si la camioneta llegara a quedar adentro, igual puede salir hacia la orilla.
 
