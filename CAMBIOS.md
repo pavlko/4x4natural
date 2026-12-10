@@ -2,6 +2,11 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.254 · uy.271 · sierra.aula.254
+- Sierra y aula estrenan las piedras paradas pintadas con dibujos indígenas: en los lugares de buceo, agua arriba y un pez abajo; en los sitios de muestras, células. Reemplazan a las cañas con cinta y a los frasquitos en estaca. Quedan en la orilla, apoyadas en una roca, y sin arbustos ni rocas metidos encima.
+- Los textos del juego ahora hablan de piedras de muestras en vez de frascos (también en uy).
+- Las partidas guardadas no cambian: las muestras y buceos ya hechos se mantienen.
+
 ## uy.270
 - Las piedras pintadas de buceo y de muestras ya no quedan metidas adentro de arbustos, rocas o pastos: lo que las tapaba se saca (por ejemplo, junto a la cascada, en la orilla izquierda).
 

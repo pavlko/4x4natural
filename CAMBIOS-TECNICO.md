@@ -521,3 +521,7 @@ La versión vigente es index.html (lista como app instalable).
 
 ## uy.270
 - SIGNST: grupos de piedras pintadas (buceo + muestras con base). clearSignStones() corre una vez (primer updateCanoeIdle): pone en escala 0 las instancias de InstancedMesh cuyo origen queda a menos de r*.85+.35 (r = caja de la geometría × escala, se ignoran r>5) y oculta esferas/dodecaedros sueltos (<5 m) cuya caja cubre la piedra.
+
+## sierra.254 / uy.271 / sierra.aula.254
+- Sierra/aula: se portan desde uy standStone, stoneBase, SIGNST, clearSignStones, la ubicación de la piedra de buceo en el ancla de la orilla (ax-u*.6) y jar() con piedra de muestras. JARFLAGS y d.ribbons quedan vacíos.
+- Textos: frasco/frasquito en estaca → piedra de muestras / piedra parada con células pintadas (las tres versiones).
