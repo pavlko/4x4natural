@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## uy.266 (sierra y aula siguen en .250)
+- Los lugares de buceo y de muestras ahora se marcan con piedras paradas pintadas con dibujos de estilo indígena, que se ven de lejos y desde cualquier lado. Buceo: agua arriba y un pez abajo. Muestras para el microscopio: círculos con puntos, como células. Se sacaron las cañas con cintas, los íconos y el frasco.
+
 ## sierra.250 · uy.265 · sierra.aula.250
 - Arreglado: las mariposas que revolotean junto al arroyo a veces volaban por debajo del agua.
 

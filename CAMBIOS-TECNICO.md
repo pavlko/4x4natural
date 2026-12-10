@@ -503,3 +503,6 @@ La versión vigente es index.html (lista como app instalable).
 
 ## sierra.250 / uy.265 / sierra.aula.250
 - Mariposas decorativas (BF): altura sobre max(H,0) en vez de H, para no meterse en el cauce.
+
+## uy.266
+- standStone(kind,sc): esfera facetada con semilla propia (no toca rnd del mundo), textura con el dibujo repetido en tres caras (u .25/.583/.917). Buceo 1,9 m; muestras 1,6 m (0,6 en la cueva). Reemplaza caña, cinta, ícono y piedrita del buceo, y la estaca, frasco y banderita de las muestras (d.ribbons y JARFLAGS quedan vacíos).
