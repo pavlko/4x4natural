@@ -2,6 +2,11 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.259 · uy.276 · sierra.aula.259
+- Encontrar a los primeros habitantes y lo de detrás de la cascada ahora es un gran premio, con papelitos, como las medallas, y con botón para ir a verlo en el cuaderno.
+- Espuma que viaja con la corriente del arroyo: se ve cómo el agua va más rápido en la quebrada y bajo la cascada, y lenta en la laguna.
+- Buceando, la cascada también te empuja arroyo abajo, y la corriente te arrastra un poco. Bajo el agua se ven burbujas que siguen la corriente y salen de donde cae la cascada.
+
 ## sierra.258 · uy.275 · sierra.aula.258
 - El snorkel de la máscara va acostado (en la caja de la camioneta y en la canoa).
 - Si te metés con la canoa bajo la caída de agua, la cascada te empuja rápido arroyo abajo. Para llegar atrás hay que rodearla por la izquierda.

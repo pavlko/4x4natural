@@ -542,3 +542,8 @@ La versión vigente es index.html (lista como app instalable).
 - Snorkel (tool buceo): tubo horizontal sobre el piso.
 - canoeWet: la cortina de agua ya no es pared; inCurtain(x,z) (|x-FALLS.x|<3.9, z0=zb-1.8 a z0+6) y canoeCur devuelve empuje +z de 9.9 a 3.4 m/s y algo hacia afuera; toast 'cortina'.
 - Bloqueo del alero acotado a ALERO.z-1.3 < z < ALERO.z+1.7: queda un canal de ~1 m detrás de la plataforma donde la canoa entra de costado (h=π/2).
+
+## sierra.259 / uy.276 / sierra.aula.259
+- PARTY.hall y PARTY.alero (celebrate), con «Ver en el cuaderno» a hallazgos. Reemplazan el toast de SAVE.hall y el announce de aleroFound.
+- FLOW: InstancedMesh de 240 espumas sobre CWL advectadas con canoeCur (largo según velocidad, se reciclan a ±55 m del jugador, siembra extra bajo la cascada) y 140 burbujas bajo el agua (solo con DIVE.on y bajo la superficie) donde hay corriente o cerca de la caída.
+- Buceo: deriva con canoeCur ×0.3, ×0.85 en inCurtain; toast 'cortinab'.
