@@ -477,3 +477,11 @@ La versión vigente es index.html (lista como app instalable).
 
 ## sierra.245 / uy.260
 - Piernas del remero (1,66, ∓0,32). En canoa y fuera del layout de celular vertical, #resetBtn se ubica (inline !important) a la derecha de #gauge; se limpia al salir.
+
+## sierra.246 / uy.261
+- Pintura interior: biguá esbelto (cuello, alas angostas sin escalones, cola larga) + estela en V (5 trazos por lado, ocre); guarda y letras más atrás (canvas translate .3).
+- Banda exterior otra vez con rgba(158,52,30) / rgba(190,108,48) y puntos a .13.
+- RingGeometry(.86–1,02) escalada como el casco tapa el espacio entre casco e interior a la altura del borde.
+- Lanzamiento: acelera a 2,8 m/s² hasta 2,6 m/s por el rumbo; termina al recorrer la distancia hasta lx−1,4 y entrar en el agua (o a los 8 s); la velocidad sigue y se frena con el arrastre normal.
+- canoeGear: matera (caja con asa) con termo y mate a la derecha junto al remero; cuadernos a z −.2; cuaderno abierto (SAVE.openNb, con nbTex) a la derecha; instrumentos a z −.52.
+- Remada: fase ×2,2 con turbo.

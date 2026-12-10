@@ -2,6 +2,14 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.246 · uy.261
+- El biguá pintado en la canoa ahora es un biguá humilde: flaco, de cuello largo, alas angostas y cola larga, y deja atrás una estela en V.
+- La guarda de afuera vuelve a su tinta rojiza oscura.
+- Ya no se ve una línea de agua por dentro del borde de la canoa.
+- Al subirte, la canoa toma impulso al deslizarse al agua y sigue avanzando con su inercia, sin frenarse de golpe.
+- A bordo: el termo y el mate van en su matera, como en la camioneta; los cuadernos un poco más adelante; y el cuaderno abierto, a la derecha.
+- Remando con todo, la remada se mueve más rápido.
+
 ## sierra.245 · uy.260
 - El remero va con las piernas un poco abiertas, menos que al principio.
 - En la canoa, el botón ↺ queda a la derecha del velocímetro, así no se esconde detrás del remo-timón en la compu.
