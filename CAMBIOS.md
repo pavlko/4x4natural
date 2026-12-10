@@ -2,6 +2,11 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.258 · uy.275 · sierra.aula.258
+- El snorkel de la máscara va acostado (en la caja de la camioneta y en la canoa).
+- Si te metés con la canoa bajo la caída de agua, la cascada te empuja rápido arroyo abajo. Para llegar atrás hay que rodearla por la izquierda.
+- Atrás de la cascada se puede estacionar la canoa entre la plataforma de las cerámicas y la pared del fondo, y subir desde ahí.
+
 ## sierra.257 · uy.274 · sierra.aula.257
 - «Cómo se juega» suma una sección corta sobre el microscopio: dónde encontrarlo, cómo tomar muestras en las piedras con células y en la cueva, identificar los bichitos, y dónde ver los sitios.
 
