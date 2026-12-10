@@ -2,6 +2,12 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.240 · uy.255
+- La canoa ahora está en tierra, escondida entre pastizales altos en la orilla oeste, donde empieza la laguna del arroyo. Al subirte se desliza sola al agua.
+- Nunca se ve agua adentro de la canoa.
+- El remero va sentado con las piernas y los brazos hacia adelante. Usa un remo corto de un solo lado, que cuando doblás queda de timón.
+- En el celular, en la canoa aparece un remo-timón en lugar del volante: se gira arrastrándolo, igual que el volante.
+
 ## sierra.239 · uy.254 (el aula sigue en sierra.aula.238)
 - 🛶 Canoa de tronco: está escondida entre los pastizales, en la orilla del arroyo de enfrente a la casilla del pescador, un poco antes de la laguna. Se puede subir directo desde la camioneta (si estás cerca, del otro lado del arroyo) o caminando.
 - Se rema con ▲▼ y se gira con ◀▶, con un remo corto desde atrás. La corriente lleva despacio arroyo abajo. Se puede ir desde el pozo al pie de la cascada hasta la laguna; en uy, además, por la barra hasta el mar.

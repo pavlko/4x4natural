@@ -443,3 +443,9 @@ La versión vigente es index.html (lista como app instalable).
 - Modo: en canoa WALK.on=true y CANOE.on=true; updateWalk deriva a updateCanoe; car = posición de la canoa (car.y=CWL+.1; ojo de la foto a .95). Subir: #canoeBtn (camioneta a <40 m quieta, o caminando a <6,5 m), guarda PARK. Bajar: #walkBtn si hay orilla a <4 m (canoeShore). endWalk: si buceaba desde la canoa sale del buceo; canoeOff(true) devuelve la canoa a su lugar. Sin uso y lejos (>260 m), vuelve sola.
 - Buceo: con máscara y H<-1.2 bajo la canoa, genDive en el lugar. DIVE.fromCanoe; #backCar y #photoExit dicen 🛶; #carBtn visible buceando desde la canoa. endDive envuelve endDive0 y vuelve a sentar al jugador en la canoa.
 - savePos guarda PARK si está en canoa. Minimapa: canoa si SAVE.canoa (se marca al pasar a <40 m, con aviso). Aula sin canoa hasta probarla.
+
+## sierra.240 / uy.255
+- CANOE.home en tierra (H .15–1.4) en la orilla oeste a z=LAG2.z-14; home.lx = primer punto donde canoeFits +1,4 m. Al subir desde el lugar: CANOE.launch (1,6 s, suavizado) hasta lx, sin controles. canoePose en tierra: apoyada (H+.34), sin balanceo. 190 pastizales de 1,9–3,2 m.
+- Casco interior poco hondo (escala y .13): el piso queda sobre el nivel del agua y el plano del agua no se ve adentro.
+- Pose: piernas +1,45, brazos hacia adelante. Remo corto (0,85 m) a estribor: rema barriendo y gira como timón (rotation.y=-st*.7).
+- #wheel visible en body.canoe con #wheelPad (dibujo de remo) en lugar del aro y los rayos; misma lógica de arrastre (T.steerA).
