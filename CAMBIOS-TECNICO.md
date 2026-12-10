@@ -534,3 +534,6 @@ La versión vigente es index.html (lista como app instalable).
 
 ## sierra.256 / uy.273 / sierra.aula.256
 - Ayuda: dt «Tres toques en acelerar» en Manejar; h4 «🛶 La canoa» antes de Fotos especiales (uy agrega la frase del mar).
+
+## sierra.257 / uy.274 / sierra.aula.257
+- Ayuda: h4 «🔬 El microscopio» entre Bajo el agua y Logros especiales.
