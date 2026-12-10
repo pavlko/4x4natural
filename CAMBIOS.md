@@ -2,6 +2,12 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.260 · uy.277 · sierra.aula.260
+- Meterse con la canoa bajo la cascada te arrastra fuerte arroyo abajo y por unos 2 segundos y medio no podés remar.
+- Si la canoa se traba contra la orilla, se separa sola un poquito hacia el agua libre.
+- En los carteles de premio, el botón naranja lleva a ver la información en el cuaderno; «Seguir explorando» queda como botón secundario.
+- El hallazgo del microscopio tiene un cartel como el del baúl de buceo, con instrucciones y botón para llevar la libreta abierta. Los dos carteles muestran de fondo su libreta: la Bitácora de buceo y la Libreta del microscopio.
+
 ## sierra.259 · uy.276 · sierra.aula.259
 - Encontrar a los primeros habitantes y lo de detrás de la cascada ahora es un gran premio, con papelitos, como las medallas, y con botón para ir a verlo en el cuaderno.
 - Espuma que viaja con la corriente del arroyo: se ve cómo el agua va más rápido en la quebrada y bajo la cascada, y lenta en la laguna.

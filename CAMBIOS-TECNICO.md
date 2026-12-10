@@ -547,3 +547,9 @@ La versión vigente es index.html (lista como app instalable).
 - PARTY.hall y PARTY.alero (celebrate), con «Ver en el cuaderno» a hallazgos. Reemplazan el toast de SAVE.hall y el announce de aleroFound.
 - FLOW: InstancedMesh de 240 espumas sobre CWL advectadas con canoeCur (largo según velocidad, se reciclan a ±55 m del jugador, siembra extra bajo la cascada) y 140 burbujas bajo el agua (solo con DIVE.on y bajo la superficie) donde hay corriente o cerca de la caída.
 - Buceo: deriva con canoeCur ×0.3, ×0.85 en inCurtain; toast 'cortinab'.
+
+## sierra.260 / uy.277 / sierra.aula.260
+- canoeStep: al entrar en inCurtain, CANOE.stun=2.6 (sin remo ni timón) y CANOE.kick=[(x-FALLS.x)*.5,10] que decae ×(1-.9·dt).
+- canoeUnstick(): si no puede moverse en ningún eje por >0.7 s, busca a 0.3–2.4 m un lugar donde entre (rumbo actual, ±0.4 o a favor/en contra del arroyo).
+- #partyBook pasa a ser el botón principal (naranja, primero); #partyOk secundario.
+- findCard(kind): 'buceo' o 'micro', dentro de una tapa con el color y la banda de esa libreta (.idbk). microFound usa findCard('micro') en vez de los dos announce.
