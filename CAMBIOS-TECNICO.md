@@ -506,3 +506,8 @@ La versión vigente es index.html (lista como app instalable).
 
 ## uy.266
 - standStone(kind,sc): esfera facetada con semilla propia (no toca rnd del mundo), textura con el dibujo repetido en tres caras (u .25/.583/.917). Buceo 1,9 m; muestras 1,6 m (0,6 en la cueva). Reemplaza caña, cinta, ícono y piedrita del buceo, y la estaca, frasco y banderita de las muestras (d.ribbons y JARFLAGS quedan vacíos).
+
+## sierra.251 / uy.267 / sierra.aula.251
+- Castañeta: sin la rotación extra de la aleta dorsal (dorsalCastGeo ya viene girada); las tres apariciones.
+- Alero: 4 rocas grandes bajo la plataforma y 7 chicas en el borde.
+- uy: piedra de buceo en el ancla de la orilla (0,6 m hacia tierra); stoneBase(g) agrega una roca debajo si el suelo más bajo del contorno queda por debajo de la base.

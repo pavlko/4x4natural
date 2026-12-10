@@ -2,6 +2,11 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.251 · uy.267 · sierra.aula.251
+- La castañeta tiene la aleta de arriba a lo largo del cuerpo, como corresponde (estaba atravesada).
+- La plataforma del alero detrás de la cascada se apoya sobre rocas grandes, y otras más chicas le tapan el borde recto.
+- uy: las piedras de buceo ahora están en la orilla, y las que quedan en pendiente o en el agua se apoyan sobre una roca.
+
 ## uy.266 (sierra y aula siguen en .250)
 - Los lugares de buceo y de muestras ahora se marcan con piedras paradas pintadas con dibujos de estilo indígena, que se ven de lejos y desde cualquier lado. Buceo: agua arriba y un pez abajo. Muestras para el microscopio: círculos con puntos, como células. Se sacaron las cañas con cintas, los íconos y el frasco.
 
