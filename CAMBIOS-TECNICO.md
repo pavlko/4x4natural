@@ -562,3 +562,8 @@ La versión vigente es index.html (lista como app instalable).
 
 ## sierra.263 / uy.280 / sierra.aula.263
 - shootCore: chickSeen si algún charabón queda en cuadro con frac>.02; si el objetivo es el ñandú y hay chickSeen, cuenta como foto de charabones (x2).
+
+## sierra.264 / uy.281 / sierra.aula.264
+- shoreGroup shallow para madrecitas en todas las lagunas: punto con 0.38–0.65 m de agua, radio de salida .9, altura wl-.12 (mín. fondo+.1).
+- Hornero: domo SphereGeometry suave con ondulación leve y textura de canvas porosa; sin las 22 esferas; el borde de la entrada usa el mismo material.
+- stoneFace(g,kind) compartida por standStone y stonePic(kind) (dataURL de la piedra pintada) para el .idst de findCard.

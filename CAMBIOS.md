@@ -2,6 +2,11 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.264 · uy.281 · sierra.aula.264
+- Madrecitas: en las dos lagunas nadan cerca de la superficie, pero solo en el agua baja de la orilla, cerca de donde te zambullís.
+- El nido del hornero tiene la superficie lisa y porosa, sin pelotitas sueltas.
+- Los carteles de hallazgo del buceo y del microscopio muestran el dibujo de la piedra que hay que buscar (agua y pez; células), con una leyenda.
+
 ## sierra.263 · uy.280 · sierra.aula.263
 - La foto especial de los charabones se reconoce cuando salen en la foto junto al papá ñandú (antes el papá, por ser más grande, «tapaba» a los pichones y la foto contaba solo como ñandú).
 
