@@ -553,3 +553,6 @@ La versión vigente es index.html (lista como app instalable).
 - canoeUnstick(): si no puede moverse en ningún eje por >0.7 s, busca a 0.3–2.4 m un lugar donde entre (rumbo actual, ±0.4 o a favor/en contra del arroyo).
 - #partyBook pasa a ser el botón principal (naranja, primero); #partyOk secundario.
 - findCard(kind): 'buceo' o 'micro', dentro de una tapa con el color y la banda de esa libreta (.idbk). microFound usa findCard('micro') en vez de los dos announce.
+
+## sierra.261 / uy.278 / sierra.aula.261
+- findCard: botones data-k ver (pri, naranja: VIEW_NB=kind y toggleBook) y bit (sec: SAVE.openNb=kind); .idx ✕ y click afuera = ok (no toca openNb).

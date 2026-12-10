@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.261 · uy.278 · sierra.aula.261
+- Carteles del baúl y del microscopio: el botón naranja abre la libreta nueva para verla; el otro sigue jugando y la lleva abierta. Tienen una ✕ para cerrar; cerrándolos con la ✕ o tocando afuera, sigue abierta la libreta que llevabas antes.
+
 ## sierra.260 · uy.277 · sierra.aula.260
 - Meterse con la canoa bajo la cascada te arrastra fuerte arroyo abajo y por unos 2 segundos y medio no podés remar.
 - Si la canoa se traba contra la orilla, se separa sola un poquito hacia el agua libre.
