@@ -531,3 +531,6 @@ La versión vigente es index.html (lista como app instalable).
 - NEST: búsqueda centrada en (106,144), r<50, y antD>18 m de la curva de ANTS.
 - clearSignStones: excluye CANOE.obj, truck, AV y animals[].g; una piedra a <4.5 m de CANOE.home se reubica a 5–10 m sobre tierra y se rehace stoneBase.
 - uy: INW expuesto como window.PL_INW; herbario dev dice Sin integrar si no está en PL_INW; fósiles y habitantes propuestos: Sin integrar.
+
+## sierra.256 / uy.273 / sierra.aula.256
+- Ayuda: dt «Tres toques en acelerar» en Manejar; h4 «🛶 La canoa» antes de Fotos especiales (uy agrega la frase del mar).

@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.256 · uy.273 · sierra.aula.256
+- «Cómo se juega» explica los tres toques en acelerar (turbo: camioneta ×2, canoa ×3) y tiene una sección nueva sobre la canoa: dónde está, cómo se rema, fotos y buceo desde ella, bajarse a la orilla, volver a la camioneta, destrabarla y verla en el mapa. En uy menciona también el mar.
+
 ## sierra.255 · uy.272 · sierra.aula.255
 - Tocar afuera del cuaderno lo cierra, igual que la X.
 - El nido del tero quedó más lejos del hormiguero (unos 20 m), con los mismos pastos alrededor.
