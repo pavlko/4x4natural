@@ -2,6 +2,10 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.245 · uy.260
+- El remero va con las piernas un poco abiertas, menos que al principio.
+- En la canoa, el botón ↺ queda a la derecha del velocímetro, así no se esconde detrás del remo-timón en la compu.
+
 ## sierra.244 · uy.259
 - El biguá volando y «SAFARI GAUCHO» ahora están pintados adentro de la canoa, en el piso, de la mitad hacia la proa: se ven mientras remás. Afuera queda solo la guarda en zigzag.
 - A bordo, bien cerca del remero: los cuadernos apilados, el termo, el mate y los instrumentos, más grandes que antes. La cámara de fotos no va en la canoa: el remero la lleva colgada.

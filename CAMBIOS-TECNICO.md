@@ -474,3 +474,6 @@ La versión vigente es index.html (lista como app instalable).
 ## sierra.244 / uy.259
 - Pintura interior: plano .56×1,3 a y=-.112, z=-.72 (transparente, polygonOffset; lo que cae fuera del piso curvo queda tapado por el casco). Canvas 512×1190 en metros, escala .8: biguá desde arriba con la cabeza a la proa, guarda de triángulos y SAFARI GAUCHO del lado del remero.
 - canoeGear() propio (no clona BED): cuadernos que tiene el jugador apilados, termo, mate y bedTool de cada cuaderno salvo campo; escala .85, entre z .0 y .7 (frente al remero).
+
+## sierra.245 / uy.260
+- Piernas del remero (1,66, ∓0,32). En canoa y fuera del layout de celular vertical, #resetBtn se ubica (inline !important) a la derecha de #gauge; se limpia al salir.
