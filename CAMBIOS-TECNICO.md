@@ -485,3 +485,7 @@ La versión vigente es index.html (lista como app instalable).
 - Lanzamiento: acelera a 2,8 m/s² hasta 2,6 m/s por el rumbo; termina al recorrer la distancia hasta lx−1,4 y entrar en el agua (o a los 8 s); la velocidad sigue y se frena con el arrastre normal.
 - canoeGear: matera (caja con asa) con termo y mate a la derecha junto al remero; cuadernos a z −.2; cuaderno abierto (SAVE.openNb, con nbTex) a la derecha; instrumentos a z −.52.
 - Remada: fase ×2,2 con turbo.
+
+## sierra.247 / uy.262
+- Pintura interior: sin guarda de triángulos; SAFARI / GAUCHO (.075) entre los trazos de la estela.
+- Sierra: DEVX() (SAVE.dev y SAVE.devx no falso, sin colaborador) como en uy; en updateCar desactiva inWater, el bloqueo de agua honda y el de pared. devToggle marca devx.

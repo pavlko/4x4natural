@@ -2,6 +2,10 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.247 · uy.262
+- Adentro de la canoa, «SAFARI» y «GAUCHO» van en dos líneas y la estela del biguá pasa por los costados; sin los triángulos.
+- Sierra, modo desarrollo: la camioneta puede cruzar el agua honda y subir paredes, como en uy.
+
 ## sierra.246 · uy.261
 - El biguá pintado en la canoa ahora es un biguá humilde: flaco, de cuello largo, alas angostas y cola larga, y deja atrás una estela en V.
 - La guarda de afuera vuelve a su tinta rojiza oscura.
