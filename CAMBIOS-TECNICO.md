@@ -470,3 +470,7 @@ La versión vigente es index.html (lista como app instalable).
 - Banda pintada a 4096×160 (296 × 491 px/m): zigzag y puntos claros; biguá visto desde arriba y «SAFARI GAUCHO» (Barlow Condensed) a cada lado, de la mitad hacia la proa.
 - canoeGear(): clon del BED de la camioneta a escala .42 en la proa al subir; se saca al volver la canoa a su lugar.
 - Piernas del remero: (1,66, ±0,2) hacia adentro.
+
+## sierra.244 / uy.259
+- Pintura interior: plano .56×1,3 a y=-.112, z=-.72 (transparente, polygonOffset; lo que cae fuera del piso curvo queda tapado por el casco). Canvas 512×1190 en metros, escala .8: biguá desde arriba con la cabeza a la proa, guarda de triángulos y SAFARI GAUCHO del lado del remero.
+- canoeGear() propio (no clona BED): cuadernos que tiene el jugador apilados, termo, mate y bedTool de cada cuaderno salvo campo; escala .85, entre z .0 y .7 (frente al remero).
