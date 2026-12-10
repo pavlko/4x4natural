@@ -525,3 +525,9 @@ La versión vigente es index.html (lista como app instalable).
 ## sierra.254 / uy.271 / sierra.aula.254
 - Sierra/aula: se portan desde uy standStone, stoneBase, SIGNST, clearSignStones, la ubicación de la piedra de buceo en el ancla de la orilla (ax-u*.6) y jar() con piedra de muestras. JARFLAGS y d.ribbons quedan vacíos.
 - Textos: frasco/frasquito en estaca → piedra de muestras / piedra parada con células pintadas (las tres versiones).
+
+## sierra.255 / uy.272 / sierra.aula.255
+- #book: click con target === #book cierra (toggleBook(false)).
+- NEST: búsqueda centrada en (106,144), r<50, y antD>18 m de la curva de ANTS.
+- clearSignStones: excluye CANOE.obj, truck, AV y animals[].g; una piedra a <4.5 m de CANOE.home se reubica a 5–10 m sobre tierra y se rehace stoneBase.
+- uy: INW expuesto como window.PL_INW; herbario dev dice Sin integrar si no está en PL_INW; fósiles y habitantes propuestos: Sin integrar.
