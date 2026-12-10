@@ -36,6 +36,7 @@ Patagonia (Cueva de las Manos), África (Serengeti y Laetoli), sur de China (Gua
 
 ## Para pensar
 - Andar a caballo, quizás un caballo salvaje (bagual) que hay que conocer y ganarse.
+- Recorrer el arroyo en canoa (dic 2026): dejar la camioneta en la orilla, subirse a una canoa y remar arroyo abajo o arriba. Desde la canoa se pueden sacar fotos (vista baja, de cerca de la orilla: martín pescador, garzas, carpincho, nutria) y tirarse a bucear en los pozos, volviendo después a la canoa. La canoa no pasa por la cascada: hay que bajarse antes, como con el manantial.
 - El naturalista como personaje vivo: viejo de pelo blanco, medio ermitaño pero conversador, apasionado por la naturaleza. Su rancho, su caballo, su huerta, y charlas con él sobre las pistas y lo que ya encontramos.
 
 ## Modo caminar y avatar (base HECHA en v57)
