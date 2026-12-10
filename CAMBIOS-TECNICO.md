@@ -500,3 +500,6 @@ La versión vigente es index.html (lista como app instalable).
 - #resetBtn junto a #gauge siempre que no sea celular vertical y haya canoa o volante visible.
 - Alero: pinturas (pm) a z -2,12, delante del fondo oscuro.
 - uy: canoeWet más allá de HALF-4 si existe seaOK y z < COASTZ(x)+74 (la ballena nada a +85±8). En el mar la canoa flota 10 cm más alta.
+
+## sierra.250 / uy.265 / sierra.aula.250
+- Mariposas decorativas (BF): altura sobre max(H,0) en vez de H, para no meterse en el cauce.

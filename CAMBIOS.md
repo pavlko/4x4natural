@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.250 · uy.265 · sierra.aula.250
+- Arreglado: las mariposas que revolotean junto al arroyo a veces volaban por debajo del agua.
+
 ## sierra.249 · uy.264 · sierra.aula.249
 - En compus con pantalla táctil, el botón ↺ queda a la derecha del velocímetro también manejando la camioneta, no detrás del volante.
 - Las pinturas del alero detrás de la cascada vuelven a estar sobre la pared del fondo (habían quedado flotando).
