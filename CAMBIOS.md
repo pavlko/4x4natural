@@ -2,6 +2,11 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.249 · uy.264 · sierra.aula.249
+- En compus con pantalla táctil, el botón ↺ queda a la derecha del velocímetro también manejando la camioneta, no detrás del volante.
+- Las pinturas del alero detrás de la cascada vuelven a estar sobre la pared del fondo (habían quedado flotando).
+- uy: con la canoa se puede salir mar adentro, hasta donde llega el buceo, y acercarse a ver la ballena. En el mar la canoa flota más alta para que no se vea agua adentro.
+
 ## sierra.248 · uy.263 · sierra.aula.248
 - Lo que llevás en la canoa ya no queda también en la camioneta: los cuadernos, la matera y los instrumentos pasan a la canoa y vuelven a la camioneta cuando la canoa vuelve a su lugar.
 - A bordo, cada cosa en su lugar sin chocar: la matera un poco más adelante de las piernas del remero, el cuaderno abierto más al medio, la pila de cuadernos y los instrumentos más hacia la proa.

@@ -495,3 +495,8 @@ La versión vigente es index.html (lista como app instalable).
 - canoeGear: matera (.12,0,.02), cuaderno abierto (.06,.03,-.3), pila (-.12,…,-.62), instrumentos desde z -.9 en filas de 3.
 - Estela: 7 trazos por lado desde t=.04, abertura .05+t·.25.
 - CANOE.ok=true también en el aula (sale de la misma fuente que sierra). El aula pasa de sierra.aula.238 a sierra.aula.248.
+
+## sierra.249 / uy.264 / sierra.aula.249
+- #resetBtn junto a #gauge siempre que no sea celular vertical y haya canoa o volante visible.
+- Alero: pinturas (pm) a z -2,12, delante del fondo oscuro.
+- uy: canoeWet más allá de HALF-4 si existe seaOK y z < COASTZ(x)+74 (la ballena nada a +85±8). En el mar la canoa flota 10 cm más alta.
