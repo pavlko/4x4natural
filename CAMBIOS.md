@@ -2,6 +2,12 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.248 · uy.263 · sierra.aula.248
+- Lo que llevás en la canoa ya no queda también en la camioneta: los cuadernos, la matera y los instrumentos pasan a la canoa y vuelven a la camioneta cuando la canoa vuelve a su lugar.
+- A bordo, cada cosa en su lugar sin chocar: la matera un poco más adelante de las piernas del remero, el cuaderno abierto más al medio, la pila de cuadernos y los instrumentos más hacia la proa.
+- La estela del biguá arranca a la altura de las alas.
+- **Llega al aula** todo lo nuevo desde sierra.aula.238: la canoa de tronco (escondida en los pastizales de la laguna del arroyo, remo-timón, buceo desde la canoa, rodear la cascada hasta el alero), el alero metido en la roca, la corriente fuerte de la quebrada y remar o manejar con todo con tres toques (canoa ×3, camioneta ×2).
+
 ## sierra.247 · uy.262
 - Adentro de la canoa, «SAFARI» y «GAUCHO» van en dos líneas y la estela del biguá pasa por los costados; sin los triángulos.
 - Sierra, modo desarrollo: la camioneta puede cruzar el agua honda y subir paredes, como en uy.

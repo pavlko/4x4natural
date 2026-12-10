@@ -489,3 +489,9 @@ La versión vigente es index.html (lista como app instalable).
 ## sierra.247 / uy.262
 - Pintura interior: sin guarda de triángulos; SAFARI / GAUCHO (.075) entre los trazos de la estela.
 - Sierra: DEVX() (SAVE.dev y SAVE.devx no falso, sin colaborador) como en uy; en updateCar desactiva inWater, el bloqueo de agua honda y el de pared. devToggle marca devx.
+
+## sierra.248 / uy.263 / sierra.aula.248
+- BED.visible=false mientras existe CANOE.gear; vuelve a true en canoeHome.
+- canoeGear: matera (.12,0,.02), cuaderno abierto (.06,.03,-.3), pila (-.12,…,-.62), instrumentos desde z -.9 en filas de 3.
+- Estela: 7 trazos por lado desde t=.04, abertura .05+t·.25.
+- CANOE.ok=true también en el aula (sale de la misma fuente que sierra). El aula pasa de sierra.aula.238 a sierra.aula.248.
