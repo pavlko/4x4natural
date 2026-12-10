@@ -2,6 +2,11 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.253 · uy.269 · sierra.aula.253
+- La canoa aparece en el mapa grande, con su nombre, apenas la descubrís.
+- Con el teletransporte se puede ir hasta la canoa: te deja en la orilla de al lado. Si quedó lejos de tierra (por ejemplo en el mar), vuelve sola a su escondite y te lleva ahí.
+- Al teletransportarte a cualquier otro lugar, la canoa vuelve a su escondite.
+
 ## sierra.252 · uy.268 · sierra.aula.252
 - Arreglado: si estabas en la canoa y viajabas por el mapa, el juego seguía creyendo que remabas: caminar no respondía y quedaba el remo-timón en vez del volante. Ahora viajar te saca de la canoa (que vuelve a su lugar), y si algo así vuelve a pasar el juego lo corrige solo.
 

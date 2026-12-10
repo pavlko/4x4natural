@@ -514,3 +514,7 @@ La versión vigente es index.html (lista como app instalable).
 
 ## sierra.252 / uy.268 / sierra.aula.252
 - teleport(): sale del buceo desde la canoa y llama a canoeOff(true) antes de terminar el modo caminar. updateWalkUI: si CANOE.on sin WALK.on ni buceo, canoeOff(true); si queda body.canoe sin canoa, se quita.
+
+## sierra.253 / uy.269 / sierra.aula.253
+- drawBigMap: marcador de la canoa (elipse + "Canoa") si SAVE.canoa y !CANOE.on. TELE(): destino {id:'canoa',k:'c'} en CANOE.x/z (anillo crema).
+- teleport(): canoeOff(p.k!=='c'); con k:'c', si landSpot queda a >30 m de la canoa, canoeHome() y se viaja al escondite.
