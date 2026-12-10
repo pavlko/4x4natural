@@ -2,6 +2,14 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.239 · uy.254 (el aula sigue en sierra.aula.238)
+- 🛶 Canoa de tronco: está escondida entre los pastizales, en la orilla del arroyo de enfrente a la casilla del pescador, un poco antes de la laguna. Se puede subir directo desde la camioneta (si estás cerca, del otro lado del arroyo) o caminando.
+- Se rema con ▲▼ y se gira con ◀▶, con un remo corto desde atrás. La corriente lleva despacio arroyo abajo. Se puede ir desde el pozo al pie de la cascada hasta la laguna; en uy, además, por la barra hasta el mar.
+- Desde la canoa se sacan fotos como siempre, mirando bien cerca del agua. Con la máscara, sobre agua honda aparece 🤿 para bucear.
+- Buceando desde la canoa: 🛶 te deja arriba remando de nuevo, y 🚙 te lleva directo a la camioneta.
+- Contra la orilla te podés bajar 🚶: la canoa queda ahí, y la corriente se la puede ir llevando. 🚙 desde la canoa te lleva a la camioneta y la canoa vuelve sola a su lugar.
+- Una vez que la encontrás, aparece en el minimapa.
+
 ## sierra.238 · uy.253 · sierra.aula.238
 - Compartir lleva siempre a la misma versión que estás jugando: desde el aula, al link del aula; desde uy, al de uy. Lo mismo la dirección que aparece al pie de las fotos compartidas.
 

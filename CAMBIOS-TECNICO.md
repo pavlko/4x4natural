@@ -437,3 +437,9 @@ La versión vigente es index.html (lista como app instalable).
 
 ## sierra.238 / uy.253 / sierra.aula.238
 - GAME_URL sale del og:url de cada edición (ya correcto por build: /, /prueba/, /aula/); GAME_URL_S sin protocolo ni barra final para el pie de las imágenes. #goShare usa GAME_URL. Ya no queda ningún link fijo al juego en el código.
+
+## sierra.239 / uy.254 (canoa)
+- CANOE (ok=!AULA): modelo de tronco (semiesfera escalada con interior BackSide, borde toroidal, asiento, remo P). Lugar: orilla oeste en z=LAG2.z-36, entre ~110 conos de pastizal instanciados (semilla propia, userData.dyn). canoeWet: H<-0.38, z>-257 (cascada), dentro del mapa, sin obstáculos que no sean árboles; canoeFits prueba centro, proa y popa. canoeCur: corriente 0,32 m/s a lo largo del arroyo hasta la laguna. canoeStep: giro que se acomoda corriéndose ±0,3/0,6 m si choca; traslado con deslizamiento.
+- Modo: en canoa WALK.on=true y CANOE.on=true; updateWalk deriva a updateCanoe; car = posición de la canoa (car.y=CWL+.1; ojo de la foto a .95). Subir: #canoeBtn (camioneta a <40 m quieta, o caminando a <6,5 m), guarda PARK. Bajar: #walkBtn si hay orilla a <4 m (canoeShore). endWalk: si buceaba desde la canoa sale del buceo; canoeOff(true) devuelve la canoa a su lugar. Sin uso y lejos (>260 m), vuelve sola.
+- Buceo: con máscara y H<-1.2 bajo la canoa, genDive en el lugar. DIVE.fromCanoe; #backCar y #photoExit dicen 🛶; #carBtn visible buceando desde la canoa. endDive envuelve endDive0 y vuelve a sentar al jugador en la canoa.
+- savePos guarda PARK si está en canoa. Minimapa: canoa si SAVE.canoa (se marca al pasar a <40 m, con aviso). Aula sin canoa hasta probarla.
