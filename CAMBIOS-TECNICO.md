@@ -463,3 +463,10 @@ La versión vigente es index.html (lista como app instalable).
 - Reversa: w invertido si v<-.05. canoeRescue(): busca en anillos hasta 36 m un lugar donde la canoa entra holgada (con el rumbo actual o el del arroyo); resetCar, #resetBtn (visible en body.walking.canoe) y R lo usan en canoa.
 - devTurbo(o,tin) compartido: camioneta con TB=2,5 sobre maxV y acc.
 - Alero: sin la pared ni los pilares del lado izquierdo; canoeWet deja llegar hasta x-ALERO.x=-2,6.
+
+## sierra.243 / uy.258
+- devTurbo(o,tin,n,d) para todos: n veces (canoa 3, camioneta 2) o d en desarrollo/colaborador (5 y 3). toastOnce remoFuerte.
+- canoeCur: 3,2 m/s en la quebrada (z<-130, con transición desde -110) y 3,4 en el pozo (z<-245), 0 detrás de la caída (z<-257); cerca de la orilla baja solo 25 %. Si se rema hacia adelante sin turbo contra >1,6 m/s durante 5 s, aviso (vuelve a poder salir tras 45 s más de lucha).
+- Banda pintada a 4096×160 (296 × 491 px/m): zigzag y puntos claros; biguá visto desde arriba y «SAFARI GAUCHO» (Barlow Condensed) a cada lado, de la mitad hacia la proa.
+- canoeGear(): clon del BED de la camioneta a escala .42 en la proa al subir; se saca al volver la canoa a su lugar.
+- Piernas del remero: (1,66, ±0,2) hacia adentro.

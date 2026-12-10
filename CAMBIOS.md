@@ -2,6 +2,13 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.243 · uy.258
+- Remar o manejar con todo: tocá ▲ tres veces seguidas y dejalo apretado al tercero. La canoa va 3 veces más rápido y la camioneta 2 veces.
+- En la quebrada y en el pozo de la cascada la corriente es fuerte: remando normal no se avanza. Si lo intentás 5 segundos, el juego te enseña a remar con todo.
+- La canoa lleva pintado, del medio hacia la proa, un biguá volando visto desde arriba y «SAFARI GAUCHO», con tintas claras rojizas y ocres que se ven bien sobre la madera oscura.
+- Cuando usás la canoa llevás a bordo los cuadernos, los instrumentos y el mate de la camioneta.
+- El remero cierra un poco las piernas.
+
 ## sierra.242 · uy.257
 - La canoa es más oscura por dentro, así no llama la atención desde la otra orilla. Flota un poco más alta.
 - Tiene dibujos en tinta rojiza por fuera: una guarda en zigzag con puntos y, en cada costado, un biguá volando en estilo geométrico.
