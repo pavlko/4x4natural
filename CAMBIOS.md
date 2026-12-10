@@ -2,6 +2,14 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.241 · uy.256
+- La canoa espera en tierra apuntando al agua, entre pastizales y unas rocas que la tapan un poco. Ningún pasto ni el piso la atraviesan. Al subirte la primera vez se desliza hacia adelante, derecho al agua.
+- El remo queda acostado adentro de la canoa mientras no la usás.
+- Al bucear desde la canoa ya no se ve al remero sentado arriba.
+- Cascada: con la canoa se puede rodear la caída por la izquierda y llegar al fondo, detrás del agua. Desde ahí te podés subir al alero; al salir del alero volvés a la canoa.
+- El alero detrás de la cascada ahora se ve como un hueco en la roca de la pared, enmarcado por piedras, y no como una caja delante.
+- Modo desarrollo: tres toques seguidos al acelerador dejándolo apretado al tercero hacen ir la canoa tres veces más rápido.
+
 ## sierra.240 · uy.255
 - La canoa ahora está en tierra, escondida entre pastizales altos en la orilla oeste, donde empieza la laguna del arroyo. Al subirte se desliza sola al agua.
 - Nunca se ve agua adentro de la canoa.

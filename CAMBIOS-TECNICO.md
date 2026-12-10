@@ -449,3 +449,10 @@ La versión vigente es index.html (lista como app instalable).
 - Casco interior poco hondo (escala y .13): el piso queda sobre el nivel del agua y el plano del agua no se ve adentro.
 - Pose: piernas +1,45, brazos hacia adelante. Remo corto (0,85 m) a estribor: rema barriendo y gira como timón (rotation.y=-st*.7).
 - #wheel visible en body.canoe con #wheelPad (dibujo de remo) en lugar del aro y los rayos; misma lógica de arrastre (T.steerA).
+
+## sierra.241 / uy.256
+- Lugar de la canoa: home.h=-π/2 (proa al agua, +x); punto en tierra con H .08–1.6 parejo (centro, proa, popa, costados) y sin obstáculos; en tierra la canoa se apoya y se inclina según proa/popa (rotation.order YXZ). Lanzamiento hacia adelante hasta home.lx. Pastos fuera de la franja de la canoa y su salida; 4 rocas (addObs) alrededor.
+- padRest(): remo acostado adentro cuando CANOE.on es falso. Buceando desde la canoa: AV oculto.
+- canoeWet al pie de la cascada: hasta FALLS.z+1.5; no bajo la caída (|x-FALLS.x|<3.7, z>FALLS.zb-1.6) ni sobre el alero (|x-ALERO.x|<4.3, z<ALERO.z+1.7). canoeAlero (<7,5 m del frente del alero) habilita 🚶 para entrar al alero (enterAlcove); leaveCave, si la canoa está a <8 m, vuelve a sentar al jugador en la canoa. FALLS.zb guarda el pie de la caída.
+- Alero: sin los planos laterales ni el techo plano; fondo oscuro más adentro (z -2,2) y un marco de 8 rocas (pilares, dintel y bloques hacia la pared).
+- Turbo de desarrollo: CANOE.taps cuenta toques al acelerador con <450 ms entre sí; con SAVE.dev o COLAB() y ≥3, velocidad ×3 mientras se mantiene.
