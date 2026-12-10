@@ -518,3 +518,6 @@ La versión vigente es index.html (lista como app instalable).
 ## sierra.253 / uy.269 / sierra.aula.253
 - drawBigMap: marcador de la canoa (elipse + "Canoa") si SAVE.canoa y !CANOE.on. TELE(): destino {id:'canoa',k:'c'} en CANOE.x/z (anillo crema).
 - teleport(): canoeOff(p.k!=='c'); con k:'c', si landSpot queda a >30 m de la canoa, canoeHome() y se viaja al escondite.
+
+## uy.270
+- SIGNST: grupos de piedras pintadas (buceo + muestras con base). clearSignStones() corre una vez (primer updateCanoeIdle): pone en escala 0 las instancias de InstancedMesh cuyo origen queda a menos de r*.85+.35 (r = caja de la geometría × escala, se ignoran r>5) y oculta esferas/dodecaedros sueltos (<5 m) cuya caja cubre la piedra.

@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## uy.270
+- Las piedras pintadas de buceo y de muestras ya no quedan metidas adentro de arbustos, rocas o pastos: lo que las tapaba se saca (por ejemplo, junto a la cascada, en la orilla izquierda).
+
 ## sierra.253 · uy.269 · sierra.aula.253
 - La canoa aparece en el mapa grande, con su nombre, apenas la descubrís.
 - Con el teletransporte se puede ir hasta la canoa: te deja en la orilla de al lado. Si quedó lejos de tierra (por ejemplo en el mar), vuelve sola a su escondite y te lleva ahí.
