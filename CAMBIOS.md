@@ -2,6 +2,15 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.242 · uy.257
+- La canoa es más oscura por dentro, así no llama la atención desde la otra orilla. Flota un poco más alta.
+- Tiene dibujos en tinta rojiza por fuera: una guarda en zigzag con puntos y, en cada costado, un biguá volando en estilo geométrico.
+- El remero va sentado en el piso, con las piernas cruzadas, girado hacia el remo y con las dos manos en él. El remo tiene la paleta ovalada.
+- En marcha atrás, los giros son como en la camioneta.
+- Botón ↺ (tecla R) en la canoa: si quedás trancado, la canoa pasa a un lugar libre cerca.
+- El alero detrás de la cascada está abierto por la izquierda: rodeando la caída por la izquierda, llegás con la canoa hasta su costado y te bajás.
+- Modo desarrollo: tres toques seguidos al acelerador dejándolo apretado también aceleran la camioneta (hasta 2,5 veces más rápido).
+
 ## sierra.241 · uy.256
 - La canoa espera en tierra apuntando al agua, entre pastizales y unas rocas que la tapan un poco. Ningún pasto ni el piso la atraviesan. Al subirte la primera vez se desliza hacia adelante, derecho al agua.
 - El remo queda acostado adentro de la canoa mientras no la usás.

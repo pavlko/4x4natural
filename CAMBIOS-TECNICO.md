@@ -456,3 +456,10 @@ La versión vigente es index.html (lista como app instalable).
 - canoeWet al pie de la cascada: hasta FALLS.z+1.5; no bajo la caída (|x-FALLS.x|<3.7, z>FALLS.zb-1.6) ni sobre el alero (|x-ALERO.x|<4.3, z<ALERO.z+1.7). canoeAlero (<7,5 m del frente del alero) habilita 🚶 para entrar al alero (enterAlcove); leaveCave, si la canoa está a <8 m, vuelve a sentar al jugador en la canoa. FALLS.zb guarda el pie de la caída.
 - Alero: sin los planos laterales ni el techo plano; fondo oscuro más adentro (z -2,2) y un marco de 8 rocas (pilares, dintel y bloques hacia la pared).
 - Turbo de desarrollo: CANOE.taps cuenta toques al acelerador con <450 ms entre sí; con SAVE.dev o COLAB() y ≥3, velocidad ×3 mientras se mantiene.
+
+## sierra.242 / uy.257
+- Canoa: interior 0x33221a; flota a CWL+.21; sin banco. Banda pintada: SphereGeometry(θ π/2…π/2+.9) apenas mayor que el casco, CanvasTexture 1024×128 dibujada en metros (74 px/m a lo largo, 393 px/m de alto) con zigzag, puntos y dos biguáes (u=.5 y u=0/1, mirando a la proa).
+- Remero: piernas con order YXZ (1,66, ∓0,62) cruzadas, body -.5, torso girado -.55, brazos al remo; avReset() al bajar. Paleta del remo: esfera achatada.
+- Reversa: w invertido si v<-.05. canoeRescue(): busca en anillos hasta 36 m un lugar donde la canoa entra holgada (con el rumbo actual o el del arroyo); resetCar, #resetBtn (visible en body.walking.canoe) y R lo usan en canoa.
+- devTurbo(o,tin) compartido: camioneta con TB=2,5 sobre maxV y acc.
+- Alero: sin la pared ni los pilares del lado izquierdo; canoeWet deja llegar hasta x-ALERO.x=-2,6.
