@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.263 · uy.280 · sierra.aula.263
+- La foto especial de los charabones se reconoce cuando salen en la foto junto al papá ñandú (antes el papá, por ser más grande, «tapaba» a los pichones y la foto contaba solo como ñandú).
+
 ## sierra.262 · uy.279 · sierra.aula.262
 - En la laguna escondida, las madrecitas están en el agua baja cerca de donde te zambullís, en un grupo más grande, a media agua y a la vista la mayor parte del tiempo. Su pista lo dice: «En el agua baja de la orilla, cerca de donde te zambullís. Son muy chiquitas: acercate despacio».
 

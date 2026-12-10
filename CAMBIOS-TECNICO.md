@@ -559,3 +559,6 @@ La versión vigente es index.html (lista como app instalable).
 
 ## sierra.262 / uy.279 / sierra.aula.262
 - shoreGroup(…,op): con op.shallow busca el punto con agua de 0.38–0.75 m más cercano a la entrada (anchors[0]), sale el 85% del ciclo (14 s), radio 2.2 y altura max(fondo+.14, wl-.3). Solo madrecitas de la escondida (18 peces).
+
+## sierra.263 / uy.280 / sierra.aula.263
+- shootCore: chickSeen si algún charabón queda en cuadro con frac>.02; si el objetivo es el ñandú y hay chickSeen, cuenta como foto de charabones (x2).
