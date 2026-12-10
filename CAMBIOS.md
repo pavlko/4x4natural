@@ -2,6 +2,11 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.266 · uy.283 · sierra.aula.266
+- Nido de hornero: sin el arco de afuera; la boca queda al ras del barro, también vista de costado.
+- Bagre cantor más fácil de fotografiar: se asoma más tiempo y más afuera de su piedra.
+- Buceando, cerca del fondo la corriente casi no te arrastra, así se puede quedar quieto para la foto.
+
 ## sierra.265 · uy.282 · sierra.aula.265
 - Nido de hornero: la boca quedó abierta, negra y hueca hacia adentro.
 - El premio de todos los bichos dice «¡Completaste la Libreta de fauna!» y aclara que los peces y lo de abajo del agua van en la Bitácora de buceo.

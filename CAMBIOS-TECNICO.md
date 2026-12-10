@@ -572,3 +572,8 @@ La versión vigente es index.html (lista como app instalable).
 - Hornero: boca (half-disc) y borde llevados a x=.37, fuera del domo; túnel oscuro (medio cilindro abierto MeshBasic negro) hacia adentro.
 - PARTY.bichos: textos de Libreta de fauna.
 - Buceo en inCurtain: k=.06+.8·clamp((altura sobre el fondo-.25)/1.1); toast menciona el fondo.
+
+## sierra.266 / uy.283 / sierra.aula.266
+- Hornero: sin rim; domo sin ondulación en la zona de la boca; boca en grupo inclinado (rot z .3) al ras de la superficie.
+- Bagrecito: ciclo 12 s, afuera el 75%, posición rx+.55+.75·out (fuera de la roca), oculto solo con out<.15.
+- Buceo: deriva fuera de la cascada k=.04+.26·kf (kf=altura sobre el fondo normalizada).
