@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.252 · uy.268 · sierra.aula.252
+- Arreglado: si estabas en la canoa y viajabas por el mapa, el juego seguía creyendo que remabas: caminar no respondía y quedaba el remo-timón en vez del volante. Ahora viajar te saca de la canoa (que vuelve a su lugar), y si algo así vuelve a pasar el juego lo corrige solo.
+
 ## sierra.251 · uy.267 · sierra.aula.251
 - La castañeta tiene la aleta de arriba a lo largo del cuerpo, como corresponde (estaba atravesada).
 - La plataforma del alero detrás de la cascada se apoya sobre rocas grandes, y otras más chicas le tapan el borde recto.

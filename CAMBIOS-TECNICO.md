@@ -511,3 +511,6 @@ La versión vigente es index.html (lista como app instalable).
 - Castañeta: sin la rotación extra de la aleta dorsal (dorsalCastGeo ya viene girada); las tres apariciones.
 - Alero: 4 rocas grandes bajo la plataforma y 7 chicas en el borde.
 - uy: piedra de buceo en el ancla de la orilla (0,6 m hacia tierra); stoneBase(g) agrega una roca debajo si el suelo más bajo del contorno queda por debajo de la base.
+
+## sierra.252 / uy.268 / sierra.aula.252
+- teleport(): sale del buceo desde la canoa y llama a canoeOff(true) antes de terminar el modo caminar. updateWalkUI: si CANOE.on sin WALK.on ni buceo, canoeOff(true); si queda body.canoe sin canoa, se quita.
