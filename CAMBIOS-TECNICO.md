@@ -556,3 +556,6 @@ La versión vigente es index.html (lista como app instalable).
 
 ## sierra.261 / uy.278 / sierra.aula.261
 - findCard: botones data-k ver (pri, naranja: VIEW_NB=kind y toggleBook) y bit (sec: SAVE.openNb=kind); .idx ✕ y click afuera = ok (no toca openNb).
+
+## sierra.262 / uy.279 / sierra.aula.262
+- shoreGroup(…,op): con op.shallow busca el punto con agua de 0.38–0.75 m más cercano a la entrada (anchors[0]), sale el 85% del ciclo (14 s), radio 2.2 y altura max(fondo+.14, wl-.3). Solo madrecitas de la escondida (18 peces).

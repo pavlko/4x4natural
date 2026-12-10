@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.262 · uy.279 · sierra.aula.262
+- En la laguna escondida, las madrecitas están en el agua baja cerca de donde te zambullís, en un grupo más grande, a media agua y a la vista la mayor parte del tiempo. Su pista lo dice: «En el agua baja de la orilla, cerca de donde te zambullís. Son muy chiquitas: acercate despacio».
+
 ## sierra.261 · uy.278 · sierra.aula.261
 - Carteles del baúl y del microscopio: el botón naranja abre la libreta nueva para verla; el otro sigue jugando y la lleva abierta. Tienen una ✕ para cerrar; cerrándolos con la ✕ o tocando afuera, sigue abierta la libreta que llevabas antes.
 
