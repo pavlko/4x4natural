@@ -567,3 +567,8 @@ La versión vigente es index.html (lista como app instalable).
 - shoreGroup shallow para madrecitas en todas las lagunas: punto con 0.38–0.65 m de agua, radio de salida .9, altura wl-.12 (mín. fondo+.1).
 - Hornero: domo SphereGeometry suave con ondulación leve y textura de canvas porosa; sin las 22 esferas; el borde de la entrada usa el mismo material.
 - stoneFace(g,kind) compartida por standStone y stonePic(kind) (dataURL de la piedra pintada) para el .idst de findCard.
+
+## sierra.265 / uy.282 / sierra.aula.265
+- Hornero: boca (half-disc) y borde llevados a x=.37, fuera del domo; túnel oscuro (medio cilindro abierto MeshBasic negro) hacia adentro.
+- PARTY.bichos: textos de Libreta de fauna.
+- Buceo en inCurtain: k=.06+.8·clamp((altura sobre el fondo-.25)/1.1); toast menciona el fondo.

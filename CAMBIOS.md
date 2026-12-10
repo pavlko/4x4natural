@@ -2,6 +2,11 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.265 · uy.282 · sierra.aula.265
+- Nido de hornero: la boca quedó abierta, negra y hueca hacia adentro.
+- El premio de todos los bichos dice «¡Completaste la Libreta de fauna!» y aclara que los peces y lo de abajo del agua van en la Bitácora de buceo.
+- Buceando, pegado al fondo se puede pasar por debajo de la cascada hacia atrás: el empuje es fuerte a media agua y casi nada junto al fondo.
+
 ## sierra.264 · uy.281 · sierra.aula.264
 - Madrecitas: en las dos lagunas nadan cerca de la superficie, pero solo en el agua baja de la orilla, cerca de donde te zambullís.
 - El nido del hornero tiene la superficie lisa y porosa, sin pelotitas sueltas.
