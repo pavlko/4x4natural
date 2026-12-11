@@ -596,3 +596,6 @@ La versión vigente es index.html (lista como app instalable).
 
 ## sierra.270 / uy.287 / sierra.aula.270
 - CUST.yaw/pitch/zoom con arrastre (pointer capture) y rueda; sin CUST.a; el avatar no se balancea. Se quitó el pointerdown del canvas que cerraba personalizar.
+
+## uy.288
+- XRT: botón #xrBtn solo si isSessionSupported('immersive-vr'); requestSession con optionalFeatures dom-overlay (root #xrOv) y local-floor; cámara dentro de XRT.dolly (posición de la camioneta o del avatar, rumbo); renderer.setAnimationLoop(loop) y loop deja de pedir rAF mientras XRT.on; squeeze o «Salir de VR» terminan; al terminar, announce con domOverlayState.

@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## uy.288
+- Prueba de VR: en navegadores con VR (como el de la Quest) aparece un botón «🥽 VR» que entra al modo inmersivo, parado en la camioneta o donde estés caminando, para probar si el visor muestra el HTML adentro (DOM Overlay). Al salir, un cartel dice si anduvo.
+
 ## sierra.270 · uy.287 · sierra.aula.270
 - Personalizar: la cámara ya no gira sola. Arrastrando se la mueve alrededor de la camioneta o del explorador/a, y hacia arriba para verlos desde lo alto; con la rueda del mouse se acerca. Solo se sale tocando «Listo».
 
