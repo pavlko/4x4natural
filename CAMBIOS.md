@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.268 · uy.285 · sierra.aula.268
+- «El pozo del arroyo» pasa a llamarse «El remanso del arroyo», igual que su lugar de buceo y su sitio de muestras (antes «El arroyo, arriba del paso»). Las partidas guardadas lo conservan.
+
 ## sierra.267 · uy.284 · sierra.aula.267
 - Cueva: las pinturas que quedaban flotando en la boca del túnel ahora están sobre la pared.
 - Cuaderno: el microscopio estaba en la tapera del naturalista (no en la casita del pescador). La nota de los naturalistas y el link a Larrañaga pasaron al hallazgo del microscopio.

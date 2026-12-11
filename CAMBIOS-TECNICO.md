@@ -586,3 +586,6 @@ La versión vigente es index.html (lista como app instalable).
 - deadTree(g,ctrl,seed,r0) con azar propio (no consume rnd): postes de la viudita, perchas del martín y RAMAS.
 - beside(an,cx,cz,wl): piedra de muestras a 5–8 m de lado sobre la orilla, con agua a <3.5 m; manantial se acerca al agua sin tocar rnd.
 - partyBook cierra SCOPE.
+
+## sierra.268 / uy.285 / sierra.aula.268
+- Solo nombres: PLACES pozo, DIVES medio y MSITES arroyo → «El remanso del arroyo» (ids sin cambios); nota del buceo.
