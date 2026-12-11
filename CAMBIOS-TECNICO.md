@@ -602,3 +602,7 @@ La versión vigente es index.html (lista como app instalable).
 
 ## uy.289
 - XRT: local-floor (fallback local +1.2), dolly en la camioneta (H+.45) o el avatar, yaw con snap de 30°; joysticks → keys/T.moveX/Y; tableta CanvasTexture en el grip izquierdo, rayo derecho con raycast a botones; foto: cámara de la cabeza → WebGLRenderTarget 640×400 con xr desactivado, grabThumb temporal y shootCore con photo=true; toast espejado en la tableta; sky sigue al dolly; diagnóstico fps y posición.
+
+## uy.290
+- XRT ahora es window.XRT (el loop lo buscaba en window y nunca llamaba pose(): dolly en el origen y el rAF de la ventana seguía corriendo junto al de XR → doble render, un ojo sin algunas cosas).
+- Controles: listeners antes de setSession (los 'connected' se disparan durante setSession) y XRT.bind por inputSources en cada cuadro; squeezestart derecho sale.

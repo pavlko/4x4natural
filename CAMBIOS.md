@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## uy.290
+- VR: arreglado que aparecías en el centro del mundo (sobre el arroyo) en vez de en la camioneta, que los controles no hacían nada ni se veían, y que algunas cosas se veían en un solo ojo.
+
 ## uy.289
 - VR (en prueba): con «🥽 VR» entrás sentado en la camioneta (o parado donde caminás), a tu altura real. En la mano izquierda aparece una tableta con el contador, el lugar, los avisos del juego y tres botones: Foto, Caminar/Camioneta y Salir. Con el gatillo derecho sacás foto de lo que estás mirando (cuenta igual que una foto normal) o tocás los botones de la tableta apuntando. Joystick izquierdo: manejar o caminar; derecho: girar de a saltos. Agarre derecho: salir.
 - Ya no se pide el DOM Overlay (la Quest no lo muestra).
