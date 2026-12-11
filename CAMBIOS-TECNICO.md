@@ -622,3 +622,6 @@ La versión vigente es index.html (lista como app instalable).
 
 ## uy.295
 - XRT.ph = agarre derecho; XRT.frame: plano con canvas hijo de la cámara a 1 m (fov 55, 1.6), objetivo cada 200 ms con cámara auxiliar desde la pose de la cabeza; resultado comparando SAVE.found antes/después. Gatillo: foto solo con el agarre; si no, botones de la tableta. El agarre ya no sale de VR.
+
+## uy.296
+- XRT.starting evita requestSession doble (error «already an active immersive XRSession»); termina una sesión previa; si setSession falla dos veces, ses.end() y announce.

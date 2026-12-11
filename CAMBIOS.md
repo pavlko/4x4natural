@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## uy.296
+- VR: el botón no se puede apretar dos veces mientras se abre la sesión (muestra «🥽 …»); si ya hay una sesión abierta, avisa que mires dentro del visor; si la VR no logra empezar, la cierra y dice por qué.
+
 ## uy.295
 - VR: la cámara de fotos se usa manteniendo el agarre derecho. Aparece el encuadre: blanco si no hay nada, naranja con el nombre si apuntás a un bicho que ya conocés, o «¿? algo que no conocés» si es nuevo. El gatillo saca la foto y ahí mismo dice si salió bien, o «✦ ¡Especie nueva!» si no la tenías. Para salir de VR, el botón Salir de la tableta.
 
