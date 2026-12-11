@@ -11,9 +11,7 @@
   <img src="capturas/cuaderno-de-campo.jpg" width="200" alt="El cuaderno de campo">
   <img src="capturas/ficha-bigua.jpg" width="200" alt="La ficha del biguá en el cuaderno">
 </p>
-<p align="center">
-  <img src="capturas/PC-canoa.png" width="800" alt="Si encontrás la canoa, en PC">
-</p>
+
 Un juego de **Insight Reality**, hecho por Pablo Bounous con amor para sus hijos, y para todos los hijos.
 
 Manejá una 4x4 eléctrica por la sierra y el humedal del este de Uruguay y fotografiá los bichos donde viven. Algunos están a la vista; otros, en lugares que hay que encontrar: una quebrada con cascada, una cueva con pinturas, una laguna escondida, un alero detrás del agua. Hay buceo, una canoa, un microscopio, hallazgos de los primeros habitantes, logros y fotos especiales.
@@ -65,3 +63,7 @@ Idea, diseño y dirección: Pablo Bounous (Insight Reality). Programado conversa
 
 ## Licencia
 Código bajo licencia MIT (ver `LICENSE`). Si publicás tu propia versión, te pedimos que le pongas otro nombre y que menciones de dónde salió.
+
+<p align="center">
+  <img src="capturas/PC-canoa.png" width="800" alt="Si encontrás la canoa, en PC">
+</p>
