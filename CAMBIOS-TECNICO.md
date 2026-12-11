@@ -577,3 +577,12 @@ La versión vigente es index.html (lista como app instalable).
 - Hornero: sin rim; domo sin ondulación en la zona de la boca; boca en grupo inclinado (rot z .3) al ras de la superficie.
 - Bagrecito: ciclo 12 s, afuera el 75%, posición rx+.55+.75·out (fuera de la roca), oculto solo con out<.15.
 - Buceo: deriva fuera de la cascada k=.04+.26·kf (kf=altura sobre el fondo normalizada).
+
+## sierra.267 / uy.284 / sierra.aula.267
+- Pinturas: slots positivos de la fila media en 98/112/126/140° y el bajo en 134° (los de 148° quedaban sobre la abertura del túnel).
+- placeInShot: p.hs (alturas a probar; cascada 1.5–13 m); puntaje .5+.5·dc/r si estás adentro, .3+1.4·|centro| si se ve.
+- shootCore: antA también muestreando ANTS.curve (24 puntos); si no hay otro objetivo y la hormiga es grande, cuenta.
+- otterDetail(g,b,y0,hy,hz) para lobito en tierra y bajo el agua.
+- deadTree(g,ctrl,seed,r0) con azar propio (no consume rnd): postes de la viudita, perchas del martín y RAMAS.
+- beside(an,cx,cz,wl): piedra de muestras a 5–8 m de lado sobre la orilla, con agua a <3.5 m; manantial se acerca al agua sin tocar rnd.
+- partyBook cierra SCOPE.

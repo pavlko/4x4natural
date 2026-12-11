@@ -2,6 +2,16 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.267 · uy.284 · sierra.aula.267
+- Cueva: las pinturas que quedaban flotando en la boca del túnel ahora están sobre la pared.
+- Cuaderno: el microscopio estaba en la tapera del naturalista (no en la casita del pescador). La nota de los naturalistas y el link a Larrañaga pasaron al hallazgo del microscopio.
+- La foto de la cascada se reconoce también de lejos y aunque los árboles tapen la base; y si apuntás a un lugar, cuenta ese aunque estés parado en otro.
+- La foto especial de las hormigas con su hormiguero se reconoce con cualquier parte del camino de hormigas en cuadro.
+- Lobito de río con patas de atrás estiradas y pies palmeados, manitos adelante, ojos, nariz, bigotes y garganta clara.
+- Los palos donde se posan la viudita y el martín pescador, y las ramas sobre el arroyo, ahora son árboles secos torcidos y ramificados, distintos entre sí.
+- Las piedras de muestras quedan unos metros al costado de las de buceo, pegadas al agua.
+- Al completar el microscopio, «Ver en el cuaderno» cierra la vista del microscopio.
+
 ## sierra.266 · uy.283 · sierra.aula.266
 - Nido de hornero: sin el arco de afuera; la boca queda al ras del barro, también vista de costado.
 - Bagre cantor más fácil de fotografiar: se asoma más tiempo y más afuera de su piedra.
