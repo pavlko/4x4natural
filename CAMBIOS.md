@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## uy.293
+- VR en tercera persona: quedás atrás y arriba de la camioneta (o del explorador/a si caminás), y la vista gira suave cuando dobla. La foto muestra un destello blanco y escribe abajo qué registró, o que no había nada.
+
 ## uy.292
 - VR más liviano: se dibuja hasta unos 170 m (con niebla para que no se note el corte) y con menos resolución; en una prueba, la mitad de trabajo por cuadro. La línea de diagnóstico muestra también el estado del visor y cuántas piezas se dibujan, y avisa si no hay controles (botón Meta y Reanudar).
 

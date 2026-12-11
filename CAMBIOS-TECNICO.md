@@ -613,3 +613,6 @@ La versión vigente es index.html (lista como app instalable).
 
 ## uy.292
 - XR: camera.far=170, niebla 90–165, sky.scale ×.155, framebuffer .5; sin 'hand-tracking' en optionalFeatures (prueba por los inputSources vacíos al entrar); diagnóstico con visibilityState y renderer.info.render.calls.
+
+## uy.293
+- XRT.pose: dolly 7 m atrás y 2.6 m arriba de la camioneta (3.2/0.9 del avatar), rumbo suavizado XRT.cy; avatar visible. Foto: plano blanco hijo de la cámara que se desvanece en 250 ms y texto del resultado en el HUD.
