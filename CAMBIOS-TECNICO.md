@@ -616,3 +616,6 @@ La versión vigente es index.html (lista como app instalable).
 
 ## uy.293
 - XRT.pose: dolly 7 m atrás y 2.6 m arriba de la camioneta (3.2/0.9 del avatar), rumbo suavizado XRT.cy; avatar visible. Foto: plano blanco hijo de la cámara que se desvanece en 250 ms y texto del resultado en el HUD.
+
+## uy.294
+- XRT.fp (por defecto): ojo en truck.localToWorld(-.42,1.8,.3) o en la cabeza de AV (Box3, cada 0.5 s) con AV oculto; offset de la cabeza (hx,hy,hz) medido los primeros 2.5 s de camera.position local; XRT.hide oculta truck.userData.glass y spare. pose3 = tercera persona; post = controles, rayo, fps.

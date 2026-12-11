@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## uy.294
+- VR en primera persona: en la camioneta vas sentado en el asiento del conductor (sin los vidrios ni la rueda de auxilio, que tapaban la vista); caminando y en la canoa, en la cabeza del explorador/a (que no se dibuja). La altura se ajusta sola a tu cabeza, sentado o parado. Botón 👁 en la tableta para cambiar a tercera persona y volver. La tableta de respaldo solo aparece si el visor no ve ningún control izquierdo, y más cerca.
+
 ## uy.293
 - VR en tercera persona: quedás atrás y arriba de la camioneta (o del explorador/a si caminás), y la vista gira suave cuando dobla. La foto muestra un destello blanco y escribe abajo qué registró, o que no había nada.
 
