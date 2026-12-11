@@ -628,3 +628,6 @@ La versión vigente es index.html (lista como app instalable).
 
 ## uy.297
 - Si existe navigator.xr, se crea antes el contexto webgl2 con xrCompatible:true (y powerPreference high-performance) para que three lo reuse; makeXRCompatible en setSession cambiaba de adaptador y perdía el contexto (getContextAttributes() null → «reading xrCompatible»). Chequeo de isContextLost antes de pedir la sesión.
+
+## uy.298
+- setAnimationLoop envuelto en try/catch con contador de cuadros y errores; #xrBtn muestra cuadros, visibilityState y errores cada segundo.

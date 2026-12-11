@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## uy.298
+- VR: mientras estás en VR, el botón de la pantalla de la PC muestra cuántos cuadros se dibujaron, el estado del visor y si hubo errores (que también aparecen en un cartel), para diagnosticar la pantalla negra con Link.
+
 ## uy.297
 - VR con la PC y Link: el juego prepara el dibujo para VR desde que se abre, así no se pierde (pantalla negra) al entrar. Si igual se pierde, avisa que recargues.
 
