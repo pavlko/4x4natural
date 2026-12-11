@@ -634,3 +634,9 @@ La versión vigente es index.html (lista como app instalable).
 
 ## uy.299
 - Revertido el contexto webgl2 previo con xrCompatible/high-performance (navigator.xr existe en todo Chrome de escritorio: afectaba a todos; en la PC de prueba, con la placa dedicada y su driver, el terreno salía negro).
+
+## uy.300
+- XRT.hide oculta también techo, barandas (truck.userData.roof) y cajones en 1ª persona.
+- Visor en el control derecho: WebGLRenderTarget 384x240 renderizado cada 2 cuadros desde XRT.pc con la pose del control y fov XRT.zf (6–60); marco y textos sobre el visor. Objetivo y XRT.shoot usan esa pose y ese fov. Joystick derecho y = zoom mientras se agarra; giro por pasos sólo sin agarre.
+- Tableta con botones contextuales (XRT.ctxBtns) que clickean #diveBtn/#canoeBtn/#walkBtn/#carBtn/#backCar.
+- Buceo en VR: dolly en DIVE.pos con yaw fijo + giro por pasos; photoYaw/photoPitch siguen la cabeza para nadar hacia donde mirás; foto bajo el agua con shootDive() y aviso de pez nuevo.

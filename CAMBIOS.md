@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## uy.300
+Realidad virtual (prueba): en primera persona la camioneta va sin techo; la cámara de fotos se lleva en la mano derecha, con visor propio y zoom con el joystick derecho; en VR se puede subir a la canoa y bucear, con botones que aparecen en la tableta según dónde estés.
+
 ## uy.299
 - Se deshace lo de uy.297: preparar el dibujo para VR desde el inicio hacía que en algunas PC el juego usara otra placa de video y el suelo se viera negro, también sin entrar en VR.
 
