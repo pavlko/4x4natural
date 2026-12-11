@@ -2,6 +2,10 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## uy.289
+- VR (en prueba): con «🥽 VR» entrás sentado en la camioneta (o parado donde caminás), a tu altura real. En la mano izquierda aparece una tableta con el contador, el lugar, los avisos del juego y tres botones: Foto, Caminar/Camioneta y Salir. Con el gatillo derecho sacás foto de lo que estás mirando (cuenta igual que una foto normal) o tocás los botones de la tableta apuntando. Joystick izquierdo: manejar o caminar; derecho: girar de a saltos. Agarre derecho: salir.
+- Ya no se pide el DOM Overlay (la Quest no lo muestra).
+
 ## uy.288
 - Prueba de VR: en navegadores con VR (como el de la Quest) aparece un botón «🥽 VR» que entra al modo inmersivo, parado en la camioneta o donde estés caminando, para probar si el visor muestra el HTML adentro (DOM Overlay). Al salir, un cartel dice si anduvo.
 

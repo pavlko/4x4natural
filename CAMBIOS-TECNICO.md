@@ -599,3 +599,6 @@ La versión vigente es index.html (lista como app instalable).
 
 ## uy.288
 - XRT: botón #xrBtn solo si isSessionSupported('immersive-vr'); requestSession con optionalFeatures dom-overlay (root #xrOv) y local-floor; cámara dentro de XRT.dolly (posición de la camioneta o del avatar, rumbo); renderer.setAnimationLoop(loop) y loop deja de pedir rAF mientras XRT.on; squeeze o «Salir de VR» terminan; al terminar, announce con domOverlayState.
+
+## uy.289
+- XRT: local-floor (fallback local +1.2), dolly en la camioneta (H+.45) o el avatar, yaw con snap de 30°; joysticks → keys/T.moveX/Y; tableta CanvasTexture en el grip izquierdo, rayo derecho con raycast a botones; foto: cámara de la cabeza → WebGLRenderTarget 640×400 con xr desactivado, grabThumb temporal y shootCore con photo=true; toast espejado en la tableta; sky sigue al dolly; diagnóstico fps y posición.
