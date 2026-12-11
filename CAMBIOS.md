@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## uy.291
+- VR: los bichos se ven en los dos ojos. Más liviano en VR (menos resolución, sin sombras, menos distancia de dibujo). Los botones de los controles se leen directamente; si la tableta no aparece en la mano izquierda, se pone abajo frente a la vista y se apunta con la cabeza. Abajo de la vista hay una línea de diagnóstico con los fps y lo que el visor dice de cada control.
+
 ## uy.290
 - VR: arreglado que aparecías en el centro del mundo (sobre el arroyo) en vez de en la camioneta, que los controles no hacían nada ni se veían, y que algunas cosas se veían en un solo ojo.
 

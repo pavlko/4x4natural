@@ -606,3 +606,7 @@ La versión vigente es index.html (lista como app instalable).
 ## uy.290
 - XRT ahora es window.XRT (el loop lo buscaba en window y nunca llamaba pose(): dolly en el origen y el rAF de la ventana seguía corriendo junto al de XR → doble render, un ojo sin algunas cosas).
 - Controles: listeners antes de setSession (los 'connected' se disparan durante setSession) y XRT.bind por inputSources en cada cuadro; squeezestart derecho sale.
+
+## uy.291
+- animalLOD usa la posición del dolly en XR y manda los bichos lejanos a la capa 7 (las cámaras XR usan las capas 1 y 2: la capa 1 se veía solo en el ojo izquierdo).
+- XR: setFramebufferScaleFactor(.6), sun.castShadow=false, LODK≤.6; gatillo/agarre leídos de gamepad.buttons con detección de flanco; tableta de respaldo en la cámara; HUD de diagnóstico hijo de la cámara.
