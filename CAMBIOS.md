@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.269 · uy.286 · sierra.aula.269
+- El remanso del arroyo se reconoce: el agua está casi quieta, hay camalotes flotando contra una orilla (con alguna flor lila), un sauce criollo inclinado sobre el agua con sus ramas colgando, y una laja grande y plana en la orilla.
+
 ## sierra.268 · uy.285 · sierra.aula.268
 - «El pozo del arroyo» pasa a llamarse «El remanso del arroyo», igual que su lugar de buceo y su sitio de muestras (antes «El arroyo, arriba del paso»). Las partidas guardadas lo conservan.
 

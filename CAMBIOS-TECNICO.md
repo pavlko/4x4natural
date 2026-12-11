@@ -589,3 +589,7 @@ La versión vigente es index.html (lista como app instalable).
 
 ## sierra.268 / uy.285 / sierra.aula.268
 - Solo nombres: PLACES pozo, DIVES medio y MSITES arroyo → «El remanso del arroyo» (ids sin cambios); nota del buceo.
+
+## sierra.269 / uy.286 / sierra.aula.269
+- canoeCur: ×(1-.7·(1-ss(6,16,|z-18|))) alrededor del remanso (z=18).
+- REMANSO: orilla opuesta a la piedra de buceo; sauce (deadTree seg + copa con lóbulos y 150 tiras colgantes), laja (dodecaedro aplastado), 70 camalotes instanciados en el agua junto a esa orilla. Azar propio (no consume rnd).
