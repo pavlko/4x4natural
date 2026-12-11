@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## uy.292
+- VR más liviano: se dibuja hasta unos 170 m (con niebla para que no se note el corte) y con menos resolución; en una prueba, la mitad de trabajo por cuadro. La línea de diagnóstico muestra también el estado del visor y cuántas piezas se dibujan, y avisa si no hay controles (botón Meta y Reanudar).
+
 ## uy.291
 - VR: los bichos se ven en los dos ojos. Más liviano en VR (menos resolución, sin sombras, menos distancia de dibujo). Los botones de los controles se leen directamente; si la tableta no aparece en la mano izquierda, se pone abajo frente a la vista y se apunta con la cabeza. Abajo de la vista hay una línea de diagnóstico con los fps y lo que el visor dice de cada control.
 

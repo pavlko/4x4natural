@@ -610,3 +610,6 @@ La versión vigente es index.html (lista como app instalable).
 ## uy.291
 - animalLOD usa la posición del dolly en XR y manda los bichos lejanos a la capa 7 (las cámaras XR usan las capas 1 y 2: la capa 1 se veía solo en el ojo izquierdo).
 - XR: setFramebufferScaleFactor(.6), sun.castShadow=false, LODK≤.6; gatillo/agarre leídos de gamepad.buttons con detección de flanco; tableta de respaldo en la cámara; HUD de diagnóstico hijo de la cámara.
+
+## uy.292
+- XR: camera.far=170, niebla 90–165, sky.scale ×.155, framebuffer .5; sin 'hand-tracking' en optionalFeatures (prueba por los inputSources vacíos al entrar); diagnóstico con visibilityState y renderer.info.render.calls.
