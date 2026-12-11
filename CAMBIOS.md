@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## uy.295
+- VR: la cámara de fotos se usa manteniendo el agarre derecho. Aparece el encuadre: blanco si no hay nada, naranja con el nombre si apuntás a un bicho que ya conocés, o «¿? algo que no conocés» si es nuevo. El gatillo saca la foto y ahí mismo dice si salió bien, o «✦ ¡Especie nueva!» si no la tenías. Para salir de VR, el botón Salir de la tableta.
+
 ## uy.294
 - VR en primera persona: en la camioneta vas sentado en el asiento del conductor (sin los vidrios ni la rueda de auxilio, que tapaban la vista); caminando y en la canoa, en la cabeza del explorador/a (que no se dibuja). La altura se ajusta sola a tu cabeza, sentado o parado. Botón 👁 en la tableta para cambiar a tercera persona y volver. La tableta de respaldo solo aparece si el visor no ve ningún control izquierdo, y más cerca.
 

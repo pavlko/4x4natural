@@ -619,3 +619,6 @@ La versión vigente es index.html (lista como app instalable).
 
 ## uy.294
 - XRT.fp (por defecto): ojo en truck.localToWorld(-.42,1.8,.3) o en la cabeza de AV (Box3, cada 0.5 s) con AV oculto; offset de la cabeza (hx,hy,hz) medido los primeros 2.5 s de camera.position local; XRT.hide oculta truck.userData.glass y spare. pose3 = tercera persona; post = controles, rayo, fps.
+
+## uy.295
+- XRT.ph = agarre derecho; XRT.frame: plano con canvas hijo de la cámara a 1 m (fov 55, 1.6), objetivo cada 200 ms con cámara auxiliar desde la pose de la cabeza; resultado comparando SAVE.found antes/después. Gatillo: foto solo con el agarre; si no, botones de la tableta. El agarre ya no sale de VR.
