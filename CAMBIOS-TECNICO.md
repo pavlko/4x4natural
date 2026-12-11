@@ -631,3 +631,6 @@ La versión vigente es index.html (lista como app instalable).
 
 ## uy.298
 - setAnimationLoop envuelto en try/catch con contador de cuadros y errores; #xrBtn muestra cuadros, visibilityState y errores cada segundo.
+
+## uy.299
+- Revertido el contexto webgl2 previo con xrCompatible/high-performance (navigator.xr existe en todo Chrome de escritorio: afectaba a todos; en la PC de prueba, con la placa dedicada y su driver, el terreno salía negro).

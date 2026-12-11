@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## uy.299
+- Se deshace lo de uy.297: preparar el dibujo para VR desde el inicio hacía que en algunas PC el juego usara otra placa de video y el suelo se viera negro, también sin entrar en VR.
+
 ## uy.298
 - VR: mientras estás en VR, el botón de la pantalla de la PC muestra cuántos cuadros se dibujaron, el estado del visor y si hubo errores (que también aparecen en un cartel), para diagnosticar la pantalla negra con Link.
 
