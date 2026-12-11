@@ -593,3 +593,6 @@ La versión vigente es index.html (lista como app instalable).
 ## sierra.269 / uy.286 / sierra.aula.269
 - canoeCur: ×(1-.7·(1-ss(6,16,|z-18|))) alrededor del remanso (z=18).
 - REMANSO: orilla opuesta a la piedra de buceo; sauce (deadTree seg + copa con lóbulos y 150 tiras colgantes), laja (dodecaedro aplastado), 70 camalotes instanciados en el agua junto a esa orilla. Azar propio (no consume rnd).
+
+## sierra.270 / uy.287 / sierra.aula.270
+- CUST.yaw/pitch/zoom con arrastre (pointer capture) y rueda; sin CUST.a; el avatar no se balancea. Se quitó el pointerdown del canvas que cerraba personalizar.

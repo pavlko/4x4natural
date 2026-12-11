@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.270 · uy.287 · sierra.aula.270
+- Personalizar: la cámara ya no gira sola. Arrastrando se la mueve alrededor de la camioneta o del explorador/a, y hacia arriba para verlos desde lo alto; con la rueda del mouse se acerca. Solo se sale tocando «Listo».
+
 ## sierra.269 · uy.286 · sierra.aula.269
 - El remanso del arroyo se reconoce: el agua está casi quieta, hay camalotes flotando contra una orilla (con alguna flor lila), un sauce criollo inclinado sobre el agua con sus ramas colgando, y una laja grande y plana en la orilla.
 
