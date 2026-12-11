@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## uy.297
+- VR con la PC y Link: el juego prepara el dibujo para VR desde que se abre, así no se pierde (pantalla negra) al entrar. Si igual se pierde, avisa que recargues.
+
 ## uy.296
 - VR: el botón no se puede apretar dos veces mientras se abre la sesión (muestra «🥽 …»); si ya hay una sesión abierta, avisa que mires dentro del visor; si la VR no logra empezar, la cierra y dice por qué.
 

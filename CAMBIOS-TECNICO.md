@@ -625,3 +625,6 @@ La versión vigente es index.html (lista como app instalable).
 
 ## uy.296
 - XRT.starting evita requestSession doble (error «already an active immersive XRSession»); termina una sesión previa; si setSession falla dos veces, ses.end() y announce.
+
+## uy.297
+- Si existe navigator.xr, se crea antes el contexto webgl2 con xrCompatible:true (y powerPreference high-performance) para que three lo reuse; makeXRCompatible en setSession cambiaba de adaptador y perdía el contexto (getContextAttributes() null → «reading xrCompatible»). Chequeo de isContextLost antes de pedir la sesión.
