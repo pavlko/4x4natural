@@ -640,3 +640,8 @@ La versión vigente es index.html (lista como app instalable).
 - Visor en el control derecho: WebGLRenderTarget 384x240 renderizado cada 2 cuadros desde XRT.pc con la pose del control y fov XRT.zf (6–60); marco y textos sobre el visor. Objetivo y XRT.shoot usan esa pose y ese fov. Joystick derecho y = zoom mientras se agarra; giro por pasos sólo sin agarre.
 - Tableta con botones contextuales (XRT.ctxBtns) que clickean #diveBtn/#canoeBtn/#walkBtn/#carBtn/#backCar.
 - Buceo en VR: dolly en DIVE.pos con yaw fijo + giro por pasos; photoYaw/photoPitch siguen la cabeza para nadar hacia donde mirás; foto bajo el agua con shootDive() y aviso de pez nuevo.
+
+## sierra.271 · uy.301 · sierra.aula.271
+- Exportar: JSON {juego:'Safari Gaucho',formato:1,version,fecha,nombre,save:SAVE,pos} descargado como safari-gaucho-<nombre>-<versión>-<fecha>.json.
+- Importar: input file oculto; valida juego y save.found; crea perfil nuevo (nombre sin repetir) en SAVE_KEY_<id>; la posición sólo se trae si el mapa es de la misma línea (uy vs sierra). Si el único perfil es el inicial vacío y sin nombre, se reemplaza.
+- Desde esta versión sierra y aula se editan sobre el index.html publicado (el fuente est.html se perdió con el contenedor).

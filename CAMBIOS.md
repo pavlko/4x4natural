@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.271 · uy.301 · sierra.aula.271
+En la pantalla de inicio hay dos botones nuevos: «Guardar jugador en archivo» baja un archivo con todo el progreso del jugador elegido, y «Traer jugador de archivo» lo carga como un jugador nuevo, sin pisar a ningún otro. Sirve para pasar un jugador de un aparato a otro o de una versión a otra (por ejemplo de sierra a uy, o de la laptop de la escuela a la casa).
+
 ## uy.300
 Realidad virtual (prueba): en primera persona la camioneta va sin techo; la cámara de fotos se lleva en la mano derecha, con visor propio y zoom con el joystick derecho; en VR se puede subir a la canoa y bucear, con botones que aparecen en la tableta según dónde estés.
 
