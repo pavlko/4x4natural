@@ -645,3 +645,6 @@ La versión vigente es index.html (lista como app instalable).
 - Exportar: JSON {juego:'Safari Gaucho',formato:1,version,fecha,nombre,save:SAVE,pos} descargado como safari-gaucho-<nombre>-<versión>-<fecha>.json.
 - Importar: input file oculto; valida juego y save.found; crea perfil nuevo (nombre sin repetir) en SAVE_KEY_<id>; la posición sólo se trae si el mapa es de la misma línea (uy vs sierra). Si el único perfil es el inicial vacío y sin nombre, se reemplaza.
 - Desde esta versión sierra y aula se editan sobre el index.html publicado (el fuente est.html se perdió con el contenedor).
+
+## sierra.272 · uy.302 · sierra.aula.272
+- Importar ya no borra el perfil inicial vacío; si no tiene nombre se le pone «Jugador 1».

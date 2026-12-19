@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.272 · uy.302 · sierra.aula.272
+Al traer un jugador de archivo, el jugador del principio ya no se reemplaza nunca, aunque esté vacío: queda como «Jugador 1» y el traído se suma al lado.
+
 ## sierra.271 · uy.301 · sierra.aula.271
 En la pantalla de inicio hay dos botones nuevos: «Guardar jugador en archivo» baja un archivo con todo el progreso del jugador elegido, y «Traer jugador de archivo» lo carga como un jugador nuevo, sin pisar a ningún otro. Sirve para pasar un jugador de un aparato a otro o de una versión a otra (por ejemplo de sierra a uy, o de la laptop de la escuela a la casa).
 
