@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.276 · uy.306 · sierra.aula.276
+La Bitácora de buceo tiene dos secciones, Mapa y Peces, y la Libreta del microscopio otras dos, Lugares de muestras y Especies; en los mapas se marcan los lugares que ya encontraste, y Lugares del cuaderno de campo también tiene su mapa. Arriba en el cuaderno, el libro abierto muestra su ícono y contador, como en el juego. El dibujo de la canoa vuelve a estar cerca de la proa, ahora sin cortarse, y el yacaré mira hacia adelante. Después de usar la goma se puede volver a elegir el color propio. En Los primeros habitantes la ayuda ya no pide especies.
+
 ## sierra.275 · uy.305 · sierra.aula.275
 Las pistas que indican para dónde ir muestran una flecha al principio. En el cuaderno, arriba se ven los libros igual que en el juego: el que estás mirando abierto, con su nombre y contador, y los demás como lomos. El cartel de bicho nuevo trae la foto que sacaste. El diario termina con tu dibujo en la misma hoja y tu nombre como firma, y ya no tiene el botón de la Libreta de fauna.
 La canoa tiene colores (casco y pintura) y el dibujo queda en el medio, sin cortarse; tu propio dibujo lleva la estela de fondo y el lienzo muestra la forma de la canoa. Tocar la canoa abre su personalización, y en la canoa el explorador se personaliza ahí mismo. El lienzo de dibujo tiene de fondo el color elegido. Personalizar el cuaderno muestra la tapa cerrada con tu dibujo. Las flores de la camioneta ahora son flower power.

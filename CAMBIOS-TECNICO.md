@@ -673,3 +673,11 @@ La versión vigente es index.html (lista como app instalable).
 - Tocar la canoa (≤40 m) abre Personalizar → Canoa; avatar en canoa: cámara sobre el explorador sentado.
 - Arroyo hondo: frenado progresivo si a 4 m está más hondo que −1.35 y bloqueo sin rebote (car.deepB).
 - Flores de la puerta rediseñadas.
+
+## sierra.276 · uy.306 · sierra.aula.276
+- Pestañas nuevas aguamap y micromap (NBK buceo/micro); splitBooks() mueve la intro y la lista de lugares a esas secciones; bookMap() dibuja mBase+fogC con los lugares encontrados (también arriba de Lugares).
+- #nbShelf: el abierto sin nombre.
+- penPick: click vuelve al color propio.
+- Canoa: plano del dibujo en y −.095 (no lo tapa el fondo) y posición original cerca de la proa; yacaré rehecho.
+- devHelp: sin «especies» en Los primeros habitantes.
+- Mensajes para jugar, colaborar y escuelas con imágenes; capturas/qr-aula.jpg (QR a /aula/).
