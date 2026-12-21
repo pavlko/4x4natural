@@ -2,6 +2,11 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.274 · uy.304 · sierra.aula.274
+Los libros ahora se ven arriba, en una fila: el que llevás abierto muestra sus contadores y los otros quedan como lomos cerrados; tocando un lomo lo abrís (y te da sus pistas), y tocando el abierto entrás al cuaderno en ese libro. Al cerrar el cuaderno queda abierto el último libro que miraste. Ya no hace falta el botón «Llevar este abierto».
+Un jugador nuevo conoce primero el cuaderno de campo y después la Libreta de fauna, cada una con su tapa. Las pistas tienen forma de libro abierto con el ícono de la libreta que las da. El cartel de bicho nuevo dice «Nuevo en la Libreta de fauna» y trae botones para verlo en la libreta o compartir la foto; se cierra tocando afuera (o con la barra espaciadora). Cuando encontrás la Bitácora o la libreta del microscopio, se abre sola arriba.
+La pantalla de inicio junta al jugador en una línea con un desplegable, y un botón ⚙ de configuración por jugador: volumen de los bichos y de la camioneta, pasar a través de árboles y piedras, tracción automática 4H/4L, y guardar o traer el jugador en archivo. En Personalizar se puede cambiar el nombre, elegir más bichos para las puertas, el dibujo de la canoa (o dibujar el propio) y el color y un dibujo del cuaderno de campo.
+
 ## sierra.273 · uy.303 · sierra.aula.273
 La calidad automática se recupera mejor: si una vez el juego tuvo que bajar la calidad (por ejemplo con poca batería), al abrirlo de nuevo arranca dos escalones más arriba y sólo vuelve a bajar si hace falta. Con el ahorro de batería que limita la pantalla a 30 cuadros ya no baja la calidad al mínimo sin necesidad, y los aparatos que andan bien sin llegar a 60 cuadros ahora también recuperan calidad.
 

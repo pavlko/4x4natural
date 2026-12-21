@@ -653,3 +653,14 @@ La versión vigente es index.html (lista como app instalable).
 - perfCheck: al iniciar arranca en sg_perf-2 (mín. 0).
 - Tope de 30 fps: con fps 27–34 se baja un escalón como prueba (perfProbe); si el tramo siguiente da casi lo mismo (±1,5) es el tope de pantalla: se vuelve al escalón anterior y perfCap evita bajar mientras fps ≥ 25 (se libera con fps ≥ 40).
 - Umbral para subir de 55 a 48 fps.
+
+## sierra.274 · uy.304 · sierra.aula.274
+- #nbRow: fila de libros (NBK con has()); #tally es el libro abierto, los demás .nbsp2 (lomos). Tocar lomo → SAVE.openNb; tocar #tally → cuaderno en VIEW_NB=openNb; toggleBook(false) deja SAVE.openNb=VIEW_NB. Sin #nbOpen/#nbOpenTx/#bClose/#tallyX. openNb nulo pasa a 'campo' tras la presentación.
+- Presentación: introBook() (tapa de NBK) para 'mio' y luego 'campo'; ROWONLY limita la fila; body.nbintro sube la fila sobre el velo; sin pistas mientras INTRO.
+- findCard abre el libro hallado al mostrarse; un solo botón.
+- announceSp(): cartel pegajoso con «Ver en la libreta» y «Compartir foto»; Space lo cierra.
+- Pista: fondo de libro abierto y ícono de la libreta por máscara (--tic).
+- Obstáculos: t=1 árbol, t=2 piedra; passObs() con NOTREES/NOROCKS. canoeWet y juan chiviro siguen usando sólo árboles (t===1), así el sorteo no cambia.
+- SAVE.settings por jugador: noTrees, noRocks, autoGear, bvol, evol (EVOL multiplica motor y rodado). autoGear() cambia car.low según pendiente, barro y avance.
+- Personalizar: #custName, DECOS con carpincho/chajá/yacaré/mulita/tero, pestaña Canoa (CANOE_ART + canoeDraw, cámara sobre la canoa), pestaña Cuaderno (nbcol → NBK mio col/b3/band; diaryDraw arriba del Diario).
+- Inicio: #profCur + #profDrop (hacia arriba, con scroll), #goCfg → #cfg con ⓘ y versión.
