@@ -213,3 +213,6 @@ Cada hallazgo sube de nivel: trae una herramienta, una forma nueva de mirar el m
 - Diario nocturno → casco con linterna frontal (se prende de noche).
 - En la camioneta, versiones grandes de cada uno en el techo.
 - Sin oficio: el sombrero estético elegido en personalizar, sin pistas.
+
+## La tortuga (ir despacio) tiene que servir para algo
+Hoy el botón 🐢 casi no se usa. Idea: que algún bicho sólo se deje fotografiar si te acercás caminando despacio, o agachado (por ejemplo un ave que se espanta, o algo chiquito en el pasto que sólo se ve desde abajo). Así ir despacio o agacharse pasa a ser parte del juego.
