@@ -2,6 +2,15 @@
 
 Texto para compartir por WhatsApp, Facebook o Instagram.
 
+Imágenes para acompañar el mensaje:
+
+<p>
+  <img src="capturas/qr-jugar.jpg" width="400" alt="Tarjeta con el código QR para jugar">
+  <img src="capturas/buceando.jpg" width="150" alt="Buceando entre mojarras">
+  <img src="capturas/carrera-nandu.jpg" width="150" alt="La carrera con el ñandú">
+  <img src="capturas/microscopio.jpg" width="150" alt="Una muestra en el microscopio">
+</p>
+
 ---
 
 🦉🚙 Safari Gaucho, de Insight Reality

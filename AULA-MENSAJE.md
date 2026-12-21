@@ -2,6 +2,15 @@
 
 Texto para maestras, maestros y familias, por WhatsApp o correo.
 
+Imágenes para acompañar el mensaje (la tarjeta con el QR de la edición aula va primero; también sirve para imprimir):
+
+<p>
+  <img src="capturas/qr-aula.jpg" width="400" alt="Tarjeta con el código QR de la edición aula">
+  <img src="capturas/cuaderno-de-campo.jpg" width="150" alt="El cuaderno de campo">
+  <img src="capturas/ficha-bigua.jpg" width="150" alt="La ficha del biguá">
+  <img src="capturas/microscopio.jpg" width="150" alt="Una muestra en el microscopio">
+</p>
+
 ---
 
 🦉🚙 Safari Gaucho · edición aula, de Insight Reality

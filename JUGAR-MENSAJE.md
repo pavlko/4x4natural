@@ -2,6 +2,15 @@
 
 Texto corto para WhatsApp, Facebook o Instagram, junto a las capturas.
 
+Imágenes para acompañar el mensaje (la tarjeta con el QR va primero):
+
+<p>
+  <img src="capturas/qr-jugar.jpg" width="400" alt="Tarjeta con el código QR para jugar">
+  <img src="capturas/cascada-camioneta.jpg" width="150" alt="La camioneta frente a la cascada">
+  <img src="capturas/sacando-foto.jpg" width="150" alt="Sacando una foto a un buitre">
+  <img src="capturas/ficha-bigua.jpg" width="150" alt="La ficha del biguá en el cuaderno">
+</p>
+
 ---
 
 🦉🚙 Jugá a Safari Gaucho, de Insight Reality.
