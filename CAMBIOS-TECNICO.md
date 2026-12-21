@@ -664,3 +664,12 @@ La versión vigente es index.html (lista como app instalable).
 - SAVE.settings por jugador: noTrees, noRocks, autoGear, bvol, evol (EVOL multiplica motor y rodado). autoGear() cambia car.low según pendiente, barro y avance.
 - Personalizar: #custName, DECOS con carpincho/chajá/yacaré/mulita/tero, pestaña Canoa (CANOE_ART + canoeDraw, cámara sobre la canoa), pestaña Cuaderno (nbcol → NBK mio col/b3/band; diaryDraw arriba del Diario).
 - Inicio: #profCur + #profDrop (hacia arriba, con scroll), #goCfg → #cfg con ⓘ y versión.
+
+## sierra.275 · uy.305 · sierra.aula.275
+- trailNb: flecha (↑↓←→) según dirección en el texto, reemplaza el emoji inicial.
+- #nbShelf: lomos angostos; .on ancho con nombre y nbCount().
+- announceSp con la foto (.anph). Diario: dibujo al final, firma con el nombre del jugador, sin botón dgo.
+- Canoa: CANOE_COLORS (canoec → bark/inner), CANOE_PAINT (canoep, canoep2); drawCanoeArt redibuja también el biguá con esos colores, centrado (plano en z −.25); dibujo propio con estela y plano 1.5×2.6; redibujo al construir la canoa. Guía del lienzo con contorno de canoa y estela; fondo del lienzo con el color elegido.
+- Tocar la canoa (≤40 m) abre Personalizar → Canoa; avatar en canoa: cámara sobre el explorador sentado.
+- Arroyo hondo: frenado progresivo si a 4 m está más hondo que −1.35 y bloqueo sin rebote (car.deepB).
+- Flores de la puerta rediseñadas.

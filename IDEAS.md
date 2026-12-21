@@ -216,3 +216,10 @@ Cada hallazgo sube de nivel: trae una herramienta, una forma nueva de mirar el m
 
 ## La tortuga (ir despacio) tiene que servir para algo
 Hoy el botón 🐢 casi no se usa. Idea: que algún bicho sólo se deje fotografiar si te acercás caminando despacio, o agachado (por ejemplo un ave que se espanta, o algo chiquito en el pasto que sólo se ve desde abajo). Así ir despacio o agacharse pasa a ser parte del juego.
+
+## Libreta de insectos (mariposas y otros bichitos)
+Una libreta nueva, de tapa amarilla o naranja, para lo chiquito que vuela y camina: se encontraría como hallazgo (por ejemplo, la red y la lupa de un entomólogo en el monte o la tapera). Las fotos se sacan de cerca, con zoom y yendo despacio (acá la 🐢 sirve de verdad), y varios aparecen sólo en flores, a cierta hora o cerca del agua.
+Candidatas del este del Uruguay, a verificar una por una con fuentes (Biodiversidad Uruguay, iNaturalist):
+- Mariposas: bandera argentina (Morpho epistrophus), monarca del sur (Danaus erippus), espejito (Agraulis/Dione vanillae), pasionaria (Heliconius erato), Julia (Dryas iulia), limonera (Phoebis sennae), cola de golondrina (Papilio/Heraclides thoas o astyalus).
+- Otros: mamboretá, libélulas y caballitos del diablo junto al arroyo, luciérnagas al atardecer, bicho canasto, escarabajo torito, abejas nativas y la avispa camoatí con su nido.
+Ideas de juego: la mariposa se posa en la flor que le gusta (pasionaria, ceibo, flores del monte); las luciérnagas sólo de noche; el mamboretá camuflado entre el pasto; una foto especial de la monarca sobre el asclepias.

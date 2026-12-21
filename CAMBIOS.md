@@ -2,6 +2,11 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.275 · uy.305 · sierra.aula.275
+Las pistas que indican para dónde ir muestran una flecha al principio. En el cuaderno, arriba se ven los libros igual que en el juego: el que estás mirando abierto, con su nombre y contador, y los demás como lomos. El cartel de bicho nuevo trae la foto que sacaste. El diario termina con tu dibujo en la misma hoja y tu nombre como firma, y ya no tiene el botón de la Libreta de fauna.
+La canoa tiene colores (casco y pintura) y el dibujo queda en el medio, sin cortarse; tu propio dibujo lleva la estela de fondo y el lienzo muestra la forma de la canoa. Tocar la canoa abre su personalización, y en la canoa el explorador se personaliza ahí mismo. El lienzo de dibujo tiene de fondo el color elegido. Personalizar el cuaderno muestra la tapa cerrada con tu dibujo. Las flores de la camioneta ahora son flower power.
+Al llegar a una parte muy honda del arroyo, la camioneta frena suave en lugar de rebotar.
+
 ## sierra.274 · uy.304 · sierra.aula.274
 Los libros ahora se ven arriba, en una fila: el que llevás abierto muestra sus contadores y los otros quedan como lomos cerrados; tocando un lomo lo abrís (y te da sus pistas), y tocando el abierto entrás al cuaderno en ese libro. Al cerrar el cuaderno queda abierto el último libro que miraste. Ya no hace falta el botón «Llevar este abierto».
 Un jugador nuevo conoce primero el cuaderno de campo y después la Libreta de fauna, cada una con su tapa. Las pistas tienen forma de libro abierto con el ícono de la libreta que las da. El cartel de bicho nuevo dice «Nuevo en la Libreta de fauna» y trae botones para verlo en la libreta o compartir la foto; se cierra tocando afuera (o con la barra espaciadora). Cuando encontrás la Bitácora o la libreta del microscopio, se abre sola arriba.
