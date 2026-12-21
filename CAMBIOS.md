@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.273 · uy.303 · sierra.aula.273
+La calidad automática se recupera mejor: si una vez el juego tuvo que bajar la calidad (por ejemplo con poca batería), al abrirlo de nuevo arranca dos escalones más arriba y sólo vuelve a bajar si hace falta. Con el ahorro de batería que limita la pantalla a 30 cuadros ya no baja la calidad al mínimo sin necesidad, y los aparatos que andan bien sin llegar a 60 cuadros ahora también recuperan calidad.
+
 ## sierra.272 · uy.302 · sierra.aula.272
 Al traer un jugador de archivo, el jugador del principio ya no se reemplaza nunca, aunque esté vacío: queda como «Jugador 1» y el traído se suma al lado.
 

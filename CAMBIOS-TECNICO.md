@@ -648,3 +648,8 @@ La versión vigente es index.html (lista como app instalable).
 
 ## sierra.272 · uy.302 · sierra.aula.272
 - Importar ya no borra el perfil inicial vacío; si no tiene nombre se le pone «Jugador 1».
+
+## sierra.273 · uy.303 · sierra.aula.273
+- perfCheck: al iniciar arranca en sg_perf-2 (mín. 0).
+- Tope de 30 fps: con fps 27–34 se baja un escalón como prueba (perfProbe); si el tramo siguiente da casi lo mismo (±1,5) es el tope de pantalla: se vuelve al escalón anterior y perfCap evita bajar mientras fps ≥ 25 (se libera con fps ≥ 40).
+- Umbral para subir de 55 a 48 fps.
