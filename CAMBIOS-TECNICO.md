@@ -825,3 +825,7 @@ La versión vigente es index.html (lista como app instalable).
 - acomodar(): en foto desde la canoa, #phJoy va 24 px arriba de #wheel y la fila de modos a su derecha, centrada con él. body.photo oculta #resetBtn.
 - microscopio-vista.js: SC_MICRO 2.05 / SC_VISTA 3.05 / SC_FIN 3.85; dibujarMicroscopio() (MIC: x 52, platina 66, ocular 9); el frasco y el gotero se van, el portaobjetos viaja a la platina y la vista crece desde el ocular. scopeFrame mide el tiempo con performance.now y mueve los bichitos en pasos fijos de 1/60 s (hasta 6 por cuadro).
 - herramientas/secuencias: import arreglado en tomas_mapa_canoa_desafios.py; toma nueva R21m (placa en la platina) y R21b a 4,6 s.
+
+## sierra.306 · uy.336 · sierra.aula.306
+- dibujarMicroscopio(): colores de bronce (cuerpo #8a6326, piezas #c9a04a, perillas y pinzas #5e4216).
+- herramientas/secuencias: R22a vuelve a mostrar el cartel de la canoa justo antes de la toma; R21m congela la animación para la captura.

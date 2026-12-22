@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.306 · uy.336 · sierra.aula.306
+El microscopio que aparece al armar la placa es de bronce, como el del naturalista.
+
 ## sierra.305 · uy.335 · sierra.aula.305
 - La pista de fauna y los carteles (como el de la canoa escondida) van arriba, a la misma altura y lo más arriba posible; mientras hay un cartel, la pista se esconde.
 - Foto desde la canoa: el joystick «mover» va arriba del timón y el botón de la canoa a su lado; en modo foto ya no aparece Recargar.

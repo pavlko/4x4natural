@@ -433,7 +433,7 @@ function drawIntro(x, W, t) {
   }
   // pinzas sobre la placa cuando ya está en la platina
   if (kp >= 1) {
-    x.strokeStyle = '#2b3a33';
+    x.strokeStyle = '#5e4216';
     x.lineWidth = u * 0.9;
     x.beginPath();
     x.moveTo(sx - 15 * u, sy - 2.4 * u);
@@ -450,9 +450,10 @@ function dibujarMicroscopio(x, u, a) {
   x.save();
   x.globalAlpha = a;
   x.translate(0, (1 - a) * 6 * u);
-  const metal = '#2b3a33',
-    claro = '#4d6458',
-    bronce = '#b08a3a';
+  // de bronce, como el del naturalista: cuerpo bronce oscuro, piezas claras y perillas más oscuras
+  const metal = '#8a6326',
+    claro = '#c9a04a',
+    bronce = '#5e4216';
   // base
   x.fillStyle = metal;
   x.beginPath();

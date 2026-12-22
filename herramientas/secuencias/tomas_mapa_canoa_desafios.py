@@ -25,6 +25,9 @@ async def m():
         car.x=x;car.z=z;car.y=H(x,z);car.h=car.mh=Math.atan2(-(CANOE.x-x),-(CANOE.z-z));camPos.set(car.x+Math.sin(car.h)*5,car.y+3,car.z+Math.cos(car.h)*5);}""")
       for i in range(4):
         await pg.wait_for_timeout(500);await pg.evaluate("CLR(/canoa/)")
+      # el cartel de la canoa dura 3,4 s: se vuelve a mostrar justo antes de la toma
+      await pg.evaluate("document.querySelectorAll('.toast').forEach(t=>{if(/canoa/.test(t.textContent))t.remove()});toast('🛶 ¡Hay una canoa escondida entre los pastizales, en la orilla!','place')")
+      await pg.wait_for_timeout(900)
       await pg.screenshot(path=toma(k,'R22a'));a_trail=await pg.evaluate("document.getElementById('trail').className")
       await pg.evaluate("CLR()")
       await pg.evaluate("""()=>{let best=null;for(let r=2;r<5&&!best;r+=0.5)for(let k=0;k<36;k++){const an=k/36*6.28,x=CANOE.x+Math.sin(an)*r,z=CANOE.z+Math.cos(an)*r;if(H(x,z)>0.15&&!hitObs(x,z,0.5)){best=[x,z];break;}}
