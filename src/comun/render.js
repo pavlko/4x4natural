@@ -31,7 +31,11 @@ const sky = new THREE.Mesh(
     vertexShader:
       'varying vec3 vP;void main(){vP=normalize(position);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0);}',
     fragmentShader:
-      'uniform vec3 top;uniform vec3 hor;uniform vec3 sun;varying vec3 vP;void main(){float h=max(vP.y,0.0);vec3 c=mix(hor,top,pow(h,0.5));float s=max(dot(vP,sun),0.0);c+=vec3(1.0,0.86,0.62)*pow(s,300.0)*1.2+vec3(1.0,0.8,0.5)*pow(s,8.0)*0.22;if(vP.y<0.0)c=hor*0.92;gl_FragColor=vec4(c,1.0);}'
+      // el sol: disco redondo y nítido (borde un poco más oscuro, como el real), corona y resplandor
+      'uniform vec3 top;uniform vec3 hor;uniform vec3 sun;varying vec3 vP;void main(){vec3 d=normalize(vP);float h=max(d.y,0.0);vec3 c=mix(hor,top,pow(h,0.5));float s=max(dot(d,sun),0.0);' +
+      'float ang=acos(min(s,1.0));float disco=1.0-smoothstep(0.0215,0.0245,ang);float limbo=1.0-0.35*pow(clamp(ang/0.0245,0.0,1.0),2.0);' +
+      'c+=vec3(1.0,0.97,0.88)*disco*limbo*1.6+vec3(1.0,0.9,0.7)*pow(s,900.0)*0.5+vec3(1.0,0.86,0.62)*pow(s,120.0)*0.35+vec3(1.0,0.8,0.5)*pow(s,8.0)*0.22;' +
+      'if(d.y<0.0)c=hor*0.92;gl_FragColor=vec4(c,1.0);}'
   })
 );
 scene.add(sky);

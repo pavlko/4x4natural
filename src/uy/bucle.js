@@ -449,14 +449,16 @@ function loop() {
       if (CUST.yaw == null) {
         CUST.yaw = Math.atan2(fx2, fz2) + 0.15;
         CUST.pitch = 0.12;
+        CUST.nbYaw = CUST.yaw;
       }
       B.visible = true;
       B.position.set(bx, Math.max(H(bx, bz), tp.y - 1.2) + 1.9 + Math.sin(tt * 1.3) * 0.05, bz);
-      B.rotation.set(0, CUST.yaw + Math.sin(tt * 0.7) * 0.08, 0);
+      // el cuaderno queda quieto (apenas se mece) y la cámara orbita a su alrededor
+      B.rotation.set(0, (CUST.nbYaw ?? CUST.yaw) + Math.sin(tt * 0.7) * 0.08, 0);
       const U = B.userData;
       U.open += (U.target - U.open) * 0.08;
       U.piv.rotation.y = -U.open * Math.PI * 0.92;
-      T = new THREE.Vector3(bx, B.position.y - 0.95, bz);
+      T = new THREE.Vector3(bx, B.position.y - 0.35, bz);
       dd = 3.3;
       AV.visible = WALK.on;
     } else if (CUST.tab === 'canoe' && CANOE.obj) {

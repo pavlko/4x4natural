@@ -739,3 +739,8 @@ La versión vigente es index.html (lista como app instalable).
 ## sierra.285 · uy.315 · sierra.aula.285
 - celebrate() (festejo.js, sierra/ y uy/): el canvas #confetti dibuja la noche que baja (degradé que crece 2,6 s), estrellas con titileo, tono y brillo variados (las más brillantes con halo) y estrellas fugaces cada 0,6-2 s. #party con fondo más liviano; .nbTip oculto durante el festejo.
 - Canoa: SAVE.canoaSubio al subirse; body.canoaNueva mientras no; #canoeBtn late con `scale` (no choca con el transform !important). En horizontal, #canoeBtn en calc(50% − 26px), junto a 🚙 y 🐢.
+
+## sierra.286 · uy.316 · sierra.aula.286
+- Festejo: luna creciente en un canvas aparte (disco, mares y cráteres tenues, sombra recortada con destination-out, parte oscura al 5 %), baja en 6 s con halo; x = 0,9·W en horizontal.
+- Cielo (render.js): el shader normaliza la dirección por píxel; disco del sol con smoothstep (radio ~1,3°), oscurecimiento hacia el borde, corona en capas.
+- Personalizar cuaderno (bucle.js): CUST.nbYaw fija la orientación del cuaderno al entrar; mira a 0,35 m bajo el cuaderno (antes 0,95).

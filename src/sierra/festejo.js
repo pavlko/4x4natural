@@ -285,7 +285,54 @@ function celebrate(kind) {
         c: tonos[(Math.random() * tonos.length) | 0]
       };
     }),
-    F = [];
+    F = [],
+    // luna creciente (iluminada a la izquierda, como se ve al atardecer desde Uruguay), con la parte oscura apenas visible
+    R = Math.min(W, Hc) * 0.05,
+    luna = document.createElement('canvas');
+  luna.width = luna.height = Math.ceil(R * 2 + 4);
+  {
+    const lg = luna.getContext('2d'),
+      c = R + 2;
+    lg.fillStyle = '#fbf3d8';
+    lg.beginPath();
+    lg.arc(c, c, R, 0, 6.283);
+    lg.fill();
+    // esbozos de los mares y algunos cráteres
+    lg.fillStyle = 'rgba(150,140,120,0.22)';
+    for (const [mx, my, mr] of [
+      [-0.45, -0.35, 0.3],
+      [-0.6, 0.1, 0.24],
+      [-0.35, 0.45, 0.2],
+      [-0.1, -0.05, 0.18],
+      [-0.75, -0.1, 0.12]
+    ]) {
+      lg.beginPath();
+      lg.ellipse(c + mx * R, c + my * R, mr * R, mr * R * 0.8, 0.4, 0, 6.283);
+      lg.fill();
+    }
+    for (const [mx, my, mr] of [
+      [-0.55, 0.62, 0.07],
+      [-0.78, 0.32, 0.05],
+      [-0.2, 0.7, 0.05],
+      [-0.85, -0.42, 0.06]
+    ]) {
+      lg.strokeStyle = 'rgba(140,130,110,0.22)';
+      lg.lineWidth = Math.max(1, R * 0.02);
+      lg.beginPath();
+      lg.arc(c + mx * R, c + my * R, mr * R, 0, 6.283);
+      lg.stroke();
+    }
+    lg.globalCompositeOperation = 'destination-out';
+    lg.fillStyle = '#000';
+    lg.beginPath();
+    lg.arc(c + R * 0.55, c - R * 0.2, R * 0.98, 0, 6.283);
+    lg.fill();
+    lg.globalCompositeOperation = 'destination-over';
+    lg.fillStyle = 'rgba(150,165,195,0.05)';
+    lg.beginPath();
+    lg.arc(c, c, R, 0, 6.283);
+    lg.fill();
+  }
   let prox = 700;
   const step = now => {
     if (!el.classList.contains('show')) {
@@ -303,6 +350,21 @@ function celebrate(kind) {
     cielo.addColorStop(1, 'rgba(18,28,52,0)');
     g.fillStyle = cielo;
     g.fillRect(0, 0, W, borde);
+    // la luna baja suave y queda arriba a la derecha
+    {
+      const u = Math.min(1, t / 6),
+        e = 1 - Math.pow(1 - u, 3),
+        lx = W * (W > Hc ? 0.9 : 0.8),
+        ly = -R * 2 + (Hc * 0.17 + R * 2) * e,
+        halo = g.createRadialGradient(lx, ly, R * 0.6, lx, ly, R * 4.5);
+      halo.addColorStop(0, 'rgba(250,240,210,' + 0.18 * e + ')');
+      halo.addColorStop(1, 'rgba(250,240,210,0)');
+      g.fillStyle = halo;
+      g.fillRect(lx - R * 4.5, ly - R * 4.5, R * 9, R * 9);
+      g.globalAlpha = 0.4 + 0.6 * e;
+      g.drawImage(luna, lx - luna.width / 2, ly - luna.height / 2);
+      g.globalAlpha = 1;
+    }
     // estrellas: aparecen a medida que las cubre la noche
     for (const s of S) {
       if (s.y > borde * 0.92) continue;

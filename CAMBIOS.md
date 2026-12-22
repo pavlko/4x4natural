@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.286 · uy.316 · sierra.aula.286
+En los festejos, además de la noche y las estrellas, baja suave una luna creciente, iluminada del lado izquierdo como se ve al atardecer desde Uruguay, con sus mares y algunos cráteres apenas marcados; en el celular horizontal queda más a la derecha para que no la tape el cartel. El sol del cielo ahora es un disco redondo y nítido, con su resplandor (antes se deformaba). En Personalizar → Cuaderno, el cuaderno 3D queda quieto y la cámara gira a su alrededor.
+
 ## sierra.285 · uy.315 · sierra.aula.285
 Los festejos ya no tiran papelitos: la noche baja desde arriba, se encienden las estrellas y titilan, y cada tanto cruza una estrella fugaz. El botón de la canoa late agrandándose mientras nunca te subiste, para que se note; y en el celular horizontal ya no queda encima de los pedales.
 
