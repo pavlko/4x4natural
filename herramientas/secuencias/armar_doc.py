@@ -29,7 +29,7 @@ R=[
 ('R22a','Caminó hacia la orilla del arroyo.','Una canoa escondida','A unos 40 m de la canoa aparece el aviso «¡Hay una canoa escondida entre los pastizales, en la orilla!».','Traslado por código.'),
 ('R22b','Llegó junto a la canoa.','El botón de la canoa','Aparece 🛶 al lado de 🚙 y 🐢. Mientras nunca te subiste, late agrandándose para que se note.','Traslado por código.'),
 ('R22','Tocó 🛶 y remó un poco.','En canoa','Remando por la laguna, con el aviso de cómo remar y bajarse.',' En computadora se rema con las flechas del teclado, igual que se maneja la camioneta: por eso no hay controles en pantalla.'),
-('R22c','En la canoa, tocó 📷.','Foto desde la canoa','La cámara desde la canoa: el botón FOTO, el zoom y la canoa para volver a remar.',''),
+('R22c','En la canoa, tocó 📷.','Foto desde la canoa','La cámara desde la canoa: la canoa queda quieta (sin timón ni pedales); el joystick «mover» corre la cámara, el botón FOTO, el zoom y la canoa para volver a remar.',''),
 ('R22d','Remó de vuelta hasta la orilla.','Junto a la orilla','Con tierra firme al lado aparece 🚶 para bajarse; 🚙 lleva de vuelta a la camioneta.',''),
 ('R22e','Tocó 🚶.','Bajó a la orilla','Caminando en la orilla, con la canoa al lado para volver a subir.',''),
 ('R22f','Se subió de nuevo y tocó 🚙.','De la canoa a la camioneta','🚙 desde la canoa lleva directo a la camioneta.','Remadas y subidas por código.'),
