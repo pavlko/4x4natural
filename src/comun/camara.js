@@ -11,21 +11,26 @@ function updateCamera(dt) {
           -1,
           Math.min(
             1,
-            (k('ArrowLeft') || (!free && k('KeyA')) || T.left ? 1 : 0) -
-              (k('ArrowRight') || (!free && k('KeyD')) || T.right ? 1 : 0) +
+            (k('ArrowLeft') || (!free && !DIVE.on && k('KeyA')) || T.left ? 1 : 0) -
+              (k('ArrowRight') || (!free && !DIVE.on && k('KeyD')) || T.right ? 1 : 0) +
               (T.steerA || 0)
           )
         ),
+      // flechas arriba/abajo inclinan en todos los modos foto; los pedales en pantalla, solo en la camioneta
+      // (caminando, el pedal hace avanzar al personaje)
       tilt = DIVE.on
-        ? (T.lookY || 0) * 0.8
-        : caveView || WALK.on
+        ? (T.lookY || 0) * 0.8 + (k('ArrowUp') ? 1 : 0) - (k('ArrowDown') ? 1 : 0)
+        : caveView
           ? 0
-          : (k('ArrowUp') || T.up ? 1 : 0) - (k('ArrowDown') || T.down ? 1 : 0);
+          : (k('ArrowUp') ? 1 : 0) - (k('ArrowDown') ? 1 : 0) + (WALK.on ? 0 : (T.up ? 1 : 0) - (T.down ? 1 : 0));
     const f = photoFov / 55;
     photoYaw += rot * dt * 1.3 * f;
     photoPitch = Math.max(-1.35, Math.min(1.4, photoPitch + tilt * dt * 0.9 * f));
-    if (k('Equal') || k('NumpadAdd') || Z.in) photoFov = Math.max(3.4, photoFov * (1 - dt * 1.4));
-    if (k('Minus') || k('NumpadSubtract') || Z.out) photoFov = Math.min(130, photoFov * (1 + dt * 1.4));
+    // zoom: + y −, o 3 (acercar) y 1 (alejar), en todos los modos foto
+    if (k('Equal') || k('NumpadAdd') || k('Digit3') || k('Numpad3') || Z.in)
+      photoFov = Math.max(3.4, photoFov * (1 - dt * 1.4));
+    if (k('Minus') || k('NumpadSubtract') || k('Digit1') || k('Numpad1') || Z.out)
+      photoFov = Math.min(130, photoFov * (1 + dt * 1.4));
     const PO = window.PHOFF || (window.PHOFF = {x: 0, y: 0, z: 0});
     if (free) {
       const mf = (k('KeyW') ? 1 : 0) - (k('KeyS') ? 1 : 0) - PJ.y,

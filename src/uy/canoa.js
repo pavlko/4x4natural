@@ -787,6 +787,8 @@ function updateCanoe(dt, time) {
   if (CANOE.turbo > 1) toastOnce('remoFuerte', '💪 ¡Remando con todo!', 30);
   const want = tin > 0 ? 2.4 * tin * CANOE.turbo : tin < 0 ? -1 : 0;
   if (!CANOE.launch) CANOE.v += (want - CANOE.v) * Math.min(1, dt * (tin ? 0.9 : 0.35));
+  // en foto la canoa se queda quieta (frena enseguida si venía andando)
+  if (photo && !CANOE.launch) CANOE.v *= 1 - Math.min(1, dt * 4);
   const wt = st * (0.55 + 0.45 * Math.min(1, Math.abs(CANOE.v) / 1.5)) * (CANOE.v < -0.05 ? -1 : 1);
   CANOE.w += (wt - CANOE.w) * Math.min(1, dt * 3);
   if (!CANOE.launch) canoeStep(dt, CANOE.v, CANOE.w, true);

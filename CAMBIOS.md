@@ -2,6 +2,15 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.307 · uy.337 · sierra.aula.307
+Controles de la cámara de fotos, iguales en todos los modos:
+- Flechas: izquierda y derecha giran, arriba y abajo miran más arriba o más abajo (también caminando, en la canoa y buceando).
+- 1 aleja y 3 acerca (además de + y −, la rueda y el pellizco).
+- W A S D mueven la cámara, Q la baja y E la sube. En la foto desde la camioneta, Q ya no cambia a 4L.
+- En la foto la camioneta y la canoa quedan quietas, y el volante y los pedales de la pantalla no se mueven con las teclas. En la foto desde la canoa ya no aparecen el timón ni los pedales.
+- Buceando: W y S avanzan y retroceden hacia donde mirás, A y D van de costado, Q baja y E sube. En la pantalla, el joystick izquierdo mueve y el derecho gira la cámara.
+- En la compu, los botones de modo de la foto van abajo de todo a la izquierda.
+
 ## sierra.306 · uy.336 · sierra.aula.306
 El microscopio que aparece al armar la placa es de bronce, como el del naturalista.
 

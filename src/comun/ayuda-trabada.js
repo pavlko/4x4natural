@@ -137,9 +137,10 @@ addEventListener('keydown', e => {
     else if (bookOpen) toggleBook(false);
     else if (photo) togglePhoto(false);
   } else if (e.code === 'KeyQ' && !e.repeat) {
-    if (!WALK.on) toggleLow();
+    // en foto, Q y E bajan y suben la cámara
+    if (!WALK.on && !photo) toggleLow();
   } else if (e.code === 'KeyR' && !e.repeat) {
-    if (!WALK.on || CANOE.on) resetCar();
+    if ((!WALK.on || CANOE.on) && !photo) resetCar();
   } else if (e.code === 'KeyB' && !e.repeat) {
     if (WALK.on) endWalk();
     else startWalk();
@@ -285,8 +286,9 @@ const mkJoy = (id, fx, fy) => {
   jy.addEventListener('pointerup', up);
   jy.addEventListener('pointercancel', up);
 };
-mkJoy('#joy', 'lookX', 'lookY');
-mkJoy('#joyR', 'moveX', 'moveY');
+// buceando: el joystick izquierdo mueve (como W A S D) y el derecho gira la cámara (como las flechas)
+mkJoy('#joy', 'moveX', 'moveY');
+mkJoy('#joyR', 'lookX', 'lookY');
 {
   const wh = $('#wheel'),
     sv = wh.querySelector('svg');
@@ -713,6 +715,8 @@ if ('ontouchstart' in window || navigator.maxTouchPoints > 0) {
         modosAbajo = innerHeight - (jr.top + jr.height / 2) - 28;
       } else if (pj.style.getPropertyValue('bottom')) pj.style.removeProperty('bottom');
     }
+    // sin cuentakilómetros ni nada del conjunto abajo (por ejemplo en modo foto): los modos van abajo de todo a la izquierda
+    if (modosAbajo == null && !vertical && sinG && !grupo.length) modosAbajo = 12;
     // buceando (asomado, con el botón para salir del agua): en el celular vertical justo encima del joystick
     // izquierdo (o a su lado si arriba no entra por la barra del aire); en las demás pantallas abajo de todo a la izquierda
     if (document.body.classList.contains('diving')) {

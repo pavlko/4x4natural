@@ -829,3 +829,11 @@ La versión vigente es index.html (lista como app instalable).
 ## sierra.306 · uy.336 · sierra.aula.306
 - dibujarMicroscopio(): colores de bronce (cuerpo #8a6326, piezas #c9a04a, perillas y pinzas #5e4216).
 - herramientas/secuencias: R22a vuelve a mostrar el cartel de la canoa justo antes de la toma; R21m congela la animación para la captura.
+
+## sierra.307 · uy.337 · sierra.aula.307
+- camara.js: tilt con ArrowUp/ArrowDown en todos los modos foto salvo la cueva (los pedales en pantalla solo en la camioneta); buceando, A/D ya no giran. Zoom con Digit1/Numpad1 (alejar) y Digit3/Numpad3 (acercar).
+- Teclado: KeyQ (4H/4L) y KeyR (recargar) no hacen nada en foto. bucle.js: el volante y los pedales de la pantalla no reflejan las teclas en foto.
+- canoa.js: en foto la canoa frena (v *= 1 - 4·dt). CSS: body.photo.canoe oculta #touch.
+- buceo-fondo.js swim(): A/D de costado (T.moveX), Q/E bajan y suben (1,6 m/s), W/S adelante y atrás (sin flechas). mkJoy: #joy → moveX/moveY, #joyR → lookX/lookY (aria-labels cambiados).
+- acomodar(): en compu u horizontal sin cuentakilómetros ni nada del conjunto visible, la fila de modos va a 12 px de abajo.
+- Ayuda (Fotos): flechas, 1 y 3, y una entrada para el buceo.

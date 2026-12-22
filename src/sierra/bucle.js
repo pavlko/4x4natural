@@ -318,11 +318,13 @@ function loop() {
     updateSurf(time);
     updateClouds(dt);
     {
-      const kl = k('KeyA') || k('ArrowLeft'),
+      let kl = k('KeyA') || k('ArrowLeft'),
         kr = k('KeyD') || k('ArrowRight'),
         ku = k('KeyW') || k('ArrowUp'),
         kd = k('KeyS') || k('ArrowDown');
       const sv = document.querySelector('#wheel svg');
+      // (en foto las teclas mueven la cámara, no el volante ni los pedales)
+      if (photo) kl = kr = ku = kd = false;
       if (sv && !T.steerA && (kl || kr || sv._k)) {
         sv._k = kl || kr;
         sv.style.transform = 'rotate(' + ((kr ? 1 : 0) - (kl ? 1 : 0)) * 70 + 'deg)';

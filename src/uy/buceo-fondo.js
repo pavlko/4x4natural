@@ -1011,20 +1011,18 @@ function endDive0(noAir, fromC) {
   } catch (e) {}
 }
 function swim(dt) {
-  if (k('KeyQ') || k('KeyE')) {
-    T.moveX = (k('KeyE') ? 1 : 0) - (k('KeyQ') ? 1 : 0);
+  // teclado: W y S avanzan y retroceden hacia donde mirás, A y D de costado, Q baja y E sube;
+  // las flechas (o el mouse) giran la cámara, como en los otros modos foto
+  if (k('KeyA') || k('KeyD')) {
+    T.moveX = (k('KeyD') ? 1 : 0) - (k('KeyA') ? 1 : 0);
     T._kq = 1;
   } else if (T._kq) {
     T.moveX = 0;
     T._kq = 0;
   }
-  const mv = Math.max(
-      -1,
-      Math.min(
-        1,
-        (k('KeyW') || k('ArrowUp') || T.up ? 1 : 0) - (k('KeyS') || k('ArrowDown') || T.down ? 1 : 0) + (T.moveY || 0)
-      )
-    ),
+  const vy = (k('KeyE') ? 1 : 0) - (k('KeyQ') ? 1 : 0);
+  if (vy && !DIVE.rescue) DIVE.pos.y += vy * 1.6 * dt;
+  const mv = Math.max(-1, Math.min(1, (k('KeyW') || T.up ? 1 : 0) - (k('KeyS') || T.down ? 1 : 0) + (T.moveY || 0))),
     sv = T.moveX || 0;
   if (Math.abs(sv) > 0.05) {
     const sp = 2.0 * dt * sv,
