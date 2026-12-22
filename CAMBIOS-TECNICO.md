@@ -709,3 +709,8 @@ La versión vigente es index.html (lista como app instalable).
 - 25 piezas siguen duplicadas en sierra/ y uy/ con 95-99 % de coincidencia (1 a 8 tramos distintos): unificarlas es la etapa siguiente.
 - package.json: npm run armar | formatear | revisar. formatear.mjs ahora formatea las piezas de src/.
 - Nuevo flujo de versiones: subir "version" en src/*/edicion.json, npm run armar, copiar a versiones/, sw.js y version.json.
+
+## sierra.281 · uy.311 · sierra.aula.281
+- Primer cambio hecho en src/: #nbColab ahora se agrega dentro de #book header (jugadores.js, en sierra/ y uy/), con margin-left:auto; en ≤520px de ancho el header hace wrap.
+- comun/estilos-3.css: @media (orientation: landscape) and (max-height: 520px) compacta cover, header, h2, tabs y pages del cuaderno.
+- Peces sin foto (f.img vacío, p. ej. desbloqueados en modo desarrollo): '📷' en lugar de <img> roto (interfaz.js, en sierra/ y uy/).

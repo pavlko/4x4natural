@@ -3183,3 +3183,53 @@ body.menu #touch {
     bottom: calc(env(safe-area-inset-bottom, 0px) + 90px);
   }
 }
+
+/* botones de galería y salir: a la derecha del título del cuaderno */
+#book header #nbColab {
+  margin: 0 0 0 auto;
+  flex-wrap: nowrap;
+  align-self: center;
+}
+/* celular horizontal: encabezado y pestañas compactos, más lugar para leer */
+@media (orientation: landscape) and (max-height: 520px) {
+  #book .cover {
+    padding: 8px 10px 8px 22px;
+  }
+  #book .cover header {
+    padding: 0 2px 4px;
+    align-items: center;
+  }
+  #book .cover h2 {
+    font-size: 22px !important;
+    line-height: 1.1;
+    white-space: nowrap;
+  }
+  #book .cover h2 em {
+    font-size: 14px !important;
+  }
+  #book header #nbColab button {
+    font-size: 13px;
+    padding: 3px 8px;
+  }
+  #book .tabs button {
+    padding: 3px 8px;
+    font-size: 16px;
+  }
+  #book .tabs button .ich,
+  #book .tabs button svg {
+    width: 20px;
+    height: 20px;
+  }
+  #book .pages {
+    padding: 10px;
+  }
+  #book .tp h4 {
+    font-size: 19px;
+    margin-bottom: 6px;
+  }
+}
+@media (max-width: 520px) {
+  #book .cover header {
+    flex-wrap: wrap;
+  }
+}

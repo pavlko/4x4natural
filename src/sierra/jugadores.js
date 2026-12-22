@@ -608,8 +608,7 @@ function renderShelf() {
     if (!cb) {
       cb = document.createElement('div');
       cb.id = 'nbColab';
-      const hd = $('#book header');
-      hd.parentNode.insertBefore(cb, hd.nextSibling);
+      $('#book header').appendChild(cb);
     }
     const GS = {campo: 'b', buceo: 'f', micro: 'm', herbario: 'p', habitantes: 'h', fosiles: 'z'};
     const on = !!SAVE.dev || COLAB();

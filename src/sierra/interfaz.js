@@ -772,7 +772,7 @@ function renderAgua() {
     FISH.map(fi => {
       const f = fish[fi.id];
       return f
-        ? `<div class="card" data-id="${fi.id}"><div class="ph"><img alt="Foto de ${fi.name}" src="${f.img}"></div><h3>${fi.name}</h3><div class="sci">${fi.sci}</div><p>${fi.note}</p><div class="where">Encontrado: ${f.where}</div><div class="links">${links(fi)}</div></div>`
+        ? `<div class="card" data-id="${fi.id}"><div class="ph">${f.img ? `<img alt="Foto de ${fi.name}" src="${f.img}">` : '📷'}</div><h3>${fi.name}</h3><div class="sci">${fi.sci}</div><p>${fi.note}</p><div class="where">Encontrado: ${f.where}</div><div class="links">${links(fi)}</div></div>`
         : `<div class="card locked"><div class="ph">?</div><h3>Sin descubrir</h3><p>${fi.hint}</p></div>`;
     }).join('') + '</div>';
   el.innerHTML = h;

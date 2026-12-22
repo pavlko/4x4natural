@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.281 · uy.311 · sierra.aula.281
+En el celular horizontal los cuadernos tienen más lugar para leer: el título, las pestañas y los márgenes son más chicos. En el modo desarrollo y en el colaborador, los botones Galería y Salir van a la derecha del título. Los peces que todavía no tienen foto muestran la camarita, como los bichos, en lugar de una imagen rota.
+
 ## sierra.280 · uy.310 · sierra.aula.280
 Sin cambios en el juego: el código ahora se escribe por piezas, en la carpeta `src/`, y lo que es igual en todas las versiones está una sola vez. Cada versión se sigue publicando como un solo archivo.
 
