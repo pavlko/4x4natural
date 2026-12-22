@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.292 · uy.322 · sierra.aula.292
+Caminando ya no aparece el cuentakilómetros (en la canoa sí). En su lugar, abajo a la izquierda, van Seguir y Sonido en una sola línea; en el celular vertical, si está el minimapa, la línea queda justo encima de él.
+
 ## sierra.291 · uy.321 · sierra.aula.291
 El sol guiña con un guioncito (- o / o -) y se queda guiñando hasta ponerse los lentes; ojos y lentes se ven a medio transparentar. En el celular vertical el minimapa se corre a la derecha y deja lugar al cuentakilómetros, y Recargar ya no salta entre dos lugares. El botón de cámara en Seguir se ve a medio transparentar; en Libre se ve entero y sin el amarillo.
 

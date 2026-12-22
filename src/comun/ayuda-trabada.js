@@ -634,33 +634,58 @@ if ('ontouchstart' in window || navigator.maxTouchPoints > 0) {
     const tactil = document.body.classList.contains('tactil'),
       apaisado = tactil && innerWidth > innerHeight && innerHeight <= 520,
       vertical = tactil && innerWidth < innerHeight && innerWidth <= 700,
-      g = seVe(gauge) ? gauge.getBoundingClientRect() : null;
+      g = seVe(gauge) ? gauge.getBoundingClientRect() : null,
+      // caminando no hay cuentakilómetros: el conjunto va abajo a la izquierda, donde estaba él
+      sinG = !g || !g.width,
+      gv = {right: 2, top: innerHeight - 68, bottom: innerHeight - 12, height: 56};
     let x0 = 12;
     // conjunto Recargar · Seguir · Sonido
     const grupo = [reset, seguir, sonido].filter(seVe);
     if (!tactil || apaisado) {
-      if (g && g.width) {
-        let x = g.right + 10;
+      {
+        const gg = sinG ? gv : g;
+        let x = gg.right + 10;
         x0 = apaisado ? x : 12;
         // en horizontal apoyados abajo como el cuentakilómetros; en la compu centrados con él
-        const arriba = apaisado ? g.bottom - 56 : g.top + g.height / 2 - 28;
+        const arriba = apaisado ? gg.bottom - 56 : gg.top + gg.height / 2 - 28;
         for (const e of grupo) {
           poner(e, x, {arriba});
           x += e.getBoundingClientRect().width + SEP;
         }
       }
-    } else if (vertical && wheel && tU) {
-      const wr = wheel.getBoundingClientRect(),
-        tr = tU.getBoundingClientRect(),
-        cx = wr.width && tr.width ? (wr.right + tr.left) / 2 : innerWidth / 2,
-        fila = [reset, sonido].filter(seVe),
-        ancho = fila.reduce((a, e) => a + e.getBoundingClientRect().width, 0) + SEP * Math.max(0, fila.length - 1);
-      let x = cx - ancho / 2;
-      for (const e of fila) {
-        poner(e, x, {abajo: 148});
-        x += e.getBoundingClientRect().width + SEP;
-      }
-      if (seVe(seguir)) poner(seguir, cx - seguir.getBoundingClientRect().width / 2, {abajo: 148 + 56 + SEP});
+    } else if (vertical && tU) {
+      // centro entre el volante y los pedales (si el volante no está, caminando, se usa dónde estaría)
+      const wr = wheel ? wheel.getBoundingClientRect() : null;
+      if (wr && wr.width) acomodar.volante = wr.right;
+      const tr = tU.getBoundingClientRect(),
+        cx = tr.width ? ((acomodar.volante || 164) + tr.left) / 2 : innerWidth / 2,
+        linea = (fila, ab) => {
+          const ancho =
+            fila.reduce((a, e) => a + e.getBoundingClientRect().width, 0) + SEP * Math.max(0, fila.length - 1);
+          let x = cx - ancho / 2;
+          for (const e of fila) {
+            poner(e, x, {abajo: ab});
+            x += e.getBoundingClientRect().width + SEP;
+          }
+        };
+      if (seVe(reset)) {
+        // con Recargar: dos líneas, Seguir solo arriba
+        linea([reset, sonido].filter(seVe), 148);
+        if (seVe(seguir)) linea([seguir], 148 + 56 + SEP);
+      } else if (sinG) {
+        // caminando (sin Recargar ni cuentakilómetros): Seguir y Sonido en una línea, abajo a la izquierda
+        // (si el minimapa quedaría debajo, la línea sube justo por encima de él)
+        const fila = [seguir, sonido].filter(seVe),
+          ancho = fila.reduce((a, e) => a + e.getBoundingClientRect().width + SEP, 0),
+          mw = B('mapwrap'),
+          mr = seVe(mw) ? mw.getBoundingClientRect() : null,
+          ab = mr && mr.width && mr.left < 12 + ancho ? innerHeight - mr.top + SEP : 12;
+        let x = 12;
+        for (const e of fila) {
+          poner(e, x, {abajo: ab});
+          x += e.getBoundingClientRect().width + SEP;
+        }
+      } else linea([seguir, sonido].filter(seVe), 148);
     }
     // fila de modos
     const paso = apaisado ? 6 : 8;

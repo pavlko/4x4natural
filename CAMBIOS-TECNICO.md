@@ -771,3 +771,7 @@ La versión vigente es index.html (lista como app instalable).
 - Vertical ≤700 px: #mapwrap con left calc(50% + 37px) (centrado entre #gauge y los pedales).
 - canoa.js (sierra/ y uy/): se quita el bloque por cuadro que ubicaba #resetBtn al lado de #gauge y en vertical borraba su left/bottom; peleaba con acomodar() y hacía saltar el botón.
 - #camMode con opacity 0,5; #camMode.free opaco con el borde y color normales.
+
+## sierra.292 · uy.322 · sierra.aula.292
+- body.walking:not(.canoe) #gauge oculto.
+- acomodar(): sin #gauge visible usa un rectángulo virtual abajo a la izquierda (x 12, 56 de alto) para el conjunto y la fila de modos (PC y horizontal). En vertical sin Recargar ni cuentakilómetros, Seguir + Sonido en una línea desde x 12, a 12 px del borde o encima de #mapwrap si se pisarían.

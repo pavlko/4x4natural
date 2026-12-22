@@ -3568,3 +3568,7 @@ body:not(.tactil) #bCam {
   border-color: rgba(243, 226, 176, 0.35);
   color: var(--txt);
 }
+/* caminando no hay cuentakilómetros (en la canoa sí) */
+body.walking:not(.canoe) #gauge {
+  display: none !important;
+}
