@@ -1,6 +1,7 @@
 // ===== CÁMARA =====
 const camPos = new THREE.Vector3(car.x, car.y + 5, car.z + 12);
 function updateCamera(dt) {
+  if (camera.view && camera.view.enabled) camera.clearViewOffset();
   if (photo) {
     const free = !caveView && !DIVE.on;
     const PJ = window.PJ || {x: 0, y: 0};
@@ -89,12 +90,27 @@ function updateCamera(dt) {
       pX = car.x + Math.sin(car.h) * pOff + CAMPAN.x,
       pZ = car.z + Math.cos(car.h) * pOff + CAMPAN.z;
     const want = new THREE.Vector3(pX + bx * cB, car.y + cU, pZ + bz * cB);
+    // mirando hacia arriba (cámara baja): si quedaría bajo el suelo, se acerca a la persona o la camioneta
+    // por la misma línea, en vez de subirse
+    const baja = cEl < 0.12,
+      tY = car.y + (WALK.on ? 1.3 : 1.5),
+      sep = WALK.on ? 0.35 : 0.6;
+    if (baja)
+      for (let s = 1; s > 0.12; s -= 0.08) {
+        const x = pX + bx * cB * s,
+          z = pZ + bz * cB * s,
+          y = tY + (want.y - tY) * s;
+        want.set(x, y, z);
+        if (y > H(x, z) + sep) break;
+      }
     camPos.lerp(want, 1 - Math.exp(-dt * 4.5));
-    const gh = H(camPos.x, camPos.z) + 1.4;
+    const gh = H(camPos.x, camPos.z) + (baja ? sep : 1.4);
     if (camPos.y < gh) camPos.y = gh;
     if (camPos.y < 0.6) camPos.y = 0.6;
     camera.position.copy(camPos);
-    camera.lookAt(pX - bx * (WALK.on ? 1.5 : 3), car.y + (WALK.on ? 1.3 : 1.5), pZ - bz * (WALK.on ? 1.5 : 3));
+    // cuanto más baja la cámara, más se levanta la mirada
+    const arriba = Math.max(0, 0.12 - cEl) * cDist * 1.1;
+    camera.lookAt(pX - bx * (WALK.on ? 1.5 : 3), tY + arriba, pZ - bz * (WALK.on ? 1.5 : 3));
     camera.fov += (62 + Math.min(8, Math.abs(car.v) * 0.35) - camera.fov) * Math.min(1, dt * 3);
   }
   if (shake > 0) {

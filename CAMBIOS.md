@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.283 · uy.313 · sierra.aula.283
+Al cerrar y volver a abrir el juego, cada cosa queda donde estaba: si venías caminando seguís caminando y la camioneta sigue estacionada en su lugar, y si estabas en la canoa seguís remando donde la dejaste. Caminando, tocando ▲ tres veces seguidas se corre (tres veces más rápido, con otra forma de correr), y si estaba puesta la 🐢 se saca. La cámara puede bajar y mirar hacia arriba, por ejemplo al pie de la cascada: si quedaría bajo el suelo, se acerca a la persona o a la camioneta. La pava de monte tiene la cola más baja y la cabeza más adelante. En el celular horizontal: la lista de jugadores entra en la pantalla con scroll, Personalizar va en una columna a la derecha con la camioneta a la vista, el contador de cada libreta no se parte y la piedra del cartel del baúl no se mete abajo del lomo.
+
 ## sierra.282 · uy.312 · sierra.aula.282
 Bicho nuevo: la pava de monte. Hay dos al pie de la pared de piedra, abajo de la cascada, del lado del este, comiendo frutos de pindó en el monte espeso donde hay que entrar caminando. Son grandes y oscuras, con la garganta roja, y se espantan fácil: solo se dejan acercar si caminás despacio, con la 🐢. La foto especial es comiendo los frutos naranjas del pindó. Con el Cuaderno de campo abierto, arriba ya no aparecen los contadores de peces y del microscopio: se ven cuando abrís su libro.
 

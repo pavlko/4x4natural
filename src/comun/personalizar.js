@@ -1916,7 +1916,7 @@ function startWalk() {
   camPos.set(car.x + Math.sin(car.h) * 5, car.y + 3, car.z + Math.cos(car.h) * 5);
   toastOnce(
     'caminar',
-    'Caminás con ▲▼ y girás con ◀▶. Mantené Shift (o 🐢) para ir despacio y espantar menos a los bichos. 🚙 para volver a la camioneta.',
+    'Caminás con ▲▼ y girás con ◀▶. Mantené Shift (o 🐢) para ir despacio y espantar menos a los bichos; tocá ▲ tres veces seguidas para correr. 🚙 para volver a la camioneta.',
     90
   );
 }
@@ -1990,8 +1990,11 @@ function updateWalk(dt, time) {
       }
     }
   }
-  const slow = k('ShiftLeft') || k('ShiftRight') || !WALK.run,
-    want = tin > 0 ? (slow ? 1.4 : 3.4) * Math.min(1, tin) : tin < 0 ? -1 : 0;
+  // tres toques en ▲: corre (×3) y se saca la 🐢
+  WALK.sprint = devTurbo(WALK, tin, 3, 3) > 1 && !photo;
+  if (WALK.sprint && !WALK.run) WALK.run = true;
+  const slow = !WALK.sprint && (k('ShiftLeft') || k('ShiftRight') || !WALK.run),
+    want = tin > 0 ? (WALK.sprint ? 10.2 : slow ? 1.4 : 3.4) * Math.min(1, tin) : tin < 0 ? -1 : 0;
   car.v += (want - car.v) * Math.min(1, dt * 6);
   car.h += st * dt * 2.3;
   car.mh = car.h;
@@ -2027,9 +2030,10 @@ function updateWalk(dt, time) {
   AV.position.set(car.x, car.y, car.z);
   AV.rotation.y = car.h;
   const sp = Math.abs(car.v);
-  WALK.ph += dt * (sp > 0.1 ? sp * (sp > 2 ? 3 : 4.2) : 0);
+  const run = sp > 5;
+  WALK.ph += dt * (sp > 0.1 ? (run ? 9 + sp * 0.9 : sp * (sp > 2 ? 3 : 4.2)) : 0);
   const mv = Math.min(1, sp / 1.2),
-    sw = mv * (sp > 2 ? 0.9 : 0.6),
+    sw = mv * (run ? 1.25 : sp > 2 ? 0.9 : 0.6),
     U = AV.userData,
     ph = WALK.ph,
     tt = time;
@@ -2039,9 +2043,16 @@ function updateWalk(dt, time) {
   U.arms[1].rotation.x = Math.sin(ph) * sw * 1.1;
   U.arms[0].rotation.z = -0.35 - mv * 0.15 * Math.abs(Math.sin(ph));
   U.arms[1].rotation.z = 0.35 + mv * 0.15 * Math.abs(Math.cos(ph));
-  U.body.position.y = Math.abs(Math.sin(ph)) * 0.07 * mv + (1 - mv) * Math.sin(tt * 2) * 0.008;
+  U.body.position.y = Math.abs(Math.sin(ph)) * (run ? 0.13 : 0.07) * mv + (1 - mv) * Math.sin(tt * 2) * 0.008;
   U.torso.rotation.z = Math.sin(ph) * 0.09 * mv;
-  U.torso.rotation.x = sp > 2 ? 0.12 : 0.04 * mv;
+  U.torso.rotation.x = run ? 0.34 : sp > 2 ? 0.12 : 0.04 * mv;
+  if (run) {
+    // corriendo: brazos que bombean más y cerca del cuerpo
+    U.arms[0].rotation.x = -Math.sin(ph) * 1.5 - 0.3;
+    U.arms[1].rotation.x = Math.sin(ph) * 1.5 - 0.3;
+    U.arms[0].rotation.z = -0.2;
+    U.arms[1].rotation.z = 0.2;
+  }
   U.body.rotation.y = Math.sin(ph) * 0.08 * mv;
   U.head.rotation.z = -Math.sin(ph - 0.6) * 0.07 * mv;
   U.head.rotation.y = (1 - mv) * Math.sin(tt * 0.5) * 0.5;

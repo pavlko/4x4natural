@@ -721,3 +721,10 @@ La versión vigente es index.html (lista como app instalable).
 - comun/aves-de-percha.js: hopUpdate usa hop.slowD cuando se camina despacio (WALK.on y |car.v| < 2) y avisa con toastOnce; flapW acepta hop.fold.
 - CSS: body[data-nb="mio"] oculta #tPeces y #tMicro.
 - .gitignore: diseño/ (secuencias y material de consulta, fuera de git).
+
+## sierra.283 · uy.313 · sierra.aula.283
+- savePos/loadPos (jugadores.js, sierra/ y uy/): guarda la camioneta (PARK si se camina), d.m = 'caminar' | 'canoa', d.w (persona) y d.c (canoa si no está amarrada). loadPos sale del modo anterior (también al cambiar de jugador), ubica camioneta, canoa y persona y vuelve a entrar al modo. Compatible con las posiciones viejas {x, z, h}.
+- Caminar: devTurbo(WALK, tin, 3, 3) → WALK.sprint (10,2 m/s), saca la 🐢 (WALK.run = true); animación de correr (sp > 5): fase más rápida, brazos que bombean, torso inclinado.
+- Cámara (camara.js): camTilt mínimo −0,8 (antes −0,3); con cEl < 0,12 la cámara se acerca por la misma línea hasta quedar 0,35 m sobre el suelo (0,6 con la camioneta) y la mirada sube según cuánto baja.
+- Pava: cola más baja (rotación 0,95), cabeza y pico corridos hacia adelante con cuello.
+- Horizontal (≤520 px de alto): #profDrop con maxHeight según el lugar disponible (jugadores.js); #custom como columna derecha y setViewOffset en la cámara de personalizar (bucle.js), clearViewOffset en las otras cámaras; .pstat .prow b nowrap; #introD .idst margin-right.

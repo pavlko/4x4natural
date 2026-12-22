@@ -3235,3 +3235,32 @@ body.menu #touch {
     flex-wrap: wrap;
   }
 }
+
+/* portada: el contador de cada libreta no se parte */
+.pstat .prow b {
+  white-space: nowrap;
+}
+@media (orientation: landscape) and (max-height: 520px) {
+  /* personalizar: columna a la derecha, la camioneta se ve a la izquierda */
+  #custom {
+    top: 0;
+    left: auto;
+    justify-content: flex-end;
+  }
+  #custom .cpanel {
+    width: min(52vw, 440px);
+    max-height: 100vh;
+    height: 100%;
+    border-top: 0;
+    border-left: 4px solid #d9b65e;
+    border-radius: 10px 0 0 10px;
+    padding: 10px 12px calc(env(safe-area-inset-bottom, 0px) + 10px);
+  }
+  #custom .chead h3 {
+    font-size: 21px;
+  }
+  /* el cartel del hallazgo: la piedra no se mete abajo del lomo */
+  #introD .idst {
+    margin-right: 22px;
+  }
+}

@@ -10,17 +10,28 @@ BUILD.pava = g => {
     w.rotation.z = -Math.sign(w.position.x) * 1.35;
   });
   g.userData.wingsAll = b.userData.wingsAll;
+  // cabeza y pico más adelante, con cuello: se corren hacia adelante las piezas de la cabeza de birdMesh
+  for (const c of b.children)
+    if (c.position.y > L * 1.1 && c.position.z < -L * 0.3) {
+      c.position.z -= L * 0.16;
+      c.position.y += L * 0.02;
+    }
+  b.children
+    .filter(c => c.position.y > L * 1.1 && c.position.z < -L * 0.5 && c.scale.x > L * 0.2)
+    .forEach(c => (c.scale.z *= 1.45));
+  b.children.filter(c => c.geometry === CONE && c.position.z < -L * 0.5).forEach(c => (c.position.z -= L * 0.12));
+  part(SPH, M(0x4a4636, 0.7), 0, L * 1.12, -L * 0.42, L * 0.14, L * 0.2, L * 0.2, b);
   // cola larga, cuello largo y la garganta roja pelada
-  const cola = part(BOX, M(0x2e2a1e, 0.75), 0, L * 0.78, L * 1.05, L * 0.3, L * 0.1, L * 1.0, b);
-  cola.rotation.x = 0.55;
+  const cola = part(BOX, M(0x2e2a1e, 0.75), 0, L * 0.62, L * 1.0, L * 0.3, L * 0.1, L * 1.0, b);
+  cola.rotation.x = 0.95;
   part(SPH, M(0x4a4636, 0.7), 0, L * 1.05, -L * 0.25, L * 0.15, L * 0.28, L * 0.15, b);
-  part(SPH, M(0xb8282a, 0.6), 0, L * 1.02, -L * 0.5, L * 0.07, L * 0.12, L * 0.06, b);
+  part(SPH, M(0xb8282a, 0.6), 0, L * 1.04, -L * 0.66, L * 0.07, L * 0.12, L * 0.06, b);
   // pecho con escamitas claras
   for (let i = 0; i < 7; i++)
     part(SPH, M(0x8a8064, 0.8), (i % 3) * 0.03 - 0.03, L * (0.72 + (i % 4) * 0.08), -L * 0.36, 0.012, 0.01, 0.006, b);
   // ojo con anillo de piel azulada
   for (const s of [-1, 1])
-    part(SPH, M(0x5a6a78, 0.6), s * L * 0.15, L * 1.3, -L * 0.48, L * 0.06, L * 0.05, L * 0.04, b);
+    part(SPH, M(0x5a6a78, 0.6), s * L * 0.15, L * 1.32, -L * 0.64, L * 0.06, L * 0.05, L * 0.04, b);
   g.add(b);
   g.userData.tick = (tt, dt, a) => {
     a.eat = !!(a.perch && a.perch.eat && a.state !== 'fly');

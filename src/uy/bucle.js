@@ -485,7 +485,14 @@ function loop() {
     const gh = H(camera.position.x, camera.position.z) + 0.4;
     if (camera.position.y < gh) camera.position.y = gh;
     camera.lookAt(T);
+    // celular horizontal: el panel va a la derecha, así que la imagen se corre a la izquierda
+    const W = renderer.domElement.clientWidth,
+      Hh = renderer.domElement.clientHeight,
+      pw = W > Hh && Hh <= 520 ? Math.min(W * 0.52, 440) : 0;
+    if (pw) camera.setViewOffset(W, Hh, pw / 2, 0, W, Hh);
+    else if (camera.view && camera.view.enabled) camera.clearViewOffset();
   } else {
+    if (camera.view && camera.view.enabled) camera.clearViewOffset();
     const a = startA + camOrbit,
       el = Math.max(0.04, Math.min(1.35, 0.27 + camTilt)),
       dd = 22 * camZoom;

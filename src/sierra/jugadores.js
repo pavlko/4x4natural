@@ -1,27 +1,43 @@
 // ===== JUGADORES =====
 let posT = 0;
+// se guardan la camioneta, la persona (si se estaba caminando) y la canoa (si no está en su orilla), con el modo
 function savePos() {
-  const q = CANOE.on ? PARK : car;
+  const r = q => ({x: +q.x.toFixed(1), z: +q.z.toFixed(1), h: +(q.h || 0).toFixed(2)}),
+    d = r(WALK.on ? PARK : car);
+  if (WALK.on) {
+    d.m = CANOE.on ? 'canoa' : 'caminar';
+    if (!CANOE.on) d.w = r(car);
+  }
+  if (CANOE.ok && !CANOE.moored) d.c = r(CANOE);
   try {
-    localStorage.setItem(
-      curKey() + '_pos',
-      JSON.stringify({x: +q.x.toFixed(1), z: +q.z.toFixed(1), h: +q.h.toFixed(2)})
-    );
+    localStorage.setItem(curKey() + '_pos', JSON.stringify(d));
   } catch (e) {}
+}
+function posOk(p) {
+  return (
+    p && isFinite(p.x) && isFinite(p.z) && H(p.x, p.z) > -1 && Math.abs(p.x) < HALF - 15 && Math.abs(p.z) < HALF - 15
+  );
 }
 function loadPos() {
   let p = null;
   try {
     p = JSON.parse(localStorage.getItem(curKey() + '_pos') || 'null');
   } catch (e) {}
-  if (
-    p &&
-    isFinite(p.x) &&
-    isFinite(p.z) &&
-    H(p.x, p.z) > -1 &&
-    Math.abs(p.x) < HALF - 15 &&
-    Math.abs(p.z) < HALF - 15
-  ) {
+  // primero se sale del modo en que estaba el jugador anterior
+  if (CANOE.on) {
+    CANOE.on = false;
+    document.body.classList.remove('canoe');
+  }
+  if (WALK.on) {
+    WALK.on = false;
+    WALK.goto = null;
+    AV.visible = false;
+    document.body.classList.remove('walking');
+  }
+  try {
+    canoeHome();
+  } catch (e) {}
+  if (posOk(p)) {
     car.x = p.x;
     car.z = p.z;
     car.h = car.mh = p.h || 0;
@@ -38,6 +54,32 @@ function loadPos() {
   car.safe = [car.x, car.z, car.h];
   truck.position.set(car.x, car.y, car.z);
   camPos.set(car.x, car.y + 5, car.z + 12);
+  if (!posOk(p)) return;
+  // la canoa donde quedó
+  if (p.c && isFinite(p.c.x) && isFinite(p.c.z) && CANOE.ok) {
+    Object.assign(CANOE, {x: p.c.x, z: p.c.z, h: p.c.h || 0, v: 0, w: 0, moored: false});
+    canoePose(0, 0);
+  }
+  // caminando o en la canoa: la camioneta queda estacionada y se sigue desde la persona o la canoa
+  const enCanoa = p.m === 'canoa' && CANOE.ok && !CANOE.moored,
+    caminando = p.m === 'caminar' && posOk(p.w);
+  if (!enCanoa && !caminando) return;
+  Object.assign(PARK, {x: car.x, y: car.y, z: car.z, h: car.h, mh: car.mh, low: car.low});
+  WALK.on = true;
+  document.body.classList.add('walking');
+  if (enCanoa) {
+    CANOE.on = true;
+    canoeGear();
+    document.body.classList.add('canoe');
+    canoeSeat();
+  } else {
+    car.x = p.w.x;
+    car.z = p.w.z;
+    car.h = car.mh = p.w.h || 0;
+    car.y = H(car.x, car.z);
+    AV.visible = true;
+  }
+  camPos.set(car.x + Math.sin(car.h) * 5, car.y + 3, car.z + Math.cos(car.h) * 5);
 }
 const saveProfs = () => {
   try {
@@ -985,6 +1027,12 @@ $('#profName').addEventListener('keydown', e => {
   $('#profCur').onclick = e => {
     e.stopPropagation();
     dd.hidden = !dd.hidden;
+    if (!dd.hidden) {
+      // que la lista entre en la pantalla (en el celular horizontal hay poco alto): el resto, con scroll
+      const r = $('#profCur').getBoundingClientRect(),
+        arriba = getComputedStyle(dd).top === 'auto';
+      dd.style.maxHeight = Math.max(120, (arriba ? r.top : innerHeight - r.bottom) - 14) + 'px';
+    }
   };
   dd.addEventListener('click', e => {
     if (e.target.closest('.pname'))

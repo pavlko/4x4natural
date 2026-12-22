@@ -578,10 +578,10 @@ cv.addEventListener('pointermove', e => {
   } else if (WALK.on && !camLock) {
     car.h -= dx * 0.006;
     car.mh = car.h;
-    camTilt = Math.max(-0.3, Math.min(1.12, camTilt + dy * 0.005));
+    camTilt = Math.max(-0.8, Math.min(1.12, camTilt + dy * 0.005));
   } else {
     camOrbit -= dx * 0.006;
-    camTilt = Math.max(-0.3, Math.min(1.12, camTilt + dy * 0.005));
+    camTilt = Math.max(-0.8, Math.min(1.12, camTilt + dy * 0.005));
   }
 });
 cv.addEventListener('pointerup', ptrUp);
