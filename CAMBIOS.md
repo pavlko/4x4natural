@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.298 · uy.328 · sierra.aula.298
+En los cuadernos, tocar un bicho, pez o microorganismo ya descubierto lo muestra en grande: tu foto, la ficha y los links, y abajo fotos reales de esa especie con el nombre de quien las sacó. Las fotos reales se eligen a mano, especie por especie, con una página aparte (herramientas/fotos-reales.html), y necesitan internet para verse.
+
 ## sierra.297 · uy.327 · sierra.aula.297
 En pantallas táctiles grandes (una compu con pantalla o touchpad que el navegador toma como táctil, o una tablet), Recargar, Sonido y Seguir van en fila a la derecha del cuentakilómetros, como en la compu, y ya no quedan detrás del volante ni repartidos por la pantalla.
 

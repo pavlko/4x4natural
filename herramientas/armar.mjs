@@ -10,6 +10,7 @@
 // Cada pieza (pagina.html, orden.txt, *.css, *.js) se busca primero en la carpeta de la versión,
 // después en la de su base y al final en src/comun/. orden.txt lista las piezas en orden:
 // las .css van a @@ESTILOS@@ y las .js a @@CODIGO@@, juntadas una detrás de otra en un solo programa.
+// Una pieza .json entra al programa como constante con su nombre en mayúsculas (fotos-reales.json → FOTOS_REALES).
 //
 // Uso: node herramientas/armar.mjs            (arma todas)
 //      node herramientas/armar.mjs sierra uy  (solo esas)
@@ -45,6 +46,8 @@ function armar(v) {
   const css = [], js = [], usadas = {};
   for (const n of orden) {
     const p = pieza(c, n);
+    // una pieza .json entra como constante: fotos-reales.json → const FOTOS_REALES = {...};
+    if (n.endsWith('.json')) p.texto = 'const ' + n.replace(/\.json$/, '').replace(/-/g, '_').toUpperCase() + ' = ' + JSON.stringify(JSON.parse(p.texto)) + ';';
     (n.endsWith('.css') ? css : js).push(p.texto);
     usadas[p.de] = (usadas[p.de] || 0) + 1;
   }

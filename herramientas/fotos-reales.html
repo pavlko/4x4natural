@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Safari Gaucho · elegir fotos reales</title>
+<!--
+  Herramienta para elegir, por especie, las fotos reales de iNaturalist que se ven en la ficha grande
+  de los cuadernos del juego (sierra, sierra.aula y uy).
+
+  Cómo se usa:
+  1. Abrí este archivo en Chrome (doble clic desde el clon, o desde GitHub Pages). Necesita internet.
+  2. «Abrir fotos-reales.json» y elegí src/comun/fotos-reales.json del clon: desde ahí, «Guardar»
+     escribe directo en ese archivo. Sin abrirlo, «Guardar» pide dónde guardarlo, o usá «Descargar».
+  3. Elegí una especie a la izquierda, tocá las fotos que van (hasta 4, en el orden en que las tocás).
+  4. Guardá, commiteá src/comun/fotos-reales.json y armá las versiones: el juego las toma de ahí.
+
+  Lo que vas eligiendo también queda guardado en este navegador, por si cerrás sin guardar.
+  La lista de especies está en fotos-reales-especies.js (se genera desde los datos del juego).
+-->
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.4 system-ui,Segoe UI,Arial,sans-serif;background:#efe6d2;color:#2a2219;height:100vh;display:grid;grid-template-rows:auto 1fr}
+header{background:#23402f;color:#f3ebdd;padding:8px 14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+header h1{font-size:19px;margin:0 12px 0 0}
+header button{background:#f3ebdd;color:#23402f;border:0;border-radius:6px;padding:6px 10px;font-weight:600;cursor:pointer}
+header .st{font-size:13px;opacity:.85}
+main{display:grid;grid-template-columns:300px 1fr;min-height:0}
+aside{border-right:1px solid #d8c6a0;overflow-y:auto;background:#f7f0df;min-height:0}
+.filt{position:sticky;top:0;background:#f7f0df;padding:8px;border-bottom:1px solid #d8c6a0;display:grid;gap:6px}
+.filt input,.filt select{width:100%;padding:5px;border:1px solid #c9b48a;border-radius:5px;background:#fff}
+.filt .fila{display:flex;gap:6px}
+#lista{list-style:none;margin:0;padding:0}
+#lista li{padding:6px 10px;border-bottom:1px solid #eadcbc;cursor:pointer;display:flex;justify-content:space-between;gap:6px}
+#lista li:hover{background:#efe3c6}
+#lista li.on{background:#23402f;color:#f3ebdd}
+#lista li i{font-size:12px;opacity:.7}
+#lista li b{font-weight:600;white-space:nowrap}
+#lista li .n{font-size:12px;border-radius:9px;padding:0 7px;background:#d9b65e;color:#1f160e;height:18px}
+#lista li .n.cero{background:#ddd0b2;color:#6b5a44}
+section{overflow-y:auto;padding:12px 16px;min-height:0}
+#vacio{color:#6b5a44;margin-top:40px;text-align:center}
+.cab h2{margin:0;font-size:24px}.cab .sci{font-style:italic;color:#6b5a44}
+.busca{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+.busca input{padding:5px;border:1px solid #c9b48a;border-radius:5px;min-width:240px}
+.busca button,.mas{background:#23402f;color:#f3ebdd;border:0;border-radius:6px;padding:6px 10px;cursor:pointer}
+.taxon{display:flex;gap:10px;align-items:center;background:#f7f0df;border:1px solid #d8c6a0;border-radius:8px;padding:6px 10px;margin:6px 0}
+.taxon img{width:46px;height:46px;object-fit:cover;border-radius:6px}
+.taxon select{max-width:420px}
+h3{margin:14px 0 6px;font-size:17px}
+.elegidas{display:flex;gap:10px;flex-wrap:wrap;min-height:40px}
+.elegidas .ft{width:170px}
+.elegidas .ctl{display:flex;justify-content:space-between;margin-top:3px}
+.elegidas .ctl button{border:0;background:#ddd0b2;border-radius:5px;padding:2px 8px;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
+.ft{position:relative;margin:0;cursor:pointer;border-radius:8px;overflow:hidden;background:#fff;border:3px solid transparent}
+.ft img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#ddd0b2}
+.ft figcaption{font-size:11px;color:#6b5a44;padding:3px 5px 5px}
+.ft figcaption a{color:#23402f}
+.ft.sel{border-color:#f28c28}
+.ft .ord{position:absolute;top:6px;left:6px;background:#f28c28;color:#1f160e;font-weight:700;border-radius:12px;padding:0 9px}
+.ft .tag{position:absolute;top:6px;right:6px;background:rgba(0,0,0,.65);color:#fff;font-size:11px;border-radius:9px;padding:1px 7px}
+.ft.muerto{opacity:.35}
+.ft.nolic{opacity:.35;cursor:not-allowed}
+.aviso{color:#7a4a26;font-size:13px}
+.ops{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin:4px 0}
+@media(max-width:800px){main{grid-template-columns:1fr}aside{max-height:38vh}}
+</style>
+</head>
+<body>
+<header>
+  <h1>📷 Fotos reales por especie</h1>
+  <button id="bAbrir" title="Abrir src/comun/fotos-reales.json del clon">📂 Abrir fotos-reales.json</button>
+  <button id="bGuardar">💾 Guardar</button>
+  <button id="bBajar">⬇ Descargar</button>
+  <span class="st" id="estado">Sin archivo abierto: lo elegido queda en este navegador.</span>
+</header>
+<main>
+  <aside>
+    <div class="filt">
+      <input id="fTxt" placeholder="Buscar especie…">
+      <div class="fila">
+        <select id="fLin"><option value="">Todas las líneas</option><option value="sierra">sierra (y aula)</option><option value="uy">uy</option><option value="souy">Solo uy</option></select>
+        <select id="fK"><option value="bfm">Bichos, peces y micro</option><option value="b">Bichos</option><option value="f">Peces</option><option value="m">Microorganismos</option><option value="p">Plantas</option><option value="bfmp">Todo</option></select>
+      </div>
+      <select id="fEst"><option value="">Elegidas y pendientes</option><option value="pend">Solo pendientes</option><option value="ok">Solo con fotos</option></select>
+    </div>
+    <ul id="lista"></ul>
+  </aside>
+  <section id="panel"><p id="vacio">Elegí una especie a la izquierda.</p></section>
+</main>
+<script src="fotos-reales-especies.js"></script>
+<script>
+const $ = s => document.querySelector(s);
+const API = 'https://api.inaturalist.org/v1/';
+const LIC_OK = ['cc0', 'cc-by', 'cc-by-nc', 'cc-by-sa', 'cc-by-nc-sa', 'cc-by-nd', 'cc-by-nc-nd'];
+const MAX = 4;
+const esc = t => String(t == null ? '' : t).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'})[c]);
+const KEY = 'sg_fotos_reales';
+let DATA = {version: 1, fotos: {}, taxa: {}};
+try { const g = JSON.parse(localStorage.getItem(KEY) || 'null'); if (g && g.fotos) DATA = g; } catch (e) {}
+DATA.taxa = DATA.taxa || {};
+let archivo = null, cambios = false, actual = null, URUGUAY = null;
+const guardarLocal = () => { try { localStorage.setItem(KEY, JSON.stringify(DATA)); } catch (e) {} };
+const estado = t => ($('#estado').textContent = t);
+const marcar = () => { cambios = true; guardarLocal(); estado((archivo ? archivo.name : 'Sin archivo') + ' · cambios sin guardar en el archivo'); };
+addEventListener('beforeunload', e => { if (cambios && archivo) { e.preventDefault(); e.returnValue = ''; } });
+
+// ---------- archivo ----------
+const texto = () => JSON.stringify(DATA, null, 2) + '\n';
+$('#bAbrir').onclick = async () => {
+  if (!window.showOpenFilePicker) return alert('Este navegador no deja abrir archivos para escribirlos. Usá Chrome, o «Descargar».');
+  try {
+    [archivo] = await showOpenFilePicker({types: [{description: 'JSON', accept: {'application/json': ['.json']}}]});
+    const j = JSON.parse(await (await archivo.getFile()).text());
+    const nLocal = Object.values(DATA.fotos).filter(a => a.length).length;
+    if (nLocal && !confirm('En este navegador hay fotos elegidas para ' + nLocal + ' especies. ¿Las juntamos con las del archivo? (Aceptar = juntar, las de este navegador ganan; Cancelar = usar solo las del archivo)')) DATA = {version: 1, fotos: {}, taxa: {}};
+    DATA.fotos = Object.assign({}, j.fotos || {}, DATA.fotos);
+    DATA.taxa = Object.assign({}, j.taxa || {}, DATA.taxa);
+    guardarLocal(); cambios = false;
+    estado('Abierto: ' + archivo.name + '. «Guardar» escribe en ese archivo.');
+    lista(); if (actual) mostrar(actual);
+  } catch (e) { if (e.name !== 'AbortError') alert('No se pudo abrir: ' + e.message); }
+};
+$('#bGuardar').onclick = async () => {
+  try {
+    if (!archivo) {
+      if (!window.showSaveFilePicker) return $('#bBajar').click();
+      archivo = await showSaveFilePicker({suggestedName: 'fotos-reales.json', types: [{description: 'JSON', accept: {'application/json': ['.json']}}]});
+    }
+    const w = await archivo.createWritable(); await w.write(texto()); await w.close();
+    cambios = false; estado('Guardado en ' + archivo.name + ' · ' + new Date().toLocaleTimeString());
+  } catch (e) { if (e.name !== 'AbortError') alert('No se pudo guardar: ' + e.message); }
+};
+$('#bBajar').onclick = () => {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([texto()], {type: 'application/json'}));
+  a.download = 'fotos-reales.json'; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+};
+
+// ---------- lista ----------
+['#fTxt', '#fLin', '#fK', '#fEst'].forEach(s => $(s).addEventListener('input', () => lista()));
+function filtradas() {
+  const t = $('#fTxt').value.trim().toLowerCase(), l = $('#fLin').value, k = $('#fK').value, st = $('#fEst').value;
+  return ESPECIES.filter(e => k.includes(e.k)
+    && (!l || (l === 'souy' ? e.lineas.length === 1 && e.lineas[0] === 'uy' : e.lineas.includes(l)))
+    && (!t || (e.nombre + ' ' + e.sci).toLowerCase().includes(t))
+    && (!st || (st === 'ok') === !!(DATA.fotos[e.id] || []).length));
+}
+function lista() {
+  const ul = $('#lista');
+  ul.innerHTML = filtradas().map(e => {
+    const n = (DATA.fotos[e.id] || []).length;
+    return `<li data-id="${e.id}" class="${actual === e.id ? 'on' : ''}"><span><b>${esc(e.nombre)}</b><br><i>${esc(e.sci)}${e.lineas.length === 1 ? ' · solo ' + e.lineas[0] : ''}</i></span><span class="n${n ? '' : ' cero'}">${n}</span></li>`;
+  }).join('');
+  ul.querySelectorAll('li').forEach(li => (li.onclick = () => mostrar(li.dataset.id)));
+}
+
+// ---------- iNaturalist ----------
+const pedir = u => fetch(API + u).then(r => { if (!r.ok) throw new Error('iNaturalist respondió ' + r.status); return r.json(); });
+async function uruguay() {
+  if (URUGUAY !== null) return URUGUAY;
+  try { const j = await pedir('places/autocomplete?q=Uruguay&per_page=10'); const p = (j.results || []).find(x => x.name === 'Uruguay' && x.admin_level === 0) || (j.results || [])[0]; URUGUAY = p ? p.id : 0; } catch (e) { URUGUAY = 0; }
+  return URUGUAY;
+}
+const ICON = {b: '', f: '&iconic_taxa=Actinopterygii,Chondrichthyes', m: '', p: '&iconic_taxa=Plantae'};
+const muerto = o => (o.annotations || []).some(a => a.controlled_attribute_id === 17 && a.controlled_value_id === 19);
+const foto = (p, extra) => ({photo: p.id, url: (p.url || '').replace('/square.', '/medium.'), attr: p.attribution || '', lic: p.license_code || '', ...extra});
+
+// ---------- panel ----------
+let pagina = 1, candidatas = [], soloUy = true, verMuertos = false;
+async function mostrar(id) {
+  actual = id; pagina = 1; candidatas = [];
+  const e = ESPECIES.find(x => x.id === id), P = $('#panel');
+  lista();
+  const tx = DATA.taxa[id];
+  P.innerHTML = `<div class="cab"><h2>${esc(e.nombre)}</h2><div class="sci">${esc(e.sci)} · ${e.lineas.join(', ')}</div></div>
+    <div class="busca"><label>Buscar en iNaturalist como <input id="q" value="${esc((tx && tx.q) || e.q || e.sci.replace(/\s+(sp|spp)\.?$/, '').replace(/\s*\(.*\)$/, ''))}"></label><button id="bq">Buscar</button></div>
+    <div id="taxon" class="taxon">Buscando la especie…</div>
+    <h3>Elegidas para el juego (hasta ${MAX}, en este orden)</h3><div class="elegidas" id="eleg"></div>
+    <h3>Candidatas</h3>
+    <div class="ops"><label><input type="checkbox" id="oUy" ${soloUy ? 'checked' : ''}> De Uruguay primero</label><label><input type="checkbox" id="oM" ${verMuertos ? 'checked' : ''}> Mostrar también las marcadas como bicho muerto</label></div>
+    <p class="aviso">Solo se pueden elegir fotos con licencia Creative Commons. Las de la ficha de iNaturalist (marcadas «ficha») no tienen el dato de vivo o muerto: miralas bien.</p>
+    <div class="grid" id="cand"></div><p><button class="mas" id="bMas" hidden>Cargar más</button></p>`;
+  $('#bq').onclick = () => buscarTaxon(e, $('#q').value.trim());
+  $('#q').onkeydown = ev => { if (ev.key === 'Enter') $('#bq').click(); };
+  $('#oUy').onchange = ev => { soloUy = ev.target.checked; pagina = 1; candidatas = []; cargar(e); };
+  $('#oM').onchange = ev => { verMuertos = ev.target.checked; pintarCand(e); };
+  $('#bMas').onclick = () => { pagina++; cargar(e); };
+  pintarEleg(e);
+  buscarTaxon(e, $('#q').value.trim(), tx && tx.id);
+}
+async function buscarTaxon(e, q, fijo) {
+  const T = $('#taxon');
+  T.textContent = 'Buscando la especie…';
+  try {
+    const j = await pedir('taxa?q=' + encodeURIComponent(q) + '&per_page=8' + (ICON[e.k] || ''));
+    const R = j.results || [];
+    if (!R.length) { T.innerHTML = 'iNaturalist no encontró «' + esc(q) + '». Probá con otro nombre científico.'; $('#cand').innerHTML = ''; return; }
+    let t = (fijo && R.find(x => x.id === fijo)) || R[0];
+    const elegir = t2 => {
+      t = t2;
+      DATA.taxa[e.id] = {id: t.id, name: t.name, q};
+      guardarLocal();
+      T.innerHTML = `${t.default_photo ? `<img src="${esc(t.default_photo.square_url)}" alt="">` : ''}<div>Especie en iNaturalist: <select id="sTx">${R.map(x => `<option value="${x.id}" ${x.id === t.id ? 'selected' : ''}>${esc(x.name)}${x.preferred_common_name ? ' (' + esc(x.preferred_common_name) + ')' : ''} · ${esc(x.rank)}</option>`).join('')}</select> <a href="https://www.inaturalist.org/taxa/${t.id}" target="_blank" rel="noopener">ver</a></div>`;
+      $('#sTx').onchange = ev => { elegir(R.find(x => x.id === +ev.target.value)); marcar(); pagina = 1; candidatas = []; cargar(e); };
+    };
+    elegir(t);
+    pagina = 1; candidatas = []; cargar(e);
+  } catch (err) { T.innerHTML = 'No se pudo hablar con iNaturalist (' + esc(err.message) + '). ¿Hay internet?'; }
+}
+async function cargar(e) {
+  const tx = DATA.taxa[e.id]; if (!tx) return;
+  const C = $('#cand'); if (pagina === 1) C.innerHTML = '<p>Buscando fotos…</p>';
+  try {
+    if (pagina === 1) {
+      const k = await pedir('taxa/' + tx.id);
+      const tt = (k.results || [])[0] || {};
+      for (const x of tt.taxon_photos || []) candidatas.push({...foto(x.photo, {taxon: tx.id}), ficha: true});
+    }
+    const uy = soloUy ? await uruguay() : 0;
+    const base = 'observations?taxon_id=' + tx.id + '&photos=true&quality_grade=research&photo_license=' + LIC_OK.join(',') + '&order_by=votes&per_page=24&page=' + pagina;
+    let j = await pedir(base + (uy ? '&place_id=' + uy : ''));
+    if (uy && pagina === 1 && (j.results || []).length < 6) {
+      const j2 = await pedir(base);
+      j = {results: (j.results || []).concat((j2.results || []).filter(o => !(j.results || []).some(x => x.id === o.id))), total_results: j2.total_results};
+    }
+    for (const o of j.results || []) {
+      const p = (o.photos || [])[0]; if (!p) continue;
+      if (candidatas.some(c => c.photo === p.id)) continue;
+      candidatas.push({...foto(p, {obs: o.id, taxon: tx.id}), muerto: muerto(o), lugar: o.place_guess || ''});
+    }
+    $('#bMas').hidden = !(j.total_results > pagina * 24);
+    pintarCand(e);
+  } catch (err) { C.innerHTML = '<p>No se pudieron traer las fotos (' + esc(err.message) + ').</p>'; }
+}
+function tarjeta(c, ord, sel) {
+  const lic = LIC_OK.includes((c.lic || '').toLowerCase());
+  return `<figure class="ft${sel ? ' sel' : ''}${c.muerto ? ' muerto' : ''}${lic ? '' : ' nolic'}" data-p="${c.photo}">
+    <img src="${esc(c.url)}" alt="" loading="lazy">${ord ? `<span class="ord">${ord}</span>` : ''}${c.ficha ? '<span class="tag">ficha</span>' : ''}${c.muerto ? '<span class="tag">muerto</span>' : ''}${lic ? '' : '<span class="tag">sin licencia libre</span>'}
+    <figcaption>${esc(c.attr)}${c.lugar ? ' · ' + esc(c.lugar) : ''}${c.obs ? ` · <a href="https://www.inaturalist.org/observations/${c.obs}" target="_blank" rel="noopener">obs.</a>` : ''}</figcaption></figure>`;
+}
+function pintarCand(e) {
+  const sel = DATA.fotos[e.id] || [], C = $('#cand');
+  const vis = candidatas.filter(c => verMuertos || !c.muerto);
+  C.innerHTML = vis.length ? vis.map(c => { const i = sel.findIndex(s => s.photo === c.photo); return tarjeta(c, i >= 0 ? i + 1 : 0, i >= 0); }).join('') : '<p>No hay fotos con licencia libre para esta especie. Probá sin «De Uruguay primero» o con otro nombre.</p>';
+  C.querySelectorAll('.ft').forEach(f => f.addEventListener('click', ev => {
+    if (ev.target.closest('a')) return;
+    const c = candidatas.find(x => x.photo === +f.dataset.p);
+    if (!c || !LIC_OK.includes((c.lic || '').toLowerCase())) return;
+    alternar(e, c);
+  }));
+}
+function alternar(e, c) {
+  const sel = (DATA.fotos[e.id] = DATA.fotos[e.id] || []);
+  const i = sel.findIndex(s => s.photo === c.photo);
+  if (i >= 0) sel.splice(i, 1);
+  else { if (sel.length >= MAX) return alert('Ya hay ' + MAX + ' elegidas: sacá una primero.'); const {photo, url, attr, lic, obs, taxon} = c; sel.push({photo, url, attr, lic, obs: obs || null, taxon}); }
+  if (!sel.length) delete DATA.fotos[e.id];
+  marcar(); pintarEleg(e); pintarCand(e); lista();
+}
+function pintarEleg(e) {
+  const sel = DATA.fotos[e.id] || [], E = $('#eleg');
+  E.innerHTML = sel.length ? sel.map((c, i) => `<div>${tarjeta(c, i + 1, true)}<div class="ctl"><button data-m="-1" data-i="${i}" title="Antes">◀</button><button data-x="${i}" title="Sacar">✕</button><button data-m="1" data-i="${i}" title="Después">▶</button></div></div>`).join('') : '<p class="aviso">Todavía ninguna: tocá las candidatas de abajo.</p>';
+  E.querySelectorAll('[data-m]').forEach(b => (b.onclick = () => { const i = +b.dataset.i, j = i + +b.dataset.m; if (j < 0 || j >= sel.length) return; [sel[i], sel[j]] = [sel[j], sel[i]]; marcar(); pintarEleg(e); pintarCand(e); }));
+  E.querySelectorAll('[data-x]').forEach(b => (b.onclick = () => { sel.splice(+b.dataset.x, 1); if (!sel.length) delete DATA.fotos[e.id]; marcar(); pintarEleg(e); pintarCand(e); lista(); }));
+}
+lista();
+</script>
+</body>
+</html>

@@ -21,7 +21,7 @@ Cuando haga falta, `uy.aula/` tendría `"base": "uy"`.
 
 ## Cómo se arma
 - `edicion.json`: dónde se escribe el resultado (`salida`), el número de versión (`version`, que aparece en el juego en lugar de `@@VERSION@@`), de qué versión hereda (`base`) y los reemplazos de texto en la página.
-- `orden.txt`: la lista de piezas, en orden. Las `.css` van en `@@ESTILOS@@` y las `.js` en `@@CODIGO@@` de `pagina.html`.
+- `orden.txt`: la lista de piezas, en orden. Las `.css` van en `@@ESTILOS@@` y las `.js` en `@@CODIGO@@` de `pagina.html`. Una pieza `.json` entra al programa como constante con su nombre en mayúsculas (`fotos-reales.json` → `FOTOS_REALES`).
 - Cada pieza se busca primero en la carpeta de la versión, después en la de su base y al final en `comun/`. Para cambiar una pieza solo en una versión, se pone una pieza con el mismo nombre en su carpeta.
 - Las piezas `.js` se juntan una detrás de otra, como un solo programa, sin `import`: todo lo que define una pieza lo pueden usar las otras. **El orden importa**: el mundo se genera con una secuencia de números al azar fija (`rnd()`), y cambiar el orden en que se arman las cosas cambiaría el mundo. Por eso `orden.txt` no se reordena.
 
@@ -34,6 +34,7 @@ Cuando haga falta, `uy.aula/` tendría `"base": "uy"`.
 - Terreno: `baseH(` en `mundo-forma.js`, color en `terreno-color.js`.
 - El bucle (lo que corre en cada cuadro): `loop()` en `bucle.js`.
 - La página (textos de la ayuda, botones, cuadernos): `pagina.html` de cada versión.
+- Ficha grande de una especie en los cuadernos: `comun/ficha-grande.js`. Las fotos reales de cada especie están en `comun/fotos-reales.json` y se eligen con `herramientas/fotos-reales.html` (abrirla en Chrome, con internet; la lista de especies sale de `herramientas/fotos-reales-especies.js`).
 
 ## Piezas casi iguales (pendiente)
 Estas piezas existen en `sierra/` y en `uy/` y son iguales en un 95-99 %: difieren en 1 a 8 tramos chicos. Mientras estén duplicadas, **un arreglo que sirva para las dos versiones hay que hacerlo en las dos**. El plan es ir unificándolas de a una, llevando lo distinto a datos o a piezas chicas propias de cada versión:

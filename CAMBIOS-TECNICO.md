@@ -791,3 +791,8 @@ La versión vigente es index.html (lista como app instalable).
 
 ## sierra.297 · uy.327 · sierra.aula.297
 - acomodar(): caso nuevo `grande` (táctil, ni celular horizontal ≤520 de alto ni vertical ≤700 de ancho): el conjunto va como en PC, a la derecha de #gauge y centrado con él; la fila de modos sigue arrancando en x 12, encima del volante.
+
+## sierra.298 · uy.328 · sierra.aula.298
+- Pieza nueva comun/ficha-grande.js (después de interfaz.js en sierra y uy): clic en una .card[data-id] no bloqueada de #cards_*, #agua o #microPage (ids de SPECIES, FISH o MICRO) abre #fichaG con una copia de la tarjeta (los canvas del microscopio se copian) y las fotos de FOTOS_REALES.fotos[id]; si ninguna carga, avisa que hacen falta internet. Se cierra con ✕, tocando afuera o con Escape. En pantalla ancha apaisada, foto y texto en dos columnas.
+- armar.mjs: las piezas .json entran como `const NOMBRE = {...};`. Pieza nueva comun/fotos-reales.json (después de datos.js): {version, fotos: {id: [{photo, url, attr, lic, obs, taxon}]}, taxa: {id: {id, name, q}}}.
+- herramientas/fotos-reales.html: elige hasta 4 fotos por especie desde la API de iNaturalist (fotos de la ficha del taxón y observaciones de grado investigación con licencia CC, primero de Uruguay; oculta las anotadas como muertas). Guarda en localStorage y escribe el archivo con la File System Access API o lo descarga. herramientas/fotos-reales-especies.js: la lista de especies de sierra y uy (bichos, peces, microorganismos y plantas), sacada de galItems().

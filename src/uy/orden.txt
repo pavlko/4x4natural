@@ -6,6 +6,7 @@ estilos-3.css
 inicio.js
 mundo-forma.js
 datos.js
+fotos-reales.json
 persistencia.js
 novedades.js
 estadisticas.js
@@ -28,6 +29,7 @@ pava-de-monte.js
 sol-cara.js
 costa-fauna.js
 interfaz.js
+ficha-grande.js
 plantas.js
 ayuda-trabada.js
 sonido.js
