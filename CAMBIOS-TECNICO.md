@@ -749,3 +749,6 @@ La versión vigente es index.html (lista como app instalable).
 - Pieza nueva comun/sol-cara.js (después de pava-de-monte.js): Sprite con CanvasTexture en la dirección del sol (a 900 m de la cámara, tamaño del disco); si la cámara mira a menos de ~9° del sol durante 3 s aparecen los ojos, guiños a +0,9/+1,6/+2,3 s y lentes desde +3,3 s; se borra al dejar de mirar (>12°). Corre en DECO_UPS; no en buceo ni en la cueva.
 - Mapa grande: niebla de lo no descubierto con alpha 0,9 y blur (canvas filter).
 - Baqueano: mudBanner con ✕, se cierra al tocarlo (MUDCH.banOff hasta alejarse); body.mudban oculta #trail.
+
+## sierra.288 · uy.318 · sierra.aula.288
+- Carrera: body.racing (startRace/endRace) oculta #trail; #toasts debajo de la flecha (vertical y PC) o arriba a la derecha con #race y #raceArrow más abajo (horizontal); #race más chico en ≤520 px de ancho.

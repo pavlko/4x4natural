@@ -119,6 +119,7 @@ function startRace(a) {
   flag.position.set(RACE.fx, H(RACE.fx, RACE.fz), RACE.fz);
   flag.visible = true;
   $('#race').classList.add('show');
+  document.body.classList.add('racing');
   toast('¡El ñandú te desafía! Seguí la flecha hasta el paso del arroyo y la pista hasta la tapera 🏁', 'place');
 }
 function startRaceOld(a) {
@@ -149,6 +150,7 @@ function startRaceOld(a) {
     flag.position.set(RACE.fx, H(RACE.fx, RACE.fz), RACE.fz);
     flag.visible = true;
     $('#race').classList.add('show');
+    document.body.classList.add('racing');
     toast('¡El ñandú te desafía! Carrera por el camino hasta la tapera 🏁', 'place');
     return;
   }
@@ -187,6 +189,7 @@ function startRaceStraight(a) {
   flag.position.set(RACE.fx, H(RACE.fx, RACE.fz), RACE.fz);
   flag.visible = true;
   $('#race').classList.add('show');
+  document.body.classList.add('racing');
   toast('¡El ñandú te desafía! Llegá primero a la bandera 🏁', 'place');
 }
 function endRace(win, msg) {
@@ -197,6 +200,7 @@ function endRace(win, msg) {
   RACE.cool = 25;
   flag.visible = false;
   $('#race').classList.remove('show');
+  document.body.classList.remove('racing');
   const a = RACE.a;
   RACE.a = null;
   if (a) {

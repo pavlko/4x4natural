@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.288 · uy.318 · sierra.aula.288
+En la carrera con el ñandú ya no se encima nada: no aparece la pista, y el aviso, la barra con las distancias y la flecha quedan cada uno en su lugar, también en el celular.
+
 ## sierra.287 · uy.317 · sierra.aula.287
 Si mirás el sol fijo unos segundos, te mira: le aparecen los ojos, te guiña uno y otro, y se pone lentes negros hasta que dejes de mirarlo. En el mapa grande lo que todavía no descubriste está más oscuro y con el borde difuminado. El cartel del Baqueano del barro se cierra tocándolo, y mientras está no se le encima la pista.
 

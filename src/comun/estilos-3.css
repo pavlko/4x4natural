@@ -3330,3 +3330,35 @@ body:has(#party.show) .nbTip {
 body.mudban #trail {
   display: none !important;
 }
+/* carrera del ñandú: sin pista, y los avisos debajo de la barra y la flecha */
+body.racing #trail {
+  display: none !important;
+}
+body.racing #toasts {
+  top: calc(env(safe-area-inset-top, 0px) + 228px) !important;
+  left: 50% !important;
+  right: auto !important;
+  transform: translateX(-50%) !important;
+}
+@media (max-width: 520px) {
+  #race {
+    font-size: 15px;
+    padding: 5px 10px;
+  }
+}
+@media (orientation: landscape) and (max-height: 520px) {
+  /* carrera en horizontal: el aviso arriba a la derecha (como siempre) y la barra y la flecha más abajo */
+  body.racing #toasts {
+    top: calc(env(safe-area-inset-top, 0px) + 60px) !important;
+    left: calc(50% + 110px) !important;
+    width: calc(100vw - 400px) !important;
+  }
+  body.racing #race {
+    top: calc(env(safe-area-inset-top, 0px) + 158px);
+    font-size: 15px;
+  }
+  body.racing #raceArrow {
+    top: calc(env(safe-area-inset-top, 0px) + 192px);
+    font-size: 44px;
+  }
+}
