@@ -759,7 +759,9 @@ body.bookon #bX {
   z-index: 2;
 }
 body[data-nb="campo"] #tPeces,
-body[data-nb="campo"] #tMicro {
+body[data-nb="campo"] #tMicro,
+body[data-nb="mio"] #tPeces,
+body[data-nb="mio"] #tMicro {
   display: none !important;
 }
 body[data-nb="buceo"] #tBichos,

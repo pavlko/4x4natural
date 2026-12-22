@@ -17,6 +17,7 @@ const SP_ICON = {
 };
 const SP_LABEL = {
   hormiga: 'Hormigas con su hormiguero',
+  pava: 'Pava comiendo frutos de pindó',
   viudita: 'Viudita con los dragones',
   hornero: 'Nido de barro del hornero',
   bigua: 'Biguá pescando bajo el agua',

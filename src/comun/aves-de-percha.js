@@ -225,7 +225,7 @@ function flapW(a, time, on) {
       w.rotation.z = s * Math.sin(time * 18 + i) * 0.85;
     } else {
       w.scale.x = 0.35;
-      w.rotation.z = s * 1.25;
+      w.rotation.z = s * (a.sp.hop && a.sp.hop.fold !== undefined ? a.sp.hop.fold : 1.25);
     }
   });
 }
@@ -268,7 +268,16 @@ function hopUpdate(a, dt, time, dc) {
       return;
     }
     a.t -= dt;
-    const flee = dc < hp.fleeD;
+    // algunos (la pava) solo se dejan acercar caminando despacio
+    const despacio = !!hp.slowD && WALK.on && Math.abs(car.v) < 2,
+      fd = despacio ? hp.slowD : hp.fleeD,
+      flee = dc < fd;
+    if (flee && hp.slowD && !despacio && a.state !== 'fly')
+      toastOnce(
+        'despacio-' + a.sp.id,
+        '🐢 La ' + a.sp.name.toLowerCase() + ' se espantó. Caminando despacio te deja acercar más.',
+        40
+      );
     if (hp.sally && !flee && a.t <= 0 && Math.random() < 0.5) {
       a.sallyT = 1.6;
       return;
@@ -276,7 +285,7 @@ function hopUpdate(a, dt, time, dc) {
     if (flee || a.t <= 0) {
       let cand = a.perches.filter(p => p !== a.perch && Math.hypot(p[0] - a.perch[0], p[2] - a.perch[2]) < 50);
       if (flee) {
-        const far = cand.filter(p => Math.hypot(p[0] - car.x, p[2] - car.z) > hp.fleeD + 6);
+        const far = cand.filter(p => Math.hypot(p[0] - car.x, p[2] - car.z) > fd + 6);
         if (far.length) cand = far;
       }
       if (!cand.length) cand = a.perches.filter(p => p !== a.perch);

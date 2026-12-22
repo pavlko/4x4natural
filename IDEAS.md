@@ -19,7 +19,7 @@ Lo que ya está hecho está en el [Historial](#historial-lo-que-ya-se-hizo), al 
 - **Carpintero de campo** (*Colaptes campestris*) y algún carpintero de nuca roja: golpean troncos y postes, y gritan fuerte. Ojo: ya hay muchas aves, así que después hay que quedarse con los que mejor queden.
 
 ### Bichos de los árboles
-- **Coendú** (*Coendou spinosus*) y **margay** (*Leopardus wiedii*): viven arriba de los árboles en los montes del este y del norte. El tamandúa ya está.
+- **Coendú** (*Coendou spinosus*) y **margay** (*Leopardus wiedii*): viven arriba de los árboles. El coendú en Uruguay está en los montes densos del norte y noreste (Artigas, Salto, Tacuarembó, Rivera, Cerro Largo), no en las sierras del este: va para el mapa de uy si llega al norte. El tamandúa ya está.
 - Necesitan árboles «protagonistas» bien armados: tronco, ramas gruesas visibles y copa abierta, para poder verlos desde abajo o desde una ladera.
 - Comportamientos:
   - El coendú, quieto en una horqueta.
@@ -154,7 +154,8 @@ Orden sugerido: el botánico (que mejora todo el mundo), después el arqueólogo
 ---
 
 ## Juego
-- **La tortuga 🐢 tiene que servir para algo.** Hoy el botón casi no se usa. Idea: que algún bicho solo se deje fotografiar si te acercás caminando despacio, o agachado. Por ejemplo, un ave que se espanta, o algo chiquito en el pasto que solo se ve desde abajo.
+- **La tortuga 🐢:** desde sierra.282 la pava de monte solo se deja acercar caminando despacio. Más ideas: otros bichos así, o agacharse para ver algo chiquito en el pasto que solo se ve desde abajo.
+- **El rincón al pie de la pared de piedra** (abajo de la cascada, al este del arroyo, donde comen las pavas): lugar para un hallazgo futuro, por ejemplo un alero con restos para arqueología, un fósil en la piedra o una planta especial para el herbario.
 - **Andar a caballo**, quizás un bagual (caballo salvaje) que hay que conocer y ganarse.
 - **El naturalista como personaje vivo:**
   - Un viejo de pelo blanco, medio ermitaño pero conversador, apasionado por la naturaleza.
@@ -250,6 +251,7 @@ Las versiones viejas tienen número simple (v45). Desde la v217, cada línea cue
 
 ### Bichos y sonidos
 - **v86: más bichos con sonidos característicos:** bandurria mora, chiricote, juan chiviro y rana llorona.
+- **sierra.282: pava de monte** (*Penelope obscura*), dos al pie de la pared de piedra abajo de la cascada, comiendo frutos de pindó; solo se deja acercar caminando despacio (🐢). Foto especial: comiendo frutos de pindó.
 - **Tercera tanda de bichos:** martín pescador, lechucita de las vizcacheras, dormilón, picaflor, zorrillo, comadreja overa, coipo, sapito de Darwin, cangrejo de arroyo. También el tamandúa.
 - **Más peces:** mojarra de cola roja, madrecita, tachuela, bagre cantor, cabeza amarga, dientudo, pez anual.
 

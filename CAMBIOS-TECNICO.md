@@ -714,3 +714,10 @@ La versión vigente es index.html (lista como app instalable).
 - Primer cambio hecho en src/: #nbColab ahora se agrega dentro de #book header (jugadores.js, en sierra/ y uy/), con margin-left:auto; en ≤520px de ancho el header hace wrap.
 - comun/estilos-3.css: @media (orientation: landscape) and (max-height: 520px) compacta cover, header, h2, tabs y pages del cuaderno.
 - Peces sin foto (f.img vacío, p. ej. desbloqueados en modo desarrollo): '📷' en lugar de <img> roto (interfaz.js, en sierra/ y uy/).
+
+## sierra.282 · uy.312 · sierra.aula.282
+- Pava de monte (Penelope obscura): SPECIES 'pava' (hab perch, hop {fleeD 24, slowD 4, roam, fold −1.35}) en sierra/ y uy/ datos.js; llamada en sonidos-bichos.js (CALL_R 90); eBird dulgua1; SPECIALS / SP_LABEL; foto especial en fotos.js si a.eat.
+- Pieza nueva comun/pava-de-monte.js (orden: después de insectos.js): BUILD.pava (birdMesh + cola larga, garganta roja, alas plegadas hacia abajo, g.userData.wingsAll para aletear) y ubicación: pindós de la zona (instancias del tronco CylinderGeometry 0.17/0.22) al este del arroyo, 4-60 m al este y 12-55 m al sur de FALLS; racimos de frutos y tallo en los dos más cercanos a la pared (posaderos que comen), copas de árboles de la zona para rondar. Guarda y restaura `seed`, así que el mundo no cambia (verificado: misma semilla y mismas posiciones de los demás bichos en sierra y uy).
+- comun/aves-de-percha.js: hopUpdate usa hop.slowD cuando se camina despacio (WALK.on y |car.v| < 2) y avisa con toastOnce; flapW acepta hop.fold.
+- CSS: body[data-nb="mio"] oculta #tPeces y #tMicro.
+- .gitignore: diseño/ (secuencias y material de consulta, fuera de git).

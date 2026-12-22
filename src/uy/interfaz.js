@@ -597,6 +597,7 @@ const EBIRD = {
   'bandurria': 'pluibi1',
   'chiricote': 'gycwor1',
   'juanchiviro': 'rubpep1',
+  'pava': 'dulgua1',
   'tero': 'soulap1',
   'garza': 'greegr',
   'nandu': 'grerhe1',
@@ -626,7 +627,8 @@ const SPECIALS = {
   lobito: 'Falta una foto especial',
   carpincho: 'Falta una foto especial',
   yacare: 'Falta una foto especial',
-  sirir: 'Falta una foto especial'
+  sirir: 'Falta una foto especial',
+  pava: 'Falta una foto comiendo frutos de pindó'
 };
 function specialHTML(sp, f) {
   const x = f.flyImg

@@ -607,6 +607,19 @@ const SPECIES = [
     note: 'Pajarito verde oliva con la cabeza gris, una ceja colorada y el pecho amarillento. Se queda quieto entre las hojas y canta una frase repetida que se reconoce enseguida.'
   },
   {
+    id: 'pava',
+    name: 'Pava de monte',
+    sci: 'Penelope obscura',
+    more: 'Mide unos 70 cm. Al amanecer hace un ruido con las alas, como un tamborileo, volando entre los árboles. Come frutos y tira las semillas lejos: así ayuda a sembrar el monte.',
+    size: 1.1,
+    hab: 'perch',
+    hop: {fleeD: 24, slowD: 4, roam: true, fold: -1.35},
+    spots: [],
+    hint: 'Al pie de la pared de piedra, abajo de la cascada, en el monte espeso: hay que entrar caminando. Acercate despacio, con la 🐢, que se espanta fácil.',
+    note: 'Ave grande y oscura, del tamaño de una gallina, con la cola larga, el cuello largo y una mancha roja pelada en la garganta. Anda de a dos o en grupitos por la copa del monte, comiendo frutos como los del pindó, y grita fuerte cuando se asusta.'
+  },
+
+  {
     id: 'rana',
     name: 'Rana llorona',
     sci: 'Physalaemus biligonigerus',

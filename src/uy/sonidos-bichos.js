@@ -154,6 +154,14 @@ const CALLS = {
       tn(d, k + 0.22, 0.24, 980, 720, 0.5, 'sawtooth');
     }
   },
+  pava(d, t) {
+    // gritos fuertes y roncos, de a varios
+    for (let r = 0; r < 4; r++) {
+      const k = t + r * 0.42;
+      tn(d, k, 0.2, 520, 430, 0.55, 'sawtooth');
+      tn(d, k + 0.03, 0.17, 1040, 860, 0.2, 'square');
+    }
+  },
   juanchiviro(d, t) {
     const ph = [
       [1700, 0.12],
@@ -215,6 +223,7 @@ const CALL_R = {
   bandurria: 110,
   chiricote: 95,
   juanchiviro: 70,
+  pava: 90,
   rana: 45,
   martin: 50,
   lechucita: 30,

@@ -24,6 +24,7 @@ bichos-tanda2.js
 bichos-tanda3.js
 bichos-tanda4.js
 insectos.js
+pava-de-monte.js
 costa-fauna.js
 interfaz.js
 plantas.js

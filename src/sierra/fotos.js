@@ -589,6 +589,19 @@ function shootCore() {
         }
       }
     }
+    if (sp.id === 'pava' && best.a.eat) {
+      const o = SAVE.found.pava,
+        had = o && o.x2 && o.x2.img;
+      if (o) {
+        o.x2 = {img, label: 'Comiendo frutos de pindó'};
+        save();
+        if (!had)
+          setTimeout(() => {
+            chime();
+            toast('✦ ¡Foto especial: la pava de monte comiendo frutos de pindó!', 'place');
+          }, 900);
+      }
+    }
     if (sp.id === 'viudita' || sp.id === 'dragon') {
       const other = sp.id === 'viudita' ? 'dragon' : 'viudita',
         oa = animals.find(o => o.sp.id === other);

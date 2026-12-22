@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.282 · uy.312 · sierra.aula.282
+Bicho nuevo: la pava de monte. Hay dos al pie de la pared de piedra, abajo de la cascada, del lado del este, comiendo frutos de pindó en el monte espeso donde hay que entrar caminando. Son grandes y oscuras, con la garganta roja, y se espantan fácil: solo se dejan acercar si caminás despacio, con la 🐢. La foto especial es comiendo los frutos naranjas del pindó. Con el Cuaderno de campo abierto, arriba ya no aparecen los contadores de peces y del microscopio: se ven cuando abrís su libro.
+
 ## sierra.281 · uy.311 · sierra.aula.281
 En el celular horizontal los cuadernos tienen más lugar para leer: el título, las pestañas y los márgenes son más chicos. En el modo desarrollo y en el colaborador, los botones Galería y Salir van a la derecha del título. Los peces que todavía no tienen foto muestran la camarita, como los bichos, en lugar de una imagen rota.
 
