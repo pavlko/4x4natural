@@ -59,7 +59,8 @@ En preparación:
 
 Es de código abierto: cualquiera puede copiarlo y rehacerlo para su propio lugar, con su fauna, su flora y su narrativa: https://github.com/pavlko/4x4natural/fork
 Lo hice con ayuda de inteligencia artificial: para crear tu propia versión no hace falta saber programar o diseñar.
+Cómo hacerlo, paso a paso: https://github.com/pavlko/4x4natural/blob/main/CONTRIBUIR.md
 
 ---
 
-Ver también: [mensaje para invitar a jugar](JUGAR.md), [mensaje para escuelas](AULA.md) y las [novedades](../CAMBIOS.md).
+Ver también: [mensaje para invitar a jugar](JUGAR.md), [mensaje para escuelas](AULA.md), la [guía para contribuir](../CONTRIBUIR.md) y las [novedades](../CAMBIOS.md).
