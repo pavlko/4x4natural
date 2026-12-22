@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.294 · uy.324 · sierra.aula.294
+En el celular vertical, caminando, Sonido y Seguir van a la derecha, en los mismos lugares que en la camioneta, así no saltan al subir o bajar.
+
 ## sierra.293 · uy.323 · sierra.aula.293
 En el celular vertical, caminando, el minimapa pasa abajo a la izquierda y del tamaño del volante; encima van Seguir y Sonido, y encima los botones de modo.
 

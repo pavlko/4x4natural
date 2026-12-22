@@ -779,3 +779,6 @@ La versión vigente es index.html (lista como app instalable).
 ## sierra.293 · uy.323 · sierra.aula.293
 - Vertical, body.walking:not(.canoe):not(.diving): #mapwrap 150×150 en x 14, a 12 px de abajo.
 - acomodar(): en ese caso la fila de modos recibe bottom inline justo encima de Seguir/Sonido (se quita en los otros casos).
+
+## sierra.294 · uy.324 · sierra.aula.294
+- acomodar(), vertical sin cuentakilómetros: #bSnd en x cx+4 a 148 px y #camMode centrado en cx a 212 px (las posiciones de la camioneta); la fila de modos vuelve a su altura de CSS.
