@@ -700,3 +700,12 @@ La versión vigente es index.html (lista como app instalable).
 - Verificado con herramientas/comparar-codigo.mjs: el árbol sintáctico del JS es idéntico (normalizando a||(b||c) → a||b||c, que Prettier simplifica) y el CSS es equivalente (solo cambian comillas y 0.74/.74). Las tres versiones cargan sin errores, con la misma semilla rnd y el modo desarrollo funcionando.
 - Herramientas nuevas: herramientas/formatear.mjs y herramientas/comparar-codigo.mjs; package.json con `npm run formatear`. CONTRIBUIR.md actualizado con las palabras para buscar en el nuevo formato.
 - Los scripts de parches viejos (anclas sin espacios) ya no sirven: los próximos se escriben sobre el formato nuevo.
+
+## sierra.280 · uy.310 · sierra.aula.280
+- Código por piezas en src/ (ver src/LEEME.md): comun/ (29 piezas: 3 de CSS y 26 de JS, ~9.500 líneas), sierra/ (25 JS + pagina.html), uy/ (30: 25 JS propias, 3 solo de uy —costa-fauna, buceo-punta, vr— y 2 CSS), sierra.aula/ (solo edicion.json: base sierra + 5 reemplazos del encabezado).
+- El JS se cortó por los títulos de sección (// ===== X =====) y un corte extra en buildUnder (buceo-fondo); el CSS en tres piezas comunes con las dos inserciones de uy entre medio.
+- herramientas/armar.mjs: junta las piezas en orden (orden.txt) como un solo script clásico, sin import, así se conserva el orden de ejecución y la secuencia rnd. Busca cada pieza en la versión → su base → comun. La versión sale de edicion.json (@@VERSION@@).
+- Verificado: sierra.279, uy.309 y sierra.aula.279 armados desde src/ dieron idénticos byte a byte a los publicados; esta versión solo cambia el número.
+- 25 piezas siguen duplicadas en sierra/ y uy/ con 95-99 % de coincidencia (1 a 8 tramos distintos): unificarlas es la etapa siguiente.
+- package.json: npm run armar | formatear | revisar. formatear.mjs ahora formatea las piezas de src/.
+- Nuevo flujo de versiones: subir "version" en src/*/edicion.json, npm run armar, copiar a versiones/, sw.js y version.json.

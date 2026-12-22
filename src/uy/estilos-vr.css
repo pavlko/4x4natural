@@ -1,0 +1,14 @@
+#xrBtn {
+  position: fixed;
+  right: 12px;
+  top: 140px;
+  z-index: 16;
+  background: rgba(27, 23, 18, 0.85);
+  color: #f3ebdd;
+  border: 2px solid #d9b65e;
+  border-radius: 8px;
+  font:
+    700 18px "Barlow Condensed",
+    sans-serif;
+  padding: 6px 12px;
+}

@@ -52,10 +52,11 @@ El juego es de código abierto (licencia MIT): podés copiarlo, cambiarlo y publ
 La idea sirve para cualquier lugar del mundo: tus bichos, tus paisajes, tus hallazgos locales, tus logros y tus fotos especiales. Mirá **[CONTRIBUIR.md](CONTRIBUIR.md)** para saber cómo agregar animales, lugares y más, también trabajando con una inteligencia artificial.
 
 ## Estructura
-- `index.html` — el juego completo en un solo archivo (Three.js; paisaje, animales, plantas y sonidos generados con código, sin fotos ni grabaciones).
+- `index.html` (sierra), `aula/index.html` y `prueba/index.html` (uy) — cada versión del juego completa en un solo archivo (Three.js; paisaje, animales, plantas y sonidos generados con código, sin fotos ni grabaciones). Se arman con `npm run armar`.
+- `src/` — el código por piezas: lo común en `src/comun/` y lo propio de cada versión en su carpeta. Ver [src/LEEME.md](src/LEEME.md).
 - `manifest.webmanifest`, `sw.js`, `icons/` — instalación como app y modo sin conexión.
 - `versiones/` — cada versión guardada; `CAMBIOS.md` (novedades para jugadores) y `CAMBIOS-TECNICO.md` (detalle técnico).
-- `herramientas/capturas.py` — capturas de la interfaz en varias pantallas (PC, celular vertical y horizontal, tablet) para revisar el diseño.
+- `herramientas/` — `armar.mjs` (junta las piezas), `formatear.mjs`, `comparar-codigo.mjs` y `capturas.py`: capturas de la interfaz en varias pantallas (PC, celular vertical y horizontal, tablet) para revisar el diseño.
 - `IDEAS.md` — ideas pendientes.
 
 ## Cómo se hizo

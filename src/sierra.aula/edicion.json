@@ -1,0 +1,27 @@
+{
+  "base": "sierra",
+  "salida": "aula/index.html",
+  "version": "sierra.aula.280",
+  "reemplazos": [
+    [
+      "<link rel=\"manifest\" href=\"manifest.webmanifest\">",
+      "<link rel=\"manifest\" href=\"manifest.webmanifest\">\n<script>\nwindow.SG_ED = 'aula';\n</script>"
+    ],
+    [
+      "<link rel=\"icon\" type=\"image/png\" href=\"icons/icon-192-v4.png\">\n<link rel=\"apple-touch-icon\" href=\"icons/apple-touch-icon-v4.png\">",
+      "<link rel=\"icon\" type=\"image/png\" href=\"../icons/icon-192-v4.png\">\n<link rel=\"apple-touch-icon\" href=\"../icons/apple-touch-icon-v4.png\">"
+    ],
+    [
+      "<meta name=\"apple-mobile-web-app-title\" content=\"Safari Gaucho\">",
+      "<meta name=\"apple-mobile-web-app-title\" content=\"Safari Gaucho Aula\">"
+    ],
+    [
+      "<meta property=\"og:url\" content=\"https://pavlko.github.io/4x4natural/\">",
+      "<meta property=\"og:url\" content=\"https://pavlko.github.io/4x4natural/aula/\">"
+    ],
+    [
+      "    <h1>Safari<br>Gaucho<sup>sierra</sup></h1>",
+      "    <h1>Safari<br>Gaucho<sup>aula</sup></h1>"
+    ]
+  ]
+}

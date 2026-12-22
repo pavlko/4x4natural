@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.280 · uy.310 · sierra.aula.280
+Sin cambios en el juego: el código ahora se escribe por piezas, en la carpeta `src/`, y lo que es igual en todas las versiones está una sola vez. Cada versión se sigue publicando como un solo archivo.
+
 ## sierra.279 · uy.309 · sierra.aula.279
 Sin cambios en el juego: el código quedó ordenado con una instrucción por línea, para que cada cambio se vea claro en GitHub y sea más fácil colaborar.
 

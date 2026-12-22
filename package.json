@@ -1,9 +1,11 @@
 {
   "name": "safari-gaucho",
   "private": true,
-  "description": "Safari Gaucho: herramientas para formatear y comparar el código del juego",
+  "description": "Safari Gaucho: herramientas para armar, formatear y comparar el código del juego",
   "scripts": {
-    "formatear": "node herramientas/formatear.mjs index.html && node herramientas/formatear.mjs aula/index.html && node herramientas/formatear.mjs prueba/index.html"
+    "armar": "node herramientas/armar.mjs",
+    "formatear": "node herramientas/formatear.mjs && node herramientas/armar.mjs",
+    "revisar": "node herramientas/formatear.mjs --revisar"
   },
   "devDependencies": {
     "@babel/parser": "^7.26.0",
