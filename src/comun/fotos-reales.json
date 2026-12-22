@@ -68,6 +68,278 @@
         "obs": 378770213,
         "taxon": 74442
       }
+    ],
+    "nandu": [
+      {
+        "photo": 68235230,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/68235230/medium.jpeg",
+        "attr": "(c) Martin Arregui, some rights reserved (CC BY-NC), uploaded by Martin Arregui",
+        "lic": "cc-by-nc",
+        "obs": null,
+        "taxon": 20512
+      },
+      {
+        "photo": 465350455,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465350455/medium.jpg",
+        "attr": "(c) Guillermo Menéndez, some rights reserved (CC BY-NC)",
+        "lic": "cc-by-nc",
+        "obs": null,
+        "taxon": 20512
+      },
+      {
+        "photo": 146264862,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/146264862/medium.jpg",
+        "attr": "(c) Guillermo Menéndez, some rights reserved (CC BY-NC), uploaded by Guillermo Menéndez",
+        "lic": "cc-by-nc",
+        "obs": null,
+        "taxon": 20512
+      },
+      {
+        "photo": 284700510,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/284700510/medium.jpeg",
+        "attr": "(c) Luis Vescia da Rosa, some rights reserved (CC BY-NC)",
+        "lic": "cc-by-nc",
+        "obs": 164539953,
+        "taxon": 20512
+      }
+    ],
+    "garza": [
+      {
+        "photo": 525481634,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/525481634/medium.jpg",
+        "attr": "(c) William Harland, some rights reserved (CC BY), uploaded by William Harland",
+        "lic": "cc-by",
+        "obs": null,
+        "taxon": 144455
+      },
+      {
+        "photo": 516807943,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/516807943/medium.jpg",
+        "attr": "(c) Santiago Mailhos, some rights reserved (CC BY-NC)",
+        "lic": "cc-by-nc",
+        "obs": 287424960,
+        "taxon": 144455
+      },
+      {
+        "photo": 747217756,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/747217756/medium.jpg",
+        "attr": "(c) Elena Ferreira, some rights reserved (CC BY-NC)",
+        "lic": "cc-by-nc",
+        "obs": 406678245,
+        "taxon": 144455
+      },
+      {
+        "photo": 173790574,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173790574/medium.jpeg",
+        "attr": "(c) Luis Vescia da Rosa, some rights reserved (CC BY-NC)",
+        "lic": "cc-by-nc",
+        "obs": 103788205,
+        "taxon": 144455
+      }
+    ],
+    "zorro": [
+      {
+        "photo": 12204213,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12204213/medium.jpg",
+        "attr": "(c) Cláudio Dias Timm, some rights reserved (CC BY-NC-SA)",
+        "lic": "cc-by-nc-sa",
+        "obs": null,
+        "taxon": 42087
+      },
+      {
+        "photo": 34537325,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/34537325/medium.jpeg",
+        "attr": "no rights reserved, uploaded by Diego Carús",
+        "lic": "cc0",
+        "obs": null,
+        "taxon": 42087
+      },
+      {
+        "photo": 288590388,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/288590388/medium.jpg",
+        "attr": "(c) Pablo G. Fernández-Santiago, some rights reserved (CC BY)",
+        "lic": "cc-by",
+        "obs": 166643655,
+        "taxon": 42087
+      },
+      {
+        "photo": 46605275,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/46605275/medium.jpg",
+        "attr": "(c) Leo Lagos, some rights reserved (CC BY)",
+        "lic": "cc-by",
+        "obs": 29847204,
+        "taxon": 42087
+      }
+    ],
+    "tamandua": [
+      {
+        "photo": 10425251,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10425251/medium.jpg",
+        "attr": "(c) Instituto Últimos Refúgios, some rights reserved (CC BY-NC), uploaded by Instituto Últimos Refúgios",
+        "lic": "cc-by-nc",
+        "obs": null,
+        "taxon": 47104
+      },
+      {
+        "photo": 167094609,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/167094609/medium.jpg",
+        "attr": "(c) Laura Magallanes, some rights reserved (CC BY-NC)",
+        "lic": "cc-by-nc",
+        "obs": 100138566,
+        "taxon": 47104
+      },
+      {
+        "photo": 179111139,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179111139/medium.jpeg",
+        "attr": "(c) Luis Vescia da Rosa, some rights reserved (CC BY-NC)",
+        "lic": "cc-by-nc",
+        "obs": 106602064,
+        "taxon": 47104
+      },
+      {
+        "photo": 87307004,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/87307004/medium.jpg",
+        "attr": "(c) Frederico Acaz Sonntag, some rights reserved (CC BY-NC), uploaded by Frederico Acaz Sonntag",
+        "lic": "cc-by-nc",
+        "obs": null,
+        "taxon": 47104
+      }
+    ],
+    "mulita": [
+      {
+        "photo": 51564631,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/51564631/medium.jpg",
+        "attr": "(c) Patricia Carabelli, some rights reserved (CC BY-SA)",
+        "lic": "cc-by-sa",
+        "obs": null,
+        "taxon": 1275371
+      },
+      {
+        "photo": 47232418,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/47232418/medium.jpg",
+        "attr": "(c) Leo Lagos, some rights reserved (CC BY), uploaded by Leo Lagos",
+        "lic": "cc-by",
+        "obs": null,
+        "taxon": 1275371
+      },
+      {
+        "photo": 770394110,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/770394110/medium.jpg",
+        "attr": "(c) Marcos Santos Luz, some rights reserved (CC BY)",
+        "lic": "cc-by",
+        "obs": 418167723,
+        "taxon": 1275371
+      },
+      {
+        "photo": 612229371,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612229371/medium.jpg",
+        "attr": "(c) Julieta Vázquez, some rights reserved (CC BY-NC)",
+        "lic": "cc-by-nc",
+        "obs": 336856986,
+        "taxon": 1275371
+      }
+    ],
+    "lechuza": [
+      {
+        "photo": 76019847,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/76019847/medium.jpg",
+        "attr": "(c) Damon Tighe, some rights reserved (CC BY-NC), uploaded by Damon Tighe",
+        "lic": "cc-by-nc",
+        "obs": null,
+        "taxon": 1578502
+      },
+      {
+        "photo": 14088507,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14088507/medium.jpeg",
+        "attr": "(c) Nature Ali, some rights reserved (CC BY-NC-ND), uploaded by Nature Ali",
+        "lic": "cc-by-nc-nd",
+        "obs": null,
+        "taxon": 1578502
+      },
+      {
+        "photo": 450259531,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/450259531/medium.jpg",
+        "attr": "(c) Guillermo Menéndez, some rights reserved (CC BY-NC)",
+        "lic": "cc-by-nc",
+        "obs": 251616071,
+        "taxon": 1578502
+      },
+      {
+        "photo": 173422576,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173422576/medium.jpeg",
+        "attr": "(c) Mauricio Silvera, some rights reserved (CC BY-NC)",
+        "lic": "cc-by-nc",
+        "obs": 103597117,
+        "taxon": 1578502
+      }
+    ],
+    "yacare": [
+      {
+        "photo": 147908114,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/147908114/medium.jpeg",
+        "attr": "(c) Paulo Gonçalves Carvalho, some rights reserved (CC BY-NC), uploaded by Paulo Gonçalves Carvalho",
+        "lic": "cc-by-nc",
+        "obs": null,
+        "taxon": 116518
+      },
+      {
+        "photo": 338565408,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338565408/medium.jpg",
+        "attr": "(c) Hugo Vinicius de Sousa Albuquerque Filho, some rights reserved (CC BY-NC), uploaded by Hugo Vinicius de Sousa Albuquerque Filho",
+        "lic": "cc-by-nc",
+        "obs": null,
+        "taxon": 116518
+      },
+      {
+        "photo": 171321089,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171321089/medium.jpg",
+        "attr": "(c) Bruno Chaves Animais, some rights reserved (CC BY-NC-SA)",
+        "lic": "cc-by-nc-sa",
+        "obs": null,
+        "taxon": 116518
+      },
+      {
+        "photo": 277612238,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277612238/medium.jpeg",
+        "attr": "(c) Diego Caballero, some rights reserved (CC BY-NC)",
+        "lic": "cc-by-nc",
+        "obs": 160646603,
+        "taxon": 116518
+      }
+    ],
+    "gato": [
+      {
+        "photo": 393616328,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/393616328/medium.jpg",
+        "attr": "(c) javiervillamil, some rights reserved (CC BY-NC)",
+        "lic": "cc-by-nc",
+        "obs": null,
+        "taxon": 74481
+      },
+      {
+        "photo": 433566032,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/433566032/medium.jpg",
+        "attr": "(c) Hugo, some rights reserved (CC BY-NC), uploaded by Hugo",
+        "lic": "cc-by-nc",
+        "obs": null,
+        "taxon": 74481
+      },
+      {
+        "photo": 656978528,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/656978528/medium.jpg",
+        "attr": "(c) Aguará Uruguay, some rights reserved (CC BY-NC)",
+        "lic": "cc-by-nc",
+        "obs": 360054816,
+        "taxon": 74481
+      },
+      {
+        "photo": 623365274,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/623365274/medium.jpg",
+        "attr": "(c) ramiro-torres, some rights reserved (CC BY-NC)",
+        "lic": "cc-by-nc",
+        "obs": 342325346,
+        "taxon": 74481
+      }
     ]
   },
   "taxa": {
@@ -80,6 +352,51 @@
       "id": 74442,
       "name": "Hydrochoerus hydrochaeris",
       "q": "Hydrochoerus hydrochaeris"
+    },
+    "nandu": {
+      "id": 20512,
+      "name": "Rhea americana",
+      "q": "Rhea americana"
+    },
+    "garza": {
+      "id": 144455,
+      "name": "Ardea alba",
+      "q": "Ardea alba"
+    },
+    "zorro": {
+      "id": 42087,
+      "name": "Cerdocyon thous",
+      "q": "Cerdocyon thous"
+    },
+    "tamandua": {
+      "id": 47104,
+      "name": "Tamandua tetradactyla",
+      "q": "Tamandua tetradactyla"
+    },
+    "mulita": {
+      "id": 1275371,
+      "name": "Dasypus septemcinctus hybridus",
+      "q": "Dasypus hybridus"
+    },
+    "lechuza": {
+      "id": 1578502,
+      "name": "Tyto furcata",
+      "q": "Tyto furcata"
+    },
+    "yacare": {
+      "id": 116518,
+      "name": "Caiman latirostris",
+      "q": "Caiman latirostris"
+    },
+    "gato": {
+      "id": 74481,
+      "name": "Leopardus geoffroyi",
+      "q": "Leopardus geoffroyi"
+    },
+    "lobito": {
+      "id": 41778,
+      "name": "Lontra longicaudis",
+      "q": "Lontra longicaudis"
     }
   }
 }

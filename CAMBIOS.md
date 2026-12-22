@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.302 · uy.332 · sierra.aula.302
+Más fotos reales en las fichas grandes: ñandú, garza, zorro, tamanduá, mulita, lechuza, yacaré y gato montés, además del tero y el carpincho. La página para elegirlas ahora también puede elegir sola cuatro fotos para cada especie que no tenga, y las deja marcadas para revisar.
+
 ## sierra.301 · uy.331 · sierra.aula.301
 En la ficha grande, las fotos reales ya no dejan una sola foto suelta en la última fila: en la compu van las cuatro en una fila y en el celular (vertical u horizontal) van de a dos.
 
