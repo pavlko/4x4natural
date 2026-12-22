@@ -2,6 +2,11 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.309 · uy.339 · sierra.aula.309
+- Los pasos del arroyo se pueden cruzar caminando o corriendo, con el agua a las rodillas (en el agua se va más lento). Así también se le puede correr una carrera al ñandú a pie: corriendo (tocando adelante tres veces) te desafía, y a pie afloja un poco para que se le pueda ganar.
+- En la foto desde la canoa, la canoa vuelve a seguir andando por inercia y llevada por la corriente.
+- Al meterte a bucear seguís mirando hacia donde miraba el personaje, la camioneta o la canoa; al salir caminando, el personaje mira hacia donde miraba el buzo. La camioneta y la canoa conservan su rumbo.
+
 ## sierra.308 · uy.338 · sierra.aula.308
 En la foto desde la canoa ya no aparecen el timón ni los pedales en el celular (en la 307 seguían apareciendo).
 

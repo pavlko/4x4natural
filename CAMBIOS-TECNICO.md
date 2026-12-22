@@ -840,3 +840,9 @@ La versión vigente es index.html (lista como app instalable).
 
 ## sierra.308 · uy.338 · sierra.aula.308
 - CSS: la regla que oculta #touch en la foto desde la canoa ahora gana a body.photo.walking:not(.cave):not(.diving) #touch.show.
+
+## sierra.309 · uy.339 · sierra.aula.309
+- personalizar.js: enVado(x, z) (|z−55| < 9 o |z+115| < 6, a menos de 25 m de riverX); caminando, el límite de profundidad pasa de −0,55 a −1,0 en los vados; con H < −0,25 se avanza al 60 %.
+- carrera-nandu.js: a pie (WALK.on sin canoa) el ñandú va a 9,4 en el tramo final y entre 5 y 11 en el resto (con la camioneta, 12 y entre 6 y 16).
+- canoa.js: se quita el frenado en foto de la 307.
+- buceo-fondo.js: startDive usa photoYaw = car.h; endDive0 deja car.h = photoYaw (con la canoa, canoeSeat restaura CANOE.h).

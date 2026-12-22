@@ -899,8 +899,8 @@ function startDive(d) {
   DIVE.pos.set(px, DIVE.wl + (d.surface ? -0.3 : -0.9), pz);
   car.v = 0;
   togglePhoto(true);
-  const en = DIVE.entry || d.anchors[0];
-  photoYaw = Math.atan2(-(px - en[0]), -(pz - en[1]));
+  // se sigue mirando hacia donde miraba el personaje, la camioneta o la canoa
+  photoYaw = car.h;
   photoPitch = -0.3;
   photoFov = 72;
   SAVEDENV.fog = scene.fog;
@@ -979,7 +979,8 @@ function endDive0(noAir, fromC) {
     car.z = sp[1];
     car.y = H(sp[0], sp[1]);
     car.v = 0;
-    car.h = car.mh = Math.atan2(-(sp[0] - DIVE.pos.x), -(sp[1] - DIVE.pos.z));
+    // sale mirando hacia donde miraba el buzo (si vuelve a la canoa, la canoa conserva su rumbo)
+    car.h = car.mh = photoYaw;
     AV.visible = true;
     camPos.set(car.x + Math.sin(car.h) * 5, car.y + 3, car.z + Math.cos(car.h) * 5);
   }

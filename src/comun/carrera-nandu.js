@@ -272,7 +272,9 @@ function updateRace(dt, time) {
       dA = Math.hypot(a.x - tg[0], a.z - tg[1]) + pathRest(P, RACE.wi),
       dC = pathDist(P.slice(Math.max(0, RACE.cwi - 1)), car.x, car.z),
       gap = dC - dA,
-      want = dA < 45 ? 12 : Math.max(6, Math.min(16, 12 - gap * 0.14)),
+      // a pie (corriendo, x3) el ñandú afloja: si no, al final siempre gana
+      pie = WALK.on && !CANOE.on,
+      want = dA < 45 ? (pie ? 9.4 : 12) : Math.max(pie ? 5 : 6, Math.min(pie ? 11 : 16, (pie ? 9.5 : 12) - gap * 0.14)),
       spd = Math.min(want, 4 + RACE.t * 4),
       hd = Math.atan2(-dx, -dz) + Math.sin(RACE.t * 1.6) * 0.3 * Math.min(1, dd / 20);
     let df = hd - a.h;

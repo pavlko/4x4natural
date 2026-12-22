@@ -1937,6 +1937,12 @@ function startWalk() {
     90
   );
 }
+// los dos pasos del arroyo (vado sur en z 55 y vado norte en z −115): ahí se puede cruzar caminando
+function enVado(x, z) {
+  return (
+    typeof riverX === 'function' && (Math.abs(z - 55) < 9 || Math.abs(z + 115) < 6) && Math.abs(x - riverX(z)) < 25
+  );
+}
 function endWalk() {
   if (!WALK.on) return;
   if (DIVE.on && DIVE.fromCanoe) {
@@ -2015,10 +2021,12 @@ function updateWalk(dt, time) {
   car.v += (want - car.v) * Math.min(1, dt * 6);
   car.h += st * dt * 2.3;
   car.mh = car.h;
-  const fx = -Math.sin(car.h),
+  // en el agua se camina más lento (en los vados se puede cruzar con el agua a las rodillas)
+  const enAgua = H(car.x, car.z) < -0.25 ? 0.6 : 1,
+    fx = -Math.sin(car.h),
     fz = -Math.cos(car.h),
-    nx = car.x + fx * car.v * dt,
-    nz = car.z + fz * car.v * dt,
+    nx = car.x + fx * car.v * enAgua * dt,
+    nz = car.z + fz * car.v * enAgua * dt,
     H0 = H(car.x, car.z),
     H1 = H(nx, nz),
     step = Math.hypot(nx - car.x, nz - car.z) || 1e-6;
@@ -2029,7 +2037,7 @@ function updateWalk(dt, time) {
     ok = false;
     toastOnce('empinado', 'Muy empinado para subir caminando.', 25);
   }
-  if (ok && H1 < -0.55 && !onP) {
+  if (ok && H1 < (enVado(nx, nz) ? -1.0 : -0.55) && !onP) {
     ok = false;
     if (!diveAllOk() && !onAlero(car.x, car.z)) toastOnce('hondo', 'El agua es muy honda para seguir caminando.', 25);
   }
