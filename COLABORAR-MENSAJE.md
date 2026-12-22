@@ -20,7 +20,7 @@ Fotografiá los bichos del este uruguayo.
 Ya se puede jugar, gratis y sin publicidad, en el celular o en la compu (se instala como app, registra visitas estadísticas). Pensado para niños, pero se avisa: es adictivo para naturalistas iniciados.
 
 🙌 Busco ayuda  
-Está en desarrollo continuo y quiero que sea certero científicamente y efectivo, tanto para aprender como para entretener. Si sabés de juegos, sos biólogo, botánico, guía, docente, arqueólogo, paleontólogo, o conocedor, me sirven correcciones de nombres y especies, qué bichos y plantas pueden ser más característicos e interesantes, mejoras a los textos y links de las fichas, y más o menos ideas de juego :-)
+Está en desarrollo continuo y hay mucho para aportar científicamente y en los aspectos del juego para aprender y entretenerse. Si tenes ganas de aportar de alguna forma, me sirven correcciones de nombres y especies, más bichos y plantas que puedan ser característicos e interesantes, mejoras a los textos y links de las fichas, llevar a cabo las ideas de las libretas en preparación, ayuda en la mejora de los modelos 3D o imágenes.
 ✉️ insightrealitycontact@gmail.com
 
 🤝 Para colaborar: en el juego, tocá la ⓘ (abajo, en la entrada) y después «Quiero colaborar». Se desbloquea todo para revisarlo, ves la galería con todos los modelos y fotos reales, los cuadernos en preparación, y en cada ficha podés sugerir correcciones. Tu partida queda guardada.
@@ -34,12 +34,13 @@ Hoy tiene:
 
 En preparación:
 - 🌿 Botánica: 44 plantas (13 árboles, 2 palmeras, 5 arbustos, 4 helechos, 12 hierbas y flores, 3 enredaderas y epífitas, 3 acuáticas, 1 musgo y 1 hongo). Podés ayudar a crear el contenido desde «Quiero colaborar» → Galería: en cada planta podés sugerir correcciones ✍️.
-- 🏺 Arqueología: pinturas rupestres, cerámicas, zoolitos
-- 🦴 Paleontología: gliptodonte y la megafauna que vivió acá
+- 🏺 Arqueología: pinturas rupestres, cerámicas, zoolitos. Podés ayudar pensando qué hallazgo revela la libreta y desarrollar su contenido.
+- 🦴 Paleontología: gliptodonte y la megafauna que vivió acá. También, podés ayudar a desarrollarlo.
+- Otros hallazgos del juego podrían habilitar nuevas libretas con disciplinas o ángulos diferentes en la exploración.
 
 Es de código abierto: cualquiera puede copiarlo y rehacerlo para su propio lugar, con su fauna, su flora y su narrativa: https://github.com/pavlko/4x4natural/fork
-Lo hice con ayuda de inteligencia artificial: para crear tu propia versión no hace falta saber programar.
+Lo hice con ayuda de inteligencia artificial: para crear tu propia versión no hace falta saber programar o diseñar.
 
 ---
 
-Ver también: [mensaje para invitar a jugar](JUGAR-MENSAJE.md) (el que se publicó en Facebook e Instagram), [mensaje para escuelas](AULA-MENSAJE.md) y las [novedades](CAMBIOS.md).
+Ver también: [mensaje para invitar a jugar](JUGAR-MENSAJE.md), [mensaje para escuelas](AULA-MENSAJE.md) y las [novedades](CAMBIOS.md).
