@@ -29,11 +29,15 @@ R=[
 ('R22a','Caminó hacia la orilla del arroyo.','Una canoa escondida','A unos 40 m de la canoa aparece el aviso «¡Hay una canoa escondida entre los pastizales, en la orilla!».','Traslado por código.'),
 ('R22b','Llegó junto a la canoa.','El botón de la canoa','Aparece 🛶 al lado de 🚙 y 🐢. Mientras nunca te subiste, late agrandándose para que se note.','Traslado por código.'),
 ('R22','Tocó 🛶 y remó un poco.','En canoa','Remando por la laguna, con el aviso de cómo remar y bajarse.',' En computadora se rema con las flechas del teclado, igual que se maneja la camioneta: por eso no hay controles en pantalla.'),
+('R22c','En la canoa, tocó 📷.','Foto desde la canoa','La cámara desde la canoa: el botón FOTO, el zoom y la canoa para volver a remar.',''),
+('R22d','Remó de vuelta hasta la orilla.','Junto a la orilla','Con tierra firme al lado aparece 🚶 para bajarse; 🚙 lleva de vuelta a la camioneta.',''),
+('R22e','Tocó 🚶.','Bajó a la orilla','Caminando en la orilla, con la canoa al lado para volver a subir.',''),
+('R22f','Se subió de nuevo y tocó 🚙.','De la canoa a la camioneta','🚙 desde la canoa lleva directo a la camioneta.','Remadas y subidas por código.'),
 ('R13','Se acercó al baúl de la tapera.','Hallazgo: el baúl del pescador','Se abre la Bitácora de buceo, con la piedra de buceo pintada; queda abierta arriba.',''),
 ('R14','Tocó «Ver la Bitácora de buceo».','La Bitácora de buceo','Pestaña Mapa de buceo: los lugares para bucear sobre el mapa; lo que no se recorrió está oscuro.',''),
 ('R15','Se tiró al agua en un lugar de buceo.','Buceando','Vista bajo el agua con el aire, la máscara y las pistas de la Bitácora.','Buceo abierto por código.'),
 ('R19b','Fotografió la pava de monte comiendo frutos de pindó.','Foto especial','«¡Medalla nueva!»: pava comiendo frutos de pindó. La noche baja desde arriba con estrellas, estrellas fugaces y una luna creciente.',''),
-('R15b','Sacó la cabeza del agua.','Buceando: asomado','Con la cabeza afuera se respira y aparece el botón para salir del agua (🚶, o 🛶 si vino en canoa): en el celular va encima del joystick izquierdo, o a su lado en horizontal.','Altura del buzo fijada por código.'),
+('R15b','Sacó la cabeza del agua.','Buceando: asomado','Con la cabeza afuera se respira y aparece el botón para salir del agua (🚶, o 🛶 si vino en canoa): en el celular vertical va encima del joystick izquierdo; en las otras pantallas, abajo a la izquierda.','Altura del buzo fijada por código.'),
 ('R20','Encontró el microscopio en la casita del pescador.','Hallazgo: el microscopio','Se abre la Libreta del microscopio, con la piedra de muestras pintada.','Hallazgo llamado por código.'),
 ('R21','Tocó 🔬 junto a una piedra de muestras.','El microscopio: la muestra','El frasco de la laguna con el gotero: la gota va al portaobjetos.','Abierto por código.'),
 ('R21b','Esperó un momento.','El microscopio: la vista redonda','La gota vista con el microscopio, con los bichitos moviéndose; abajo, «Tocá cada bichito para identificarlo».',''),
@@ -54,7 +58,7 @@ R=[
 SOLO={}
 EXTRA={('R28','land'):('R29','desplazada hasta abajo')}  # segunda foto en la misma columna
 CAMB=(AQUI/'cambios.html').read_text(encoding='utf-8') if (AQUI/'cambios.html').exists() else ''
-GRUPOS={'Inicio': ['R01', 'R02', 'R03'], 'Manejar y caminar': ['RM', 'R16'], 'Bichos y fotos': ['R04', 'R05', 'R16b', 'R06', 'R07', 'RF', 'R19b'], 'Cuadernos': ['R08', 'R09'], 'Mapa y lugares': ['R10', 'R11', 'R12'], 'Desafíos': ['RB', 'RN'], 'Canoa': ['R22a', 'R22b', 'R22'], 'Buceo': ['R13', 'R14', 'R15', 'R15b'], 'Microscopio': ['R20', 'R21', 'R21b'], 'Cueva y alero': ['R23', 'R24'], 'Festejos': ['R25'], 'Menú principal': ['R26', 'R27', 'R28'], 'Personalizar': ['R30', 'R30p', 'R31', 'R32'], 'Desarrollo': ['R33', 'R34', 'R35']}
+GRUPOS={'Inicio': ['R01', 'R02', 'R03'], 'Manejar y caminar': ['RM', 'R16'], 'Bichos y fotos': ['R04', 'R05', 'R16b', 'R06', 'R07', 'RF', 'R19b'], 'Cuadernos': ['R08', 'R09'], 'Mapa y lugares': ['R10', 'R11', 'R12'], 'Desafíos': ['RB', 'RN'], 'Canoa': ['R22a', 'R22b', 'R22', 'R22c', 'R22d', 'R22e', 'R22f'], 'Buceo': ['R13', 'R14', 'R15', 'R15b'], 'Microscopio': ['R20', 'R21', 'R21b'], 'Cueva y alero': ['R23', 'R24'], 'Festejos': ['R25'], 'Menú principal': ['R26', 'R27', 'R28'], 'Personalizar': ['R30', 'R30p', 'R31', 'R32'], 'Desarrollo': ['R33', 'R34', 'R35']}
 rows='';idx='';NUM={}
 for k,(i,acc,t,d,nota) in enumerate(R):
     NUM[i]=(k+1,t)

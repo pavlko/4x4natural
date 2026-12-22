@@ -693,12 +693,12 @@ if ('ontouchstart' in window || navigator.maxTouchPoints > 0) {
         modosAbajo = ab + 56 + SEP; // y los modos justo encima
       } else linea([seguir, sonido].filter(seVe), 148);
     }
-    // buceando, con el joystick izquierdo en pantalla: los modos (salir del agua) van justo encima de él
+    // buceando (asomado, con el botón para salir del agua): en el celular vertical justo encima del joystick
+    // izquierdo (o a su lado si arriba no entra por la barra del aire); en las demás pantallas abajo de todo a la izquierda
     if (document.body.classList.contains('diving')) {
       const joy = document.getElementById('joy'),
-        jr = joy && seVe(joy) ? joy.getBoundingClientRect() : null;
+        jr = vertical && joy && seVe(joy) ? joy.getBoundingClientRect() : null;
       if (jr && jr.width) {
-        // si arriba del joystick no entra (choca con la barra del aire), va a su derecha, abajo
         const aire = document.getElementById('air'),
           ar = aire && seVe(aire) ? aire.getBoundingClientRect() : {bottom: 0};
         if (jr.top - SEP - 56 > ar.bottom + SEP) modosAbajo = innerHeight - jr.top + SEP;
@@ -706,6 +706,9 @@ if ('ontouchstart' in window || navigator.maxTouchPoints > 0) {
           x0 = jr.right + SEP;
           modosAbajo = innerHeight - jr.bottom;
         }
+      } else {
+        x0 = 12;
+        modosAbajo = 12;
       }
     }
     // fila de modos

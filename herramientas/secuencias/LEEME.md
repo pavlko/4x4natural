@@ -22,6 +22,7 @@ Por partes, desde esta carpeta:
    - `toma_galeria.py`: la Galería.
    - `tomas_manejar_foto_personaje.py`: manejando, la foto caminando y Personalizar: personaje.
    - `toma_buceo_superficie.py`: buceando con la cabeza afuera, con el botón para salir del agua.
+   - `tomas_canoa_foto_bajar.py`: foto desde la canoa, bajar a la orilla y volver a la camioneta desde la canoa.
    - `toma_ficha.py`: la ficha grande en la libreta (usa la toma R05 de computadora para la foto del jugador).
 4. `python armar_doc.py` arma el documento. La lista de tomas, sus textos y el índice por sección están adentro
    (`R` y `GRUPOS`); `cambios.html` es el recuadro de cambios respecto del documento anterior.

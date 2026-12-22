@@ -815,3 +815,7 @@ La versión vigente es index.html (lista como app instalable).
 ## sierra.303 · uy.333 · sierra.aula.303
 - acomodar(): #backCar entra a la fila de modos (después de 📷). Buceando con #joy visible, la fila va encima del joystick si entra debajo de #air; si no, a su derecha y alineada con su borde de abajo.
 - herramientas/secuencias/toma_buceo_superficie.py: toma R15b (asomado) en las tres pantallas; agregada a todo.py y al documento.
+
+## sierra.304 · uy.334 · sierra.aula.304
+- acomodar(): buceando, la fila de modos va encima de #joy solo en vertical; en las otras pantallas en x 12 y a 12 px de abajo.
+- herramientas/secuencias/tomas_canoa_foto_bajar.py: tomas R22c (foto desde la canoa), R22d (junto a la orilla), R22e (bajó a la orilla) y R22f (de la canoa a la camioneta).

@@ -14,7 +14,7 @@ if 'recorrido' in QUE:
     corre('pasos.py')
     for k in ('pc', 'phone', 'land'):
         corre('correr.py', k)
-    for s in ('tomas_mapa_canoa_desafios.py', 'tomas_festejos_micro_galeria.py', 'toma_galeria.py', 'tomas_manejar_foto_personaje.py', 'toma_ficha.py', 'toma_buceo_superficie.py'):
+    for s in ('tomas_mapa_canoa_desafios.py', 'tomas_festejos_micro_galeria.py', 'toma_galeria.py', 'tomas_manejar_foto_personaje.py', 'toma_ficha.py', 'toma_buceo_superficie.py', 'tomas_canoa_foto_bajar.py'):
         corre(s)
     corre('armar_doc.py')
 if 'cuadernos' in QUE:

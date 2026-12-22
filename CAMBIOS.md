@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.304 · uy.334 · sierra.aula.304
+Buceando asomado, el botón para salir del agua va abajo de todo a la izquierda en la compu y en el celular horizontal; en el celular vertical sigue encima del joystick izquierdo.
+
 ## sierra.303 · uy.333 · sierra.aula.303
 Buceando, al sacar la cabeza del agua, el botón para salir (🚶, o 🛶 si viniste en canoa) va alineado a la izquierda con los otros botones de modo: en el celular vertical justo encima del joystick izquierdo, en el horizontal a su lado (arriba no entra por la barra del aire) y en la compu abajo a la izquierda.
 
