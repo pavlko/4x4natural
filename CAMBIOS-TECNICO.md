@@ -765,3 +765,9 @@ La versión vigente es index.html (lista como app instalable).
 - sol-cara.js: ojos abiertos como anillos (radio 0,085·r); guiño en chevron (> izquierdo, < derecho), lineJoin round.
 - ayuda-trabada.js: `acomodar()` reemplaza el intervalo de 289. Fila de modos en orden #photoExit, #bCam, #carBtn, #walkBtn, #slowBtn, #diveBtn, #microBtn, #canoeBtn; solo los visibles, con left inline !important (paso 56+8, o 56+6 en horizontal). Conjunto #resetBtn/#camMode/#bSnd: en PC y horizontal en fila desde el borde derecho de #gauge (PC centrado con él, horizontal apoyado abajo, y ahí la fila de modos arranca en la misma x); en vertical (≤700 px) centrado entre #wheel y #tU, con Recargar+Sonido a 148 px y Seguir arriba. Corre con MutationObserver (clase de body y de los botones), resize y cada 300 ms.
 - CSS: #resetBtn, #bSnd 56×56; #camMode 56 de alto en píldora; #bCam centrado; fila de modos a 76 px (horizontal) y 276 px (vertical).
+
+## sierra.291 · uy.321 · sierra.aula.291
+- sol-cara.js: guiño como guion horizontal, desde +1 s hasta los lentes (+2,4 s); globalAlpha 0,5·alfa.
+- Vertical ≤700 px: #mapwrap con left calc(50% + 37px) (centrado entre #gauge y los pedales).
+- canoa.js (sierra/ y uy/): se quita el bloque por cuadro que ubicaba #resetBtn al lado de #gauge y en vertical borraba su left/bottom; peleaba con acomodar() y hacía saltar el botón.
+- #camMode con opacity 0,5; #camMode.free opaco con el borde y color normales.

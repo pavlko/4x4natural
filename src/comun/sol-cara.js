@@ -1,4 +1,4 @@
-// ===== EL SOL QUE TE MIRA: si lo mirás 3 segundos le aparecen los ojos (o o), guiña uno al azar (> o / o <), y se pone lentes negros hasta que dejes de mirarlo =====
+// ===== EL SOL QUE TE MIRA: si lo mirás 3 segundos le aparecen los ojos (o o), guiña uno al azar (- o / o -) hasta ponerse los lentes, y se pone lentes negros hasta que dejes de mirarlo =====
 {
   const cv = document.createElement('canvas');
   cv.width = cv.height = 256;
@@ -24,7 +24,7 @@
     const c = 128,
       r = 118;
     cx.clearRect(0, 0, 256, 256);
-    cx.globalAlpha = a;
+    cx.globalAlpha = a * 0.5; // ojos y lentes a medio transparentar
     cx.lineCap = 'round';
     cx.strokeStyle = '#141414';
     cx.lineWidth = r * 0.06;
@@ -36,12 +36,9 @@
         // abierto: un circulito, como una o
         cx.arc(x, y, r * 0.085, 0, 6.283);
       } else {
-        // guiñando: > en el ojo izquierdo, < en el derecho (la punta hacia la nariz)
-        const w = r * 0.08,
-          h = r * 0.09;
-        cx.moveTo(x - s * w, y - h);
-        cx.lineTo(x + s * w, y);
-        cx.lineTo(x - s * w, y + h);
+        // guiñando: un guioncito
+        cx.moveTo(x - r * 0.09, y);
+        cx.lineTo(x + r * 0.09, y);
       }
       cx.stroke();
     };
@@ -93,7 +90,7 @@
     if (!cara.visible) return;
     cara.position.copy(camera.position).addScaledVector(sunDir, D);
     const u = mira - 3,
-      guina = u > 1 && u < 1.45,
+      guina = u > 1, // queda guiñando hasta que se pone los lentes
       gI = guina && lado < 0 ? 'g' : 'a',
       gD = guina && lado > 0 ? 'g' : 'a';
     dibujar(gI, gD, u > 2.4 ? 'l' : '-', alfa);

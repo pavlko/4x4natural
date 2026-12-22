@@ -960,19 +960,6 @@ function updateWalkUI(dt) {
   $('#canoeBtn').classList.toggle('show', canoeNear());
   document.body.classList.toggle('canoaNueva', !SAVE.canoaSubio);
   updateCanoeIdle(dt, clock.elapsedTime);
-  {
-    const rb = $('#resetBtn'),
-      pm = matchMedia('(orientation:portrait) and (max-width:700px)').matches;
-    if (!pm && (CANOE.on || $('#wheel').offsetWidth > 0)) {
-      const g = $('#gauge').getBoundingClientRect();
-      if (g.width) {
-        rb.style.setProperty('left', g.right + 10 + 'px', 'important');
-        rb.style.setProperty('bottom', innerHeight - g.bottom + (g.height - 46) / 2 + 'px', 'important');
-      }
-    } else if (rb.style.left) {
-      rb.style.removeProperty('left');
-      rb.style.removeProperty('bottom');
-    }
-  }
+  // (la posición de Recargar la maneja acomodar() en ayuda-trabada.js)
   $('#slowBtn').classList.toggle('on', !WALK.run);
 }
