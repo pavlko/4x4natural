@@ -3767,6 +3767,7 @@ body.hayAviso #trail {
   opacity: 0 !important;
 }
 /* foto desde la canoa: la canoa no se mueve, así que no hay timón ni pedales (el joystick «mover» mueve la cámara) */
+body.photo.walking.canoe:not(.cave):not(.diving) #touch.show,
 body.photo.canoe #touch.show {
   display: none !important;
 }

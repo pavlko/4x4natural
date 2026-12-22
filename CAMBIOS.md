@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.308 · uy.338 · sierra.aula.308
+En la foto desde la canoa ya no aparecen el timón ni los pedales en el celular (en la 307 seguían apareciendo).
+
 ## sierra.307 · uy.337 · sierra.aula.307
 Controles de la cámara de fotos, iguales en todos los modos:
 - Flechas: izquierda y derecha giran, arriba y abajo miran más arriba o más abajo (también caminando, en la canoa y buceando).

@@ -837,3 +837,6 @@ La versión vigente es index.html (lista como app instalable).
 - buceo-fondo.js swim(): A/D de costado (T.moveX), Q/E bajan y suben (1,6 m/s), W/S adelante y atrás (sin flechas). mkJoy: #joy → moveX/moveY, #joyR → lookX/lookY (aria-labels cambiados).
 - acomodar(): en compu u horizontal sin cuentakilómetros ni nada del conjunto visible, la fila de modos va a 12 px de abajo.
 - Ayuda (Fotos): flechas, 1 y 3, y una entrada para el buceo.
+
+## sierra.308 · uy.338 · sierra.aula.308
+- CSS: la regla que oculta #touch en la foto desde la canoa ahora gana a body.photo.walking:not(.cave):not(.diving) #touch.show.
