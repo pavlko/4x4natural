@@ -220,6 +220,47 @@ Orden sugerido: el botánico (que mejora todo el mundo), después el arqueólogo
   - **En el juego:** un botón «🛍️ Tienda» en la ayuda, junto a «Apoyar el proyecto».
 - **Estadísticas para mejorar** (además de las que ya hay): dónde se traban (por ejemplo, cuántos encuentran la laguna escondida o el puma) y cuánto juegan por sesión, aproximado.
 
+## Versión urbana: Montevideo (plan, dic 2026)
+Un Safari Gaucho en la ciudad: Montevideo como territorio, valorizando sus zonas agrestes, parques y bordes de agua, para mostrar que la naturaleza también está a la vuelta de casa. Se recorre en **monopatín** (y a pie), no en camioneta.
+
+**Idea central**
+- Lo mismo que en la sierra (encontrar, fotografiar, cuadernos, hallazgos), pero en lugares que los chicos de Montevideo pueden visitar de verdad: el juego como invitación a ir al parque y buscar lo mismo con sus ojos (y con iNaturalist o Seek).
+- La ciudad como mosaico: barrios y calles que conectan manchas verdes, arroyos, humedales y costa.
+
+**Lugares posibles** (a elegir unos pocos para el primer mapa, no todo)
+- El Prado: Jardín Botánico, el arroyo Miguelete, los árboles viejos.
+- Parque Rodó y la Rambla, Punta Carretas y Punta Brava (rocas, gaviotas, pescadores).
+- Bañados de Carrasco y el arroyo Carrasco (humedal en la ciudad).
+- Humedales del Santa Lucía y Santiago Vázquez (oeste).
+- El Cerro de Montevideo y Punta Yeguas; Parque Lecocq.
+- Parque Batlle y otros parques de barrio; una plaza con su hornero.
+
+**Bichos posibles** (por verificar con fuentes y con lo que efectivamente se observa en iNaturalist/eBird en Montevideo)
+- Aves de ciudad: hornero, cotorra, benteveo, zorzal, calandria, chingolo, picaflor, chimango, lechuza de campanario, paloma de monte.
+- Aves de agua y costa: gaviota cocinera, garzas, biguá, cisne de cuello negro y otras de humedal.
+- Mamíferos: comadreja overa, murciélagos (de noche), coipo y carpincho en los humedales, lobo marino desde la Rambla.
+- Reptiles y anfibios: lagartijas, tortuga de arroyo, sapos y ranitas.
+- Insectos y plantas de parque: mariposas, abejas nativas; ombú, ceibo, coronilla y los árboles del Botánico.
+
+**El monopatín**
+- Andar por ciclovías, la Rambla y calles tranquilas; en los parques y la costa, bajarse y caminar (como en la playa de uy, donde la camioneta no entra).
+- Guiños de seguridad vial sin volverlo un juego de tránsito: casco, cruzar por la esquina, respetar al peatón.
+- Mismo esquema de botones que la camioneta (acelerar, frenar, manubrio) y de caminar.
+
+**Hallazgos y cuadernos**
+- Los mismos cuadernos (fauna, buceo/agua, microscopio) con las especies de la ciudad, y la ficha grande con fotos reales.
+- Hallazgos reales de Montevideo (historia, patrimonio, lo indígena solo con lo efectivamente hallado), con la misma regla que el resto del juego: nada inventado.
+- Posible desafío: «bioblitz» de barrio, encontrar N especies en un parque.
+
+**Cómo encajaría en el repo**
+- Una línea nueva (por ejemplo `mvd`, en `/mvd/`), armada como uy: `src/mvd/` con su propio mapa y datos, compartiendo `src/comun/`.
+- Más adelante una edición aula (`mvd.aula`) para escuelas de Montevideo, pensada junto con salidas reales al parque.
+
+**Para decidir**
+- ¿Un mapa compacto con 3-4 lugares conectados, o varios mapas chicos (uno por parque)?
+- ¿Qué tan «ciudad» se ve: calles y casas reconocibles o una ciudad estilizada que no compita con la naturaleza?
+- ¿Tránsito con autos o calles vacías?
+
 ## Otros ambientes pensados
 Patagonia (Cueva de las Manos), África (Serengeti y Laetoli), sur de China (Guangxi), Amazonía, Australia (Kakadu), Ártico.
 
