@@ -674,10 +674,19 @@ if ('ontouchstart' in window || navigator.maxTouchPoints > 0) {
         linea([reset, sonido].filter(seVe), 148);
         if (seVe(seguir)) linea([seguir], 148 + 56 + SEP);
       } else if (sinG) {
-        // caminando (sin Recargar ni cuentakilómetros, minimapa abajo a la izquierda): Sonido y Seguir a la
-        // derecha, en los mismos lugares que en la camioneta para que no salten al cambiar de modo
-        if (seVe(sonido)) poner(sonido, cx + SEP / 2, {abajo: 148});
-        if (seVe(seguir)) poner(seguir, cx - seguir.getBoundingClientRect().width / 2, {abajo: 148 + 56 + SEP});
+        // caminando (sin Recargar ni cuentakilómetros): Sonido y Seguir en una línea, abajo a la izquierda
+        // (si el minimapa quedaría debajo, la línea sube justo por encima de él)
+        const fila = [sonido, seguir].filter(seVe), // Sonido primero, Seguir a su derecha
+          ancho = fila.reduce((a, e) => a + e.getBoundingClientRect().width + SEP, 0),
+          mw = B('mapwrap'),
+          mr = seVe(mw) ? mw.getBoundingClientRect() : null,
+          ab = mr && mr.width && mr.left < 12 + ancho ? innerHeight - mr.top + SEP : 12;
+        let x = 12;
+        for (const e of fila) {
+          poner(e, x, {abajo: ab});
+          x += e.getBoundingClientRect().width + SEP;
+        }
+        modosAbajo = ab + 56 + SEP; // y los modos justo encima
       } else linea([seguir, sonido].filter(seVe), 148);
     }
     // fila de modos

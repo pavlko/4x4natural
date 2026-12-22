@@ -782,3 +782,6 @@ La versión vigente es index.html (lista como app instalable).
 
 ## sierra.294 · uy.324 · sierra.aula.294
 - acomodar(), vertical sin cuentakilómetros: #bSnd en x cx+4 a 148 px y #camMode centrado en cx a 212 px (las posiciones de la camioneta); la fila de modos vuelve a su altura de CSS.
+
+## sierra.295 · uy.325 · sierra.aula.295
+- acomodar(): se deshace el cambio de 294 (vuelve el de 293) y la línea de vertical caminando es [#bSnd, #camMode].

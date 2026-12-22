@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.295 · uy.325 · sierra.aula.295
+Vuelve la disposición de la 293 en el celular vertical caminando (minimapa abajo a la izquierda, encima los botones), con Sonido primero y Seguir a su derecha.
+
 ## sierra.294 · uy.324 · sierra.aula.294
 En el celular vertical, caminando, Sonido y Seguir van a la derecha, en los mismos lugares que en la camioneta, así no saltan al subir o bajar.
 
