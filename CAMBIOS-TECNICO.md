@@ -752,3 +752,11 @@ La versión vigente es index.html (lista como app instalable).
 
 ## sierra.288 · uy.318 · sierra.aula.288
 - Carrera: body.racing (startRace/endRace) oculta #trail; #toasts debajo de la flecha (vertical y PC) o arriba a la derecha con #race y #raceArrow más abajo (horizontal); #race más chico en ≤520 px de ancho.
+
+## sierra.289 · uy.319 · sierra.aula.289
+- comun/sol-cara.js: sprite de 8·R (cubre el resplandor), trazos #141414 de 0,075·r; un solo guiño (+1 a +1,45 s) del lado elegido al azar al empezar cada mirada; lentes desde +2,4 s.
+- Mapa grande (drawBigMap): la niebla se tiñe en un canvas aparte (source-in, #17181a, así las nieblas guardadas en marrón también quedan grises) con 6 px de margen de niebla para que el blur no aclare los bordes; alpha 0,97, blur ~5 px por píxel de MM. El minimapa no cambia.
+- #toasts con z-index 8: los avisos largos quedan encima de #trail.
+- body.tactil (ayuda-trabada.js, junto a #touch.show) separa PC de táctil. #bCam con estilo de botón de modo; un intervalo de 250 ms lo ubica pegado al último botón de modo visible; oculto con body.diving. #bSnd centrado.
+- PC (body:not(.tactil)): #resetBtn a la derecha de #gauge, #camMode a la derecha de #resetBtn, fila de modos a 98 px del borde de abajo.
+- Horizontal ≤520 px: #gauge más bajo (#spd 30 px), #wheel a 64 px, #tU/#tD contra el borde derecho, #mapwrap a 98 px, #resetBtn en x 150, #camMode a su derecha, fila de modos desde x 150 encima de Recargar (#photoExit también).

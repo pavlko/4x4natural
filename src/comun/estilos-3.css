@@ -3362,3 +3362,143 @@ body.racing #toasts {
     font-size: 44px;
   }
 }
+/* ===== disposición de controles (sierra.289) =====
+   📷 pasa a ser un botón más de la fila de modos (siempre en el 5º lugar) y se va buceando.
+   PC (sin .tactil): Recargar y Seguir a la derecha del cuentakilómetros, modos justo encima de él.
+   Horizontal táctil: cuentakilómetros bajito, pedales contra el borde derecho, minimapa más adentro,
+   Recargar + Seguir abajo a la derecha del volante y los modos arrancando encima de Recargar. */
+#bCam {
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 264px) !important;
+  left: 268px !important;
+  width: 56px !important;
+  height: 56px !important;
+  font-size: 27px !important;
+  background: rgba(35, 64, 47, 0.9) !important;
+  border: 2px solid #8a7a5a !important;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.35);
+  z-index: 4;
+}
+body.diving #bCam {
+  display: none !important;
+}
+#bSnd {
+  left: calc(50% - 27px);
+}
+@media (orientation: portrait) and (max-width: 700px) {
+  #bSnd {
+    left: max(calc(50% - 27px), 160px);
+  }
+}
+#toasts {
+  z-index: 8;
+}
+@media (orientation: landscape) and (max-height: 520px) {
+  #gauge {
+    padding: 3px 12px 4px;
+    gap: 10px;
+    align-items: center;
+  }
+  #spd {
+    font-size: 30px;
+  }
+  #gauge .u {
+    font-size: 12px;
+  }
+  #gear {
+    font-size: 16px;
+    padding: 1px 6px;
+  }
+  #wheel {
+    bottom: calc(env(safe-area-inset-bottom, 0px) + 64px) !important;
+  }
+  #tU,
+  #tD {
+    right: 12px;
+  }
+  #mapwrap {
+    right: 98px;
+  }
+  #resetBtn {
+    left: 150px !important;
+    bottom: calc(env(safe-area-inset-bottom, 0px) + 12px) !important;
+  }
+  #camMode {
+    left: 206px;
+    bottom: calc(env(safe-area-inset-bottom, 0px) + 22px);
+  }
+  #walkBtn,
+  #carBtn,
+  #slowBtn,
+  #diveBtn,
+  #microBtn,
+  #canoeBtn,
+  #photoExit,
+  #bCam {
+    bottom: calc(env(safe-area-inset-bottom, 0px) + 68px) !important;
+  }
+  #carBtn,
+  #walkBtn,
+  #photoExit {
+    left: 150px !important;
+  }
+  #slowBtn,
+  body.canoe #walkBtn,
+  body:not(.walking) #diveBtn {
+    left: 212px !important;
+  }
+  body.walking #diveBtn,
+  body:not(.walking) #microBtn {
+    left: 274px !important;
+  }
+  body.walking #microBtn,
+  #canoeBtn {
+    left: 336px !important;
+  }
+  #bCam {
+    left: 398px !important;
+  }
+}
+/* PC: no hay volante ni pedales en pantalla */
+body:not(.tactil) #resetBtn {
+  left: 183px !important;
+  right: auto !important;
+  top: auto !important;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 27px) !important;
+}
+body:not(.tactil) #camMode {
+  top: auto;
+  right: auto;
+  left: 239px;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 37px);
+}
+body:not(.tactil) #walkBtn,
+body:not(.tactil) #carBtn,
+body:not(.tactil) #slowBtn,
+body:not(.tactil) #diveBtn,
+body:not(.tactil) #microBtn,
+body:not(.tactil) #canoeBtn,
+body:not(.tactil) #photoExit,
+body:not(.tactil) #bCam {
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 98px) !important;
+}
+body:not(.tactil) #carBtn,
+body:not(.tactil) #walkBtn,
+body:not(.tactil) #photoExit {
+  left: 12px !important;
+}
+body:not(.tactil) #slowBtn,
+body:not(.tactil).canoe #walkBtn,
+body:not(.tactil):not(.walking) #diveBtn {
+  left: 76px !important;
+}
+body:not(.tactil).walking #diveBtn,
+body:not(.tactil):not(.walking) #microBtn {
+  left: 140px !important;
+}
+body:not(.tactil).walking #microBtn,
+body:not(.tactil) #canoeBtn {
+  left: 204px !important;
+}
+body:not(.tactil) #bCam {
+  left: 268px !important;
+}

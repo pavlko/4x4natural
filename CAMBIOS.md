@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.289 · uy.319 · sierra.aula.289
+El sol, si lo mirás fijo, ahora tiene la cara más grande y en negro, y guiña un solo ojo (cada vez al azar cuál) antes de ponerse los lentes. En el mapa grande lo que todavía no recorriste queda tapado con un gris casi negro y bien difuminado. Las instrucciones que aparecen una sola vez (remar en la canoa, la carrera del ñandú…) se ven por encima de las pistas. La cámara 📷 pasa a ser un botón más junto a caminar, lento, bucear y canoa, y se va mientras buceás. En la compu, Recargar y Seguir quedan a la derecha del cuentakilómetros y los modos justo encima; en el celular horizontal el cuentakilómetros es más bajito, los pedales van contra el borde derecho, el minimapa más adentro, y Recargar, Seguir y los modos se agrupan junto al volante.
+
 ## sierra.288 · uy.318 · sierra.aula.288
 En la carrera con el ñandú ya no se encima nada: no aparece la pista, y el aviso, la barra con las distancias y la flecha quedan cada uno en su lugar, también en el celular.
 

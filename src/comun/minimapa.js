@@ -121,9 +121,26 @@ function drawBigMap() {
   x.setTransform(MAPV.z, 0, 0, MAPV.z, S / 2 - MAPV.x * S * MAPV.z, S / 2 - MAPV.y * S * MAPV.z);
   x.drawImage(mBase, 0, 0, S, S);
   // lo que falta descubrir, más oscuro y con el borde difuminado
-  x.globalAlpha = 0.9;
-  if ('filter' in x) x.filter = 'blur(' + Math.max(2, Math.round((S / MM) * 2.5)) + 'px)';
-  x.drawImage(fogC, 0, 0, S, S);
+  // (se tiñe aparte para que también las nieblas guardadas antes queden grises; con un margen
+  // de niebla alrededor para que el difuminado no deje ver un borde claro en los bordes del mapa)
+  if (!drawBigMap.tinta) drawBigMap.tinta = document.createElement('canvas');
+  const tc = drawBigMap.tinta,
+    pad = 6;
+  if (tc.width !== MM + pad * 2) tc.width = tc.height = MM + pad * 2;
+  const tx = tc.getContext('2d');
+  tx.globalCompositeOperation = 'source-over';
+  tx.clearRect(0, 0, tc.width, tc.height);
+  tx.fillStyle = '#000';
+  tx.fillRect(0, 0, tc.width, tc.height);
+  tx.clearRect(pad, pad, MM, MM);
+  tx.drawImage(fogC, pad, pad);
+  tx.globalCompositeOperation = 'source-in';
+  tx.fillStyle = '#17181a';
+  tx.fillRect(0, 0, tc.width, tc.height);
+  tx.globalCompositeOperation = 'source-over';
+  x.globalAlpha = 0.97;
+  if ('filter' in x) x.filter = 'blur(' + Math.max(4, Math.round((S / MM) * 5)) + 'px)';
+  x.drawImage(tc, -pad * s, -pad * s, tc.width * s, tc.height * s);
   if ('filter' in x) x.filter = 'none';
   x.globalAlpha = 1;
   const Z = MAPV.z,

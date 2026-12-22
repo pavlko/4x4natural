@@ -599,6 +599,33 @@ cv.addEventListener(
 // táctil
 if ('ontouchstart' in window || navigator.maxTouchPoints > 0) {
   $('#touch').classList.add('show');
+  document.body.classList.add('tactil');
+}
+// 📷 va pegado al último botón de modo que se esté viendo (caminar, lento, bucear, micro, canoa)
+{
+  const modos = ['walkBtn', 'carBtn', 'slowBtn', 'diveBtn', 'microBtn', 'canoeBtn']
+      .map(id => $('#' + id))
+      .filter(Boolean),
+    cam = $('#bCam');
+  let ult = '';
+  setInterval(() => {
+    if (!cam) return;
+    let der = 0,
+      izq = 1e9;
+    for (const b of modos) {
+      if (getComputedStyle(b).display === 'none') continue;
+      const r = b.getBoundingClientRect();
+      if (r.width) {
+        der = Math.max(der, r.right);
+        izq = Math.min(izq, r.left);
+      }
+    }
+    const v = der ? Math.round(der + (innerHeight <= 520 && innerWidth > innerHeight ? 6 : 8)) + 'px' : '';
+    if (v === ult) return;
+    ult = v;
+    if (v) cam.style.setProperty('left', v, 'important');
+    else cam.style.removeProperty('left');
+  }, 250);
 }
 for (const [id, key] of [
   ['tL', 'left'],
