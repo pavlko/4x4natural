@@ -891,8 +891,9 @@ function updateAnimals(dt, time) {
       !RACE.on &&
       !RACE.back &&
       RACE.cool <= 0 &&
-      dc < 18 &&
-      Math.abs(car.v) > 8 &&
+      // con la camioneta: cerca y rápido; a pie: alcanza con salir corriendo (tres toques) a menos de 30 m,
+      // porque si no se asusta y se va antes (corre más rápido que el personaje)
+      ((dc < 18 && Math.abs(car.v) > 8) || (WALK.on && !CANOE.on && WALK.sprint && dc < 30)) &&
       !photo &&
       !CHICKS.some(c => c.par === a)
     ) {

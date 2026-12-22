@@ -846,3 +846,6 @@ La versión vigente es index.html (lista como app instalable).
 - carrera-nandu.js: a pie (WALK.on sin canoa) el ñandú va a 9,4 en el tramo final y entre 5 y 11 en el resto (con la camioneta, 12 y entre 6 y 16).
 - canoa.js: se quita el frenado en foto de la 307.
 - buceo-fondo.js: startDive usa photoYaw = car.h; endDive0 deja car.h = photoYaw (con la canoa, canoeSeat restaura CANOE.h).
+
+## sierra.310 · uy.340 · sierra.aula.310
+- insectos.js (sierra y uy): la carrera arranca también con WALK.on (sin canoa), WALK.sprint y dc < 30; se evalúa antes del susto (shy d 34, v 4), así el ñandú no huye antes.

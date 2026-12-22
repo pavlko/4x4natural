@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.310 · uy.340 · sierra.aula.310
+A pie, el ñandú te desafía apenas salís corriendo (tocando adelante tres veces) a menos de 30 metros. Antes había que acercarse a 18 metros yendo rápido, y como corre más que el personaje se asustaba y se iba antes.
+
 ## sierra.309 · uy.339 · sierra.aula.309
 - Los pasos del arroyo se pueden cruzar caminando o corriendo, con el agua a las rodillas (en el agua se va más lento). Así también se le puede correr una carrera al ñandú a pie: corriendo (tocando adelante tres veces) te desafía, y a pie afloja un poco para que se le pueda ganar.
 - En la foto desde la canoa, la canoa vuelve a seguir andando por inercia y llevada por la corriente.
