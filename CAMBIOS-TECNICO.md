@@ -689,3 +689,8 @@ La versión vigente es index.html (lista como app instalable).
 - Puertas: 'llamas' ahora dibuja sierras (rótulo «Sierras»); nueva 'rupestre'; bichos corridos a la derecha con SAFARI GAUCHO.
 - Canoa: canoeEstela() en coordenadas del casco, usada en «Mi dibujo» y en la guía del lienzo (sin ruedas para canoa y diario).
 - qHud: doble toque para todos; qCycle baja un escalón fijo cada vez y vuelve a automática.
+
+## sierra.278 · uy.308 · sierra.aula.278
+- Modo desarrollo: se quita multiTap en «#start sup»; fuera de aula solo colabTap (7 toques en #colabBtn). En aula, multiTap(.firma,7,devToggle) y devToggle sin el corte por AULA.
+- Aula con SAVE.dev: los libros herbario/fosiles/habitantes siguen ocultos (has: (SAVE.dev&&!AULA)||COLAB()), así que no hay devHelp con WhatsApp/mail; galería filtrada a k b/f/m, sin pestañas p/h/z ni botón «Sugerir» (#gvFix).
+- CONTRIBUIR.md: dar a la IA el link del repo (o del fork) en vez de solo index.html.

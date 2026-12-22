@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.278 · uy.308 · sierra.aula.278
+En aula hay modo desarrollo para docentes: tocando 7 veces seguidas «Soy Pablo Bounous», al final de la ⓘ, se destraban todos los bichos, lugares y hallazgos, el teletransporte en el mapa y la camioneta que cruza el agua honda y sube paredes, y se abre la galería de bichos, peces y microorganismos. No aparecen libros en preparación ni formas de contacto, y con «Salir» se vuelve a la partida de antes. En las otras versiones el modo desarrollo se activa solamente tocando 7 veces «Quiero colaborar», en la ⓘ. CONTRIBUIR.md recomienda pasarle a la IA el link del repositorio.
+
 ## sierra.277 · uy.307 · sierra.aula.277
 Al empezar, el cuaderno de campo sale de la caja de la camioneta, se agranda y se abre; al cerrarlo vuela a su lugar arriba, y después pasa lo mismo con la Libreta de fauna. En Personalizar → Cuaderno el cuaderno aparece en 3D flotando: tocándolo se abre y se lee el diario con tu dibujo. Si todavía no dibujaste nada, el diario trae un dibujo de entrada: las sierras y el sol con pocas líneas, en colores de arte indígena. En los mapas los nombres de los lugares ya no se pisan. Para las puertas de la camioneta hay sierras en lugar de llamas, los bichos van con las letras de Safari Gaucho como el ñandú, y hay una opción nueva de arte rupestre. La estela de «Mi dibujo» en la canoa está donde la de los bichos. Tocando dos veces las rayitas de calidad (abajo a la derecha) se fija una calidad más baja cada vez, hasta volver a automática.
 

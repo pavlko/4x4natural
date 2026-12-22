@@ -1,12 +1,13 @@
 # Cómo sumar bichos, lugares y más
 
-Todo el juego está en un solo archivo: `index.html`. No hace falta instalar nada: lo abrís en el navegador y listo. Para publicar tu versión, hacé un *fork* de este repositorio y activá GitHub Pages.
+Todo el juego está en un solo archivo: `index.html`. No hace falta instalar nada: lo abrís en el navegador y listo. Para publicar tu versión, hacé un *fork* de este repositorio (botón **Fork** arriba en GitHub) y activá GitHub Pages en *Settings → Pages*.
 
 ## Trabajar con una IA
 Este juego se hizo conversando con una inteligencia artificial (Claude). Podés hacer lo mismo:
-1. Dale el archivo `index.html` y contale qué querés agregar, con detalles reales: cómo es el bicho, dónde vive, qué hace, cómo suena.
-2. Pedile cambios chicos de a uno y probalos en el navegador.
-3. Si algo no anda, mandale una captura de pantalla y contale qué esperabas ver.
+1. Pasale el link del repositorio, **https://github.com/pavlko/4x4natural**, o mejor el de tu *fork*. Así ve el juego entero y también estas guías, las ideas pendientes ([IDEAS.md](IDEAS.md)), el historial de cambios ([CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md)) y las herramientas, y puede ayudarte a hacer el *fork*, publicarlo y mandar tus cambios. Si tu IA no puede abrir links, dale el archivo `index.html`.
+2. Contale qué querés agregar, con detalles reales: cómo es el bicho, dónde vive, qué hace, cómo suena.
+3. Pedile cambios chicos de a uno y probalos en el navegador.
+4. Si algo no anda, mandale una captura de pantalla y contale qué esperabas ver.
 
 ## Dónde está cada cosa (buscá estas palabras en el archivo)
 - **`const SPECIES=[`** — la lista de bichos. Cada uno tiene: `id`, `name` (nombre común), `sci` (nombre científico), `hab` (`land` camina, `perch` se posa, `hop` vuela entre perchas, `water`…), `shy` (cuánto se asusta), `hint` (la pista del cuaderno), `note` y `more` (lo que cuenta la tarjeta).
