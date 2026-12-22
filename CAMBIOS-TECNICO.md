@@ -799,3 +799,8 @@ La versión vigente es index.html (lista como app instalable).
 
 ## sierra.299 · uy.329 · sierra.aula.299
 - Pieza nueva comun/fauna-uruguay.js (después de ficha-grande.js): envuelve renderBook() y agrega .links.masuy en la .secbar de cada grupo de GRPN, al final de #faunaP (todos) y de #agua (peces). Aves: ebird.org/region/UY/media; el resto: iNaturalist con place_id=7259 (Uruguay), view=species e iconic_taxa (Mammalia, Reptilia, Amphibia, Insecta+Arachnida+Mollusca+Animalia, Actinopterygii).
+
+## sierra.300 · uy.330 · sierra.aula.300
+- comun/fotos-reales.json con las primeras elecciones (tero y carpincho, 4 cada uno).
+- ficha-grande.js: la atribución de iNaturalist se traduce («some rights reserved» → «algunos derechos reservados») y se le saca «uploaded by…»; las fotos sin observación enlazan a inaturalist.org/photos/<id>.
+- Herramientas en el repo: herramientas/recorrido/ (capturas del recorrido en tres pantallas y armado del documento; ver su LEEME) y herramientas/fotos-reales-especies.py (regenera la lista de especies de fotos-reales.html desde el juego armado).

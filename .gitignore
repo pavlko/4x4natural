@@ -1,3 +1,6 @@
 node_modules/
 package-lock.json
 diseño/
+_prueba_recorrido.html
+__pycache__/
+herramientas/recorrido/pasos.json

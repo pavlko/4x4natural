@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.300 · uy.330 · sierra.aula.300
+Primeras fotos reales elegidas: el tero y el carpincho ya muestran cuatro fotos de iNaturalist en su ficha grande, con el autor y la licencia en castellano y un link a cada foto.
+
 ## sierra.299 · uy.329 · sierra.aula.299
 Para seguir conociendo: en la Libreta de fauna, cada grupo tiene un link a todas sus especies observadas en Uruguay (las aves en eBird, con fotos; mamíferos, reptiles, anfibios e invertebrados en iNaturalist), y la Bitácora de buceo uno a todos los peces de Uruguay. En la página de resumen de la libreta están todos juntos.
 

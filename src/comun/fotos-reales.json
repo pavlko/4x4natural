@@ -1,5 +1,85 @@
 {
   "version": 1,
-  "fotos": {},
-  "taxa": {}
+  "fotos": {
+    "tero": [
+      {
+        "photo": 240697927,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240697927/medium.jpeg",
+        "attr": "(c) DANIEL OSCAR MOLINA, some rights reserved (CC BY-NC), uploaded by DANIEL OSCAR MOLINA",
+        "lic": "cc-by-nc",
+        "obs": null,
+        "taxon": 4867
+      },
+      {
+        "photo": 759009085,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759009085/medium.jpg",
+        "attr": "(c) Agustín Inchausti Pinto, some rights reserved (CC BY-NC)",
+        "lic": "cc-by-nc",
+        "obs": 412487431,
+        "taxon": 4867
+      },
+      {
+        "photo": 98720010,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98720010/medium.jpeg",
+        "attr": "(c) Hugo Coitiño, some rights reserved (CC BY-NC)",
+        "lic": "cc-by-nc",
+        "obs": 61677029,
+        "taxon": 4867
+      },
+      {
+        "photo": 188182316,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/188182316/medium.jpeg",
+        "attr": "(c) Juan Rodolfo Lillo Lobos, some rights reserved (CC BY-NC), uploaded by Juan Rodolfo Lillo Lobos",
+        "lic": "cc-by-nc",
+        "obs": null,
+        "taxon": 4867
+      }
+    ],
+    "carpincho": [
+      {
+        "photo": 91546944,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/91546944/medium.jpg",
+        "attr": "(c) Carlos Sanchez, some rights reserved (CC BY-NC), uploaded by Carlos Sanchez",
+        "lic": "cc-by-nc",
+        "obs": null,
+        "taxon": 74442
+      },
+      {
+        "photo": 28266462,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28266462/medium.jpg",
+        "attr": "(c) Bruce Kirchoff, some rights reserved (CC BY), uploaded by Bruce Kirchoff",
+        "lic": "cc-by",
+        "obs": null,
+        "taxon": 74442
+      },
+      {
+        "photo": 166000190,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166000190/medium.jpg",
+        "attr": "(c) Martha de Jong-Lantink, some rights reserved (CC BY-NC-ND)",
+        "lic": "cc-by-nc-nd",
+        "obs": null,
+        "taxon": 74442
+      },
+      {
+        "photo": 692772694,
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/692772694/medium.jpg",
+        "attr": "(c) Brandon Hawn, some rights reserved (CC BY-NC)",
+        "lic": "cc-by-nc",
+        "obs": 378770213,
+        "taxon": 74442
+      }
+    ]
+  },
+  "taxa": {
+    "tero": {
+      "id": 4867,
+      "name": "Vanellus chilensis",
+      "q": "Vanellus chilensis"
+    },
+    "carpincho": {
+      "id": 74442,
+      "name": "Hydrochoerus hydrochaeris",
+      "q": "Hydrochoerus hydrochaeris"
+    }
+  }
 }

@@ -10,6 +10,13 @@
   const esc = t =>
       String(t || '').replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'})[c]),
     cerrar = () => caja.classList.remove('show'),
+    // la atribución viene en inglés desde iNaturalist
+    autor = t =>
+      String(t || '')
+        .replace(/some rights reserved/i, 'algunos derechos reservados')
+        .replace(/all rights reserved/i, 'todos los derechos reservados')
+        .replace(/no rights reserved/i, 'sin derechos reservados')
+        .replace(/,?\s*uploaded by .*$/i, ''),
     reales = id => ((typeof FOTOS_REALES !== 'undefined' && FOTOS_REALES.fotos) || {})[id] || [],
     ids = () =>
       new Set(
@@ -53,11 +60,11 @@
         '<h4>📷 Fotos reales</h4><div class="fgGrid">' +
         R.map(
           p =>
-            `<figure><img src="${esc(p.url)}" alt="Foto real" loading="lazy"><figcaption>${esc(p.attr)}${
+            `<figure><img src="${esc(p.url)}" alt="Foto real" loading="lazy"><figcaption>${esc(autor(p.attr))} · <a href="${
               p.obs
-                ? ` · <a href="https://www.inaturalist.org/observations/${encodeURIComponent(p.obs)}" target="_blank" rel="noopener">iNaturalist</a>`
-                : ''
-            }</figcaption></figure>`
+                ? 'https://www.inaturalist.org/observations/' + encodeURIComponent(p.obs)
+                : 'https://www.inaturalist.org/photos/' + encodeURIComponent(p.photo)
+            }" target="_blank" rel="noopener">iNaturalist</a></figcaption></figure>`
         ).join('') +
         '</div><p class="fgOff" hidden>Las fotos reales se ven cuando hay internet.</p>';
       c.appendChild(s);
