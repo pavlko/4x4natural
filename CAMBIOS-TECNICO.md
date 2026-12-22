@@ -694,3 +694,9 @@ La versión vigente es index.html (lista como app instalable).
 - Modo desarrollo: se quita multiTap en «#start sup»; fuera de aula solo colabTap (7 toques en #colabBtn). En aula, multiTap(.firma,7,devToggle) y devToggle sin el corte por AULA.
 - Aula con SAVE.dev: los libros herbario/fosiles/habitantes siguen ocultos (has: (SAVE.dev&&!AULA)||COLAB()), así que no hay devHelp con WhatsApp/mail; galería filtrada a k b/f/m, sin pestañas p/h/z ni botón «Sugerir» (#gvFix).
 - CONTRIBUIR.md: dar a la IA el link del repo (o del fork) en vez de solo index.html.
+
+## sierra.279 · uy.309 · sierra.aula.279
+- JS y CSS de las tres versiones formateados con Prettier 3 (printWidth 120, comillas simples en JS, sin coma final); el HTML no se tocó. Pasó de ~3.900 a ~32.000 líneas (uy ~34.800); +33 % de bytes, +10 % comprimido.
+- Verificado con herramientas/comparar-codigo.mjs: el árbol sintáctico del JS es idéntico (normalizando a||(b||c) → a||b||c, que Prettier simplifica) y el CSS es equivalente (solo cambian comillas y 0.74/.74). Las tres versiones cargan sin errores, con la misma semilla rnd y el modo desarrollo funcionando.
+- Herramientas nuevas: herramientas/formatear.mjs y herramientas/comparar-codigo.mjs; package.json con `npm run formatear`. CONTRIBUIR.md actualizado con las palabras para buscar en el nuevo formato.
+- Los scripts de parches viejos (anclas sin espacios) ya no sirven: los próximos se escriben sobre el formato nuevo.

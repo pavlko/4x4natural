@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.279 · uy.309 · sierra.aula.279
+Sin cambios en el juego: el código quedó ordenado con una instrucción por línea, para que cada cambio se vea claro en GitHub y sea más fácil colaborar.
+
 ## sierra.278 · uy.308 · sierra.aula.278
 En aula hay modo desarrollo para docentes: tocando 7 veces seguidas «Soy Pablo Bounous», al final de la ⓘ, se destraban todos los bichos, lugares y hallazgos, el teletransporte en el mapa y la camioneta que cruza el agua honda y sube paredes, y se abre la galería de bichos, peces y microorganismos. No aparecen libros en preparación ni formas de contacto, y con «Salir» se vuelve a la partida de antes. En las otras versiones el modo desarrollo se activa solamente tocando 7 veces «Quiero colaborar», en la ⓘ. CONTRIBUIR.md recomienda pasarle a la IA el link del repositorio.
 
