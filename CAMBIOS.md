@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.299 · uy.329 · sierra.aula.299
+Para seguir conociendo: en la Libreta de fauna, cada grupo tiene un link a todas sus especies observadas en Uruguay (las aves en eBird, con fotos; mamíferos, reptiles, anfibios e invertebrados en iNaturalist), y la Bitácora de buceo uno a todos los peces de Uruguay. En la página de resumen de la libreta están todos juntos.
+
 ## sierra.298 · uy.328 · sierra.aula.298
 En los cuadernos, tocar un bicho, pez o microorganismo ya descubierto lo muestra en grande: tu foto, la ficha y los links, y abajo fotos reales de esa especie con el nombre de quien las sacó. Las fotos reales se eligen a mano, especie por especie, con una página aparte (herramientas/fotos-reales.html), y necesitan internet para verse.
 

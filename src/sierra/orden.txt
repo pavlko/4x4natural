@@ -27,6 +27,7 @@ pava-de-monte.js
 sol-cara.js
 interfaz.js
 ficha-grande.js
+fauna-uruguay.js
 plantas.js
 ayuda-trabada.js
 sonido.js

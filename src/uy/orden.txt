@@ -30,6 +30,7 @@ sol-cara.js
 costa-fauna.js
 interfaz.js
 ficha-grande.js
+fauna-uruguay.js
 plantas.js
 ayuda-trabada.js
 sonido.js
