@@ -28,3 +28,6 @@ def toma(k, nombre):
     d = SALIDA / k
     d.mkdir(parents=True, exist_ok=True)
     return str(d / (nombre + '.png'))
+
+# capturas del documento de los cuadernos (una carpeta por pantalla, con su man.json)
+CUADERNOS = pathlib.Path(os.environ.get('CUADERNOS', SALIDA.parent / 'capturas-cuadernos')).resolve()

@@ -34,7 +34,7 @@ Cuando haga falta, `uy.aula/` tendría `"base": "uy"`.
 - Terreno: `baseH(` en `mundo-forma.js`, color en `terreno-color.js`.
 - El bucle (lo que corre en cada cuadro): `loop()` en `bucle.js`.
 - La página (textos de la ayuda, botones, cuadernos): `pagina.html` de cada versión.
-- Ficha grande de una especie en los cuadernos: `comun/ficha-grande.js`. Las fotos reales de cada especie están en `comun/fotos-reales.json` y se eligen con `herramientas/fotos-reales.html` (abrirla en Chrome, con internet; la lista de especies sale de `herramientas/fotos-reales-especies.js`, que se regenera con `herramientas/fotos-reales-especies.py`). El documento del recorrido se arma con `herramientas/recorrido/` (ver su LEEME)..
+- Ficha grande de una especie en los cuadernos: `comun/ficha-grande.js`. Las fotos reales de cada especie están en `comun/fotos-reales.json` y se eligen con `herramientas/fotos-reales.html` (abrirla en Chrome, con internet; la lista de especies sale de `herramientas/fotos-reales-especies.js`, que se regenera con `herramientas/fotos-reales-especies.py`). Los documentos del recorrido y de los cuadernos se arman con `herramientas/secuencias/` (ver su LEEME)..
 
 ## Piezas casi iguales (pendiente)
 Estas piezas existen en `sierra/` y en `uy/` y son iguales en un 95-99 %: difieren en 1 a 8 tramos chicos. Mientras estén duplicadas, **un arreglo que sirva para las dos versiones hay que hacerlo en las dos**. El plan es ir unificándolas de a una, llevando lo distinto a datos o a piezas chicas propias de cada versión:

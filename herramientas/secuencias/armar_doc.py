@@ -6,17 +6,7 @@ import base64,io,html,json,os
 from comun import SALIDA, RAIZ, AQUI
 VER=json.load(open(RAIZ/'src'/'sierra'/'edicion.json'))['version']
 D=str(RAIZ/'diseño'/'secuencias')+'/'
-def enc(p,w):
-    im=Image.open(p).convert('RGB');h=int(im.height*w/im.width);im=im.resize((w,h),Image.LANCZOS);b=io.BytesIO();im.save(b,'JPEG',quality=72);return 'data:image/jpeg;base64,'+base64.b64encode(b.getvalue()).decode()
-CSS="""*{box-sizing:border-box}body{margin:0;background:#efe6d2;color:#2a2219;font:16px/1.45 Georgia,serif}.w{max-width:1500px;margin:0 auto;padding:0 18px}header{background:#23402F;color:#F3EBDD;padding:20px 0 16px}header h1{margin:0 0 6px;font:700 30px 'Barlow Condensed',Arial,sans-serif}header p{margin:4px 0;max-width:1000px}
-.indice{background:#f7f0df;border:1px solid #d8c6a0;border-radius:8px;padding:10px 16px;margin:16px 0}.indice h2{font:700 19px Arial,sans-serif;margin:4px 0}.indice{columns:4;column-gap:22px}.indice h2{column-span:all}.grp{break-inside:avoid;margin:0 0 10px}.grp h3{font:700 15px Arial,sans-serif;color:#7a4a26;margin:6px 0 2px}.grp ul{margin:0;padding:0;list-style:none}.indice li{break-inside:avoid;margin:2px 0}.indice a{color:#23402F;font:15px Arial,sans-serif;text-decoration:none}.indice a:hover{text-decoration:underline}@media(max-width:900px){.indice{columns:2}}.cambios{background:#f7f0df;border:1px solid #d8c6a0;border-radius:8px;padding:10px 16px;margin:16px 0}.cambios h2{font:700 19px Arial,sans-serif;margin:4px 0}.cambios ul{margin:4px 0 6px 18px;padding:0}
-article{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr) minmax(0,.6fr) minmax(0,1.5fr);gap:14px;align-items:start;border-top:1px solid #d8c6a0;padding:16px 0}
-article h3{margin:2px 0 4px;font:700 20px Arial,sans-serif}.n{display:inline-block;background:#F28C28;color:#1f160e;border-radius:12px;padding:0 9px;font:700 14px Arial,sans-serif}.acc{font:700 14px Arial,sans-serif;color:#7a4a26;margin:6px 0 2px}.nota{font:italic 13px Arial,sans-serif;color:#6b5a44}
-img{width:100%;border-radius:6px;box-shadow:0 2px 8px rgba(0,0,0,.25);display:block}figure{margin:0}figcaption,.cap{color:#6b5a44;font:600 13px Arial,sans-serif;margin-top:4px}.igual{font:13px Arial,sans-serif;color:#6b5a44;border:1px dashed #b8a37a;border-radius:6px;padding:10px}
-nav{position:sticky;top:0;background:#2a2219;padding:8px 18px;z-index:5;display:flex;flex-wrap:wrap;gap:6px}nav a{color:#F3EBDD;font:600 14px Arial,sans-serif;text-decoration:none;border:1px solid #7a6a50;border-radius:12px;padding:2px 10px}
-section h2{font:700 26px Arial,sans-serif;margin:22px 0 4px}h4{font:700 17px Arial,sans-serif;margin:16px 0 6px}.row{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,.9fr) minmax(0,1.5fr);gap:14px;align-items:start}.col{display:flex;flex-direction:column;gap:8px}.ph{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px}
-@media(max-width:900px){article,.row{grid-template-columns:1fr}}"""
-VAR=[('pc',1024,'Computadora 1024×600'),('phone',390,'Celular vertical 390×844'),('land',844,'Celular horizontal 844×390')]
+from doc_comun import enc, CSS, VAR
 R=[
 ('R01','Abrió el juego.','Pantalla de inicio','Título, el jugador en una sola línea (👤 Jugador ▾, 🎨 y ⚙), el cuaderno de campo y Explorar.',''),
 ('R02','Tocó Explorar.','El cuaderno de campo','El cuaderno sale de la caja de la camioneta y se abre: qué anota (lugares, hallazgos, fotos) y que va arriba, a mano.',''),
