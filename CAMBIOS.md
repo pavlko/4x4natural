@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.277 · uy.307 · sierra.aula.277
+Al empezar, el cuaderno de campo sale de la caja de la camioneta, se agranda y se abre; al cerrarlo vuela a su lugar arriba, y después pasa lo mismo con la Libreta de fauna. En Personalizar → Cuaderno el cuaderno aparece en 3D flotando: tocándolo se abre y se lee el diario con tu dibujo. Si todavía no dibujaste nada, el diario trae un dibujo de entrada: las sierras y el sol con pocas líneas, en colores de arte indígena. En los mapas los nombres de los lugares ya no se pisan. Para las puertas de la camioneta hay sierras en lugar de llamas, los bichos van con las letras de Safari Gaucho como el ñandú, y hay una opción nueva de arte rupestre. La estela de «Mi dibujo» en la canoa está donde la de los bichos. Tocando dos veces las rayitas de calidad (abajo a la derecha) se fija una calidad más baja cada vez, hasta volver a automática.
+
 ## sierra.276 · uy.306 · sierra.aula.276
 La Bitácora de buceo tiene dos secciones, Mapa y Peces, y la Libreta del microscopio otras dos, Lugares de muestras y Especies; en los mapas se marcan los lugares que ya encontraste, y Lugares del cuaderno de campo también tiene su mapa. Arriba en el cuaderno, el libro abierto muestra su ícono y contador, como en el juego. El dibujo de la canoa vuelve a estar cerca de la proa, ahora sin cortarse, y el yacaré mira hacia adelante. Después de usar la goma se puede volver a elegir el color propio. En Los primeros habitantes la ayuda ya no pide especies.
 

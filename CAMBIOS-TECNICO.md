@@ -681,3 +681,11 @@ La versión vigente es index.html (lista como app instalable).
 - Canoa: plano del dibujo en y −.095 (no lo tapa el fondo) y posición original cerca de la proa; yacaré rehecho.
 - devHelp: sin «especies» en Los primeros habitantes.
 - Mensajes para jugar, colaborar y escuelas con imágenes; capturas/qr-aula.jpg (QR a /aula/).
+
+## sierra.277 · uy.307 · sierra.aula.277
+- Presentación: flyBk() (libro que vuela desde la caja, bedScreen()) → introBook → vuela a tallyAt(id); body.nbrowhide oculta la fila hasta que llega el cuaderno.
+- nbBook3D(): cuaderno 3D en Personalizar → Cuaderno (tapa con color, título, dibujo y nombre; página del diario en CanvasTexture), se abre con un toque (pivot en el lomo). defaultDiaryDraw(): dibujo de entrada.
+- bookMap(): ubicación de nombres por candidatos sin superposición, con línea guía.
+- Puertas: 'llamas' ahora dibuja sierras (rótulo «Sierras»); nueva 'rupestre'; bichos corridos a la derecha con SAFARI GAUCHO.
+- Canoa: canoeEstela() en coordenadas del casco, usada en «Mi dibujo» y en la guía del lienzo (sin ruedas para canoa y diario).
+- qHud: doble toque para todos; qCycle baja un escalón fijo cada vez y vuelve a automática.
