@@ -1,5 +1,5 @@
-import asyncio
-from comun import V, ARGS, url, toma,sys
+import asyncio,sys
+from comun import V, ARGS, url, toma
 from playwright.async_api import async_playwright
 CLR="window.CLR=(keep)=>{document.querySelectorAll('.toast,.nbTip').forEach(x=>{if(!(keep&&keep.test(x.textContent)))x.remove()});const a=document.getElementById('announce');if(a)a.classList.remove('show');};0"
 async def poll(pg,cond,ms=60000):

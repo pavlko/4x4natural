@@ -819,3 +819,9 @@ La versión vigente es index.html (lista como app instalable).
 ## sierra.304 · uy.334 · sierra.aula.304
 - acomodar(): buceando, la fila de modos va encima de #joy solo en vertical; en las otras pantallas en x 12 y a 12 px de abajo.
 - herramientas/secuencias/tomas_canoa_foto_bajar.py: tomas R22c (foto desde la canoa), R22d (junto a la orilla), R22e (bajó a la orilla) y R22f (de la canoa a la camioneta).
+
+## sierra.305 · uy.335 · sierra.aula.305
+- Avisos: --aviso-top (vertical 58 px, compu 12 px, horizontal 6 px) para #trail y #toasts (fuera de carrera), centrados, con ancho máximo que no pisa los botones de arriba; body.hayAviso (MutationObserver sobre #toasts) esconde #trail.
+- acomodar(): en foto desde la canoa, #phJoy va 24 px arriba de #wheel y la fila de modos a su derecha, centrada con él. body.photo oculta #resetBtn.
+- microscopio-vista.js: SC_MICRO 2.05 / SC_VISTA 3.05 / SC_FIN 3.85; dibujarMicroscopio() (MIC: x 52, platina 66, ocular 9); el frasco y el gotero se van, el portaobjetos viaja a la platina y la vista crece desde el ocular. scopeFrame mide el tiempo con performance.now y mueve los bichitos en pasos fijos de 1/60 s (hasta 6 por cuadro).
+- herramientas/secuencias: import arreglado en tomas_mapa_canoa_desafios.py; toma nueva R21m (placa en la platina) y R21b a 4,6 s.

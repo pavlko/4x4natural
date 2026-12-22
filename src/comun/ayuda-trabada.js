@@ -601,6 +601,14 @@ if ('ontouchstart' in window || navigator.maxTouchPoints > 0) {
   $('#touch').classList.add('show');
   document.body.classList.add('tactil');
 }
+// mientras haya un cartel (aviso) arriba, la pista se esconde: los dos van en el mismo lugar
+{
+  const t = $('#toasts');
+  if (t)
+    new MutationObserver(() => document.body.classList.toggle('hayAviso', !!t.querySelector('.toast'))).observe(t, {
+      childList: true
+    });
+}
 // Botones de abajo, acomodados en fila sin huecos (los que no se ven no ocupan lugar):
 // - modos: 📷, salir del agua (buceando), 🚙, 🚶, 🐢, bucear, micro, canoa, alineados a la izquierda;
 // - Recargar, Seguir y Sonido como un conjunto: en la compu y en horizontal en una fila al lado del
@@ -692,6 +700,18 @@ if ('ontouchstart' in window || navigator.maxTouchPoints > 0) {
         }
         modosAbajo = ab + 56 + SEP; // y los modos justo encima
       } else linea([seguir, sonido].filter(seVe), 148);
+    }
+    // foto desde la canoa: el joystick «mover» va arriba del timón, y los modos (🛶) a su derecha
+    const pj = document.getElementById('phJoy');
+    if (pj) {
+      const wr =
+        document.body.classList.contains('canoe') && seVe(pj) && seVe(wheel) ? wheel.getBoundingClientRect() : null;
+      if (wr && wr.width) {
+        fija(pj, 'bottom', Math.round(innerHeight - wr.top + 24) + 'px');
+        const jr = pj.getBoundingClientRect();
+        x0 = jr.right + SEP;
+        modosAbajo = innerHeight - (jr.top + jr.height / 2) - 28;
+      } else if (pj.style.getPropertyValue('bottom')) pj.style.removeProperty('bottom');
     }
     // buceando (asomado, con el botón para salir del agua): en el celular vertical justo encima del joystick
     // izquierdo (o a su lado si arriba no entra por la barra del aire); en las demás pantallas abajo de todo a la izquierda

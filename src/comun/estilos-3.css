@@ -3726,3 +3726,43 @@ body.walking:not(.canoe) #gauge {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
+/* en modo foto no hace falta Recargar */
+body.photo #resetBtn {
+  display: none !important;
+}
+/* avisos arriba (sierra.305): la pista y los carteles a la misma altura, lo más arriba posible;
+   si hay un cartel, la pista se esconde mientras tanto */
+:root {
+  --aviso-top: calc(env(safe-area-inset-top, 0px) + 58px);
+}
+@media (min-width: 701px) and (min-height: 521px) {
+  :root {
+    --aviso-top: calc(env(safe-area-inset-top, 0px) + 12px);
+  }
+  #trail,
+  body:not(.racing) #toasts {
+    max-width: calc(100vw - 320px) !important;
+  }
+}
+@media (orientation: landscape) and (max-height: 520px) {
+  :root {
+    --aviso-top: calc(env(safe-area-inset-top, 0px) + 6px);
+  }
+  #trail,
+  body:not(.racing) #toasts {
+    max-width: calc(100vw - 460px) !important;
+  }
+}
+body #trail {
+  top: var(--aviso-top) !important;
+  bottom: auto !important;
+}
+body:not(.racing) #toasts {
+  top: var(--aviso-top) !important;
+  left: 50% !important;
+  right: auto !important;
+  transform: translateX(-50%) !important;
+}
+body.hayAviso #trail {
+  opacity: 0 !important;
+}

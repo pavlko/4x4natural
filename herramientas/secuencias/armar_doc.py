@@ -40,6 +40,7 @@ R=[
 ('R15b','Sacó la cabeza del agua.','Buceando: asomado','Con la cabeza afuera se respira y aparece el botón para salir del agua (🚶, o 🛶 si vino en canoa): en el celular vertical va encima del joystick izquierdo; en las otras pantallas, abajo a la izquierda.','Altura del buzo fijada por código.'),
 ('R20','Encontró el microscopio en la casita del pescador.','Hallazgo: el microscopio','Se abre la Libreta del microscopio, con la piedra de muestras pintada.','Hallazgo llamado por código.'),
 ('R21','Tocó 🔬 junto a una piedra de muestras.','El microscopio: la muestra','El frasco de la laguna con el gotero: la gota va al portaobjetos.','Abierto por código.'),
+('R21m','Se armó la placa.','El microscopio: la placa en la platina','Con la gota y el cubreobjetos, la placa va al microscopio; después la vista redonda crece desde el ocular.',''),
 ('R21b','Esperó un momento.','El microscopio: la vista redonda','La gota vista con el microscopio, con los bichitos moviéndose; abajo, «Tocá cada bichito para identificarlo».',''),
 ('R23','Entró a la cueva.','La cueva','Adentro, oscuro, en primera persona.','Entrada por código.'),
 ('R24','Encontró el alero detrás de la cascada.','Hallazgo: el alero','«Detrás de la cascada»: vasijas, campanas de cerámica y zoolitos.','Hallazgo llamado por código.'),
@@ -58,7 +59,7 @@ R=[
 SOLO={}
 EXTRA={('R28','land'):('R29','desplazada hasta abajo')}  # segunda foto en la misma columna
 CAMB=(AQUI/'cambios.html').read_text(encoding='utf-8') if (AQUI/'cambios.html').exists() else ''
-GRUPOS={'Inicio': ['R01', 'R02', 'R03'], 'Manejar y caminar': ['RM', 'R16'], 'Bichos y fotos': ['R04', 'R05', 'R16b', 'R06', 'R07', 'RF', 'R19b'], 'Cuadernos': ['R08', 'R09'], 'Mapa y lugares': ['R10', 'R11', 'R12'], 'Desafíos': ['RB', 'RN'], 'Canoa': ['R22a', 'R22b', 'R22', 'R22c', 'R22d', 'R22e', 'R22f'], 'Buceo': ['R13', 'R14', 'R15', 'R15b'], 'Microscopio': ['R20', 'R21', 'R21b'], 'Cueva y alero': ['R23', 'R24'], 'Festejos': ['R25'], 'Menú principal': ['R26', 'R27', 'R28'], 'Personalizar': ['R30', 'R30p', 'R31', 'R32'], 'Desarrollo': ['R33', 'R34', 'R35']}
+GRUPOS={'Inicio': ['R01', 'R02', 'R03'], 'Manejar y caminar': ['RM', 'R16'], 'Bichos y fotos': ['R04', 'R05', 'R16b', 'R06', 'R07', 'RF', 'R19b'], 'Cuadernos': ['R08', 'R09'], 'Mapa y lugares': ['R10', 'R11', 'R12'], 'Desafíos': ['RB', 'RN'], 'Canoa': ['R22a', 'R22b', 'R22', 'R22c', 'R22d', 'R22e', 'R22f'], 'Buceo': ['R13', 'R14', 'R15', 'R15b'], 'Microscopio': ['R20', 'R21', 'R21m', 'R21b'], 'Cueva y alero': ['R23', 'R24'], 'Festejos': ['R25'], 'Menú principal': ['R26', 'R27', 'R28'], 'Personalizar': ['R30', 'R30p', 'R31', 'R32'], 'Desarrollo': ['R33', 'R34', 'R35']}
 rows='';idx='';NUM={}
 for k,(i,acc,t,d,nota) in enumerate(R):
     NUM[i]=(k+1,t)

@@ -2,6 +2,12 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.305 · uy.335 · sierra.aula.305
+- La pista de fauna y los carteles (como el de la canoa escondida) van arriba, a la misma altura y lo más arriba posible; mientras hay un cartel, la pista se esconde.
+- Foto desde la canoa: el joystick «mover» va arriba del timón y el botón de la canoa a su lado; en modo foto ya no aparece Recargar.
+- Microscopio: después de armar la placa aparece el microscopio, la placa se pone en la platina y la vista redonda crece desde el ocular. La animación de los bichitos va a la misma velocidad en cualquier pantalla (antes, en pantallas de 120 o 144 Hz, iba al doble o más).
+- Herramientas del recorrido: arreglado un import roto en uno de los scripts.
+
 ## sierra.304 · uy.334 · sierra.aula.304
 Buceando asomado, el botón para salir del agua va abajo de todo a la izquierda en la compu y en el celular horizontal; en el celular vertical sigue encima del joystick izquierdo.
 

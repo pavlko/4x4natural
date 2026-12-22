@@ -1,5 +1,9 @@
 // ===== LA VISTA DEL MICROSCOPIO =====
 const SCOPE = {on: false, site: null, orgs: [], t: 0};
+// tiempos de la introducción: gota en la placa, la placa va al microscopio, y la vista redonda crece desde el ocular
+const SC_MICRO = 2.05, // aparece el microscopio
+  SC_VISTA = 3.05, // empieza a crecer la vista redonda (y a moverse los bichitos)
+  SC_FIN = 3.85; // termina la introducción
 let microT = 0;
 function enterAlcove() {
   if (typeof PARK !== 'undefined' && PARK && Math.hypot(PARK.x - ALERO.x, PARK.z - ALERO.z) < 14) {
@@ -67,6 +71,8 @@ function openScope(site) {
   SCOPE.on = true;
   SCOPE.site = site;
   SCOPE.t = 0;
+  SCOPE.ult = 0;
+  SCOPE.acc = 0;
   SAVE.samples = SAVE.samples || {};
   if (!SAVE.samples[site.id]) {
     SAVE.samples[site.id] = 1;
@@ -147,27 +153,38 @@ function scopeFrame() {
     W = SCOPE.W,
     R = SCOPE.R,
     dt = 1 / 60;
-  SCOPE.t += dt;
+  // el tiempo corre con el reloj, no con los cuadros: en pantallas de 120 o 144 Hz va igual que a 60.
+  // Los bichitos se mueven en pasos fijos de 1/60 s (pasos = cuántos tocan en este cuadro).
+  const ahora = performance.now();
+  SCOPE.acc += SCOPE.ult ? Math.min(0.1, (ahora - SCOPE.ult) / 1000) : dt;
+  SCOPE.ult = ahora;
+  let pasos = 0;
+  while (SCOPE.acc >= dt && pasos < 6) {
+    SCOPE.acc -= dt;
+    pasos++;
+  }
+  if (pasos === 6) SCOPE.acc = 0;
+  SCOPE.t += pasos * dt;
   const t = SCOPE.t,
-    I = 2.8;
+    I = SC_FIN;
   cv.classList.toggle('intro', t < I - 0.15);
   if (t < I) {
     drawIntro(x, W, t);
-    if (t > 2.05) {
-      const k = ss(2.05, I, t),
+    if (t > SC_VISTA) {
+      const k = ss(SC_VISTA, I, t),
         c = SCOPE.drop || [W / 2, W / 2];
       x.save();
       x.beginPath();
       x.arc(mix(c[0], W / 2, k), mix(c[1], W / 2, k), Math.max(1, R * 1.2 * k), 0, 7);
       x.clip();
-      drawView(x, W, R, t, dt);
+      drawView(x, W, R, t, dt, pasos);
       x.restore();
     }
     requestAnimationFrame(scopeFrame);
     return;
   }
   x.clearRect(0, 0, W, W);
-  drawView(x, W, R, t, dt);
+  drawView(x, W, R, t, dt, pasos);
   x.lineWidth = W * 0.012;
   x.strokeStyle = '#1a1510';
   x.beginPath();
@@ -175,7 +192,7 @@ function scopeFrame() {
   x.stroke();
   requestAnimationFrame(scopeFrame);
 }
-function drawView(x, W, R, t, dt) {
+function drawView(x, W, R, t, dt, pasos = 1) {
   x.save();
   x.beginPath();
   x.arc(W / 2, W / 2, R, 0, 7);
@@ -201,7 +218,7 @@ function drawView(x, W, R, t, dt) {
   }
   x.globalAlpha = 1;
   for (const o of SCOPE.orgs) {
-    if (SCOPE.t > 2.05) moveOrg(o, dt, W, R);
+    if (SCOPE.t > SC_VISTA) for (let i = 0; i < pasos; i++) moveOrg(o, dt, W, R);
     if (o.gone) continue;
     x.save();
     x.translate(o.x, o.y);
@@ -231,7 +248,13 @@ function drawIntro(x, W, t) {
     x.stroke();
   }
   x.globalAlpha = 1;
-  // frasco
+  // el microscopio aparece después de armar la placa
+  const am = ss(SC_MICRO, SC_MICRO + 0.4, t);
+  if (am > 0) dibujarMicroscopio(x, u, am);
+  // frasco (se va cuando aparece el microscopio)
+  const af = 1 - ss(SC_MICRO + 0.05, SC_MICRO + 0.4, t);
+  x.save();
+  x.globalAlpha = af;
   const jx = 30 * u,
     jy = 62 * u,
     jw = 26 * u,
@@ -331,9 +354,11 @@ function drawIntro(x, W, t) {
     jx,
     jy + 1.6 * u
   );
-  // portaobjetos
-  const sx = 70 * u,
-    sy = 70 * u,
+  x.restore();
+  // portaobjetos: queda a la derecha y, con la gota y el cubreobjetos, viaja a la platina del microscopio
+  const kp = ss(SC_MICRO + 0.35, SC_MICRO + 0.85, t),
+    sx = mix(70, MIC.x, kp) * u,
+    sy = mix(70, MIC.platina, kp) * u,
     sw = 34 * u,
     sh = 12 * u;
   x.fillStyle = 'rgba(225,240,240,.55)';
@@ -356,9 +381,10 @@ function drawIntro(x, W, t) {
     px = sx;
     py = sy - 22 * u;
   }
-  SCOPE.drop = [sx, sy];
+  SCOPE.drop = [MIC.x * u, MIC.ocular * u];
   const fill = t > 0.55 && t < 1.45;
   x.save();
+  x.globalAlpha = 1 - ss(SC_MICRO, SC_MICRO + 0.25, t);
   x.translate(px, py);
   x.fillStyle = '#c8302a';
   x.beginPath();
@@ -405,6 +431,82 @@ function drawIntro(x, W, t) {
     x.fillRect(sx - 7 * u, sy - 7 * u + (1 - k) * -10 * u, 14 * u, 14 * u);
     x.strokeRect(sx - 7 * u, sy - 7 * u + (1 - k) * -10 * u, 14 * u, 14 * u);
   }
+  // pinzas sobre la placa cuando ya está en la platina
+  if (kp >= 1) {
+    x.strokeStyle = '#2b3a33';
+    x.lineWidth = u * 0.9;
+    x.beginPath();
+    x.moveTo(sx - 15 * u, sy - 2.4 * u);
+    x.lineTo(sx - 9 * u, sy - 1.4 * u);
+    x.moveTo(sx + 15 * u, sy - 2.4 * u);
+    x.lineTo(sx + 9 * u, sy - 1.4 * u);
+    x.stroke();
+  }
+}
+// el microscopio dibujado (en unidades de 1/100 del lienzo): platina, objetivo y ocular arriba
+const MIC = {x: 52, platina: 66, ocular: 9};
+function dibujarMicroscopio(x, u, a) {
+  const X = MIC.x;
+  x.save();
+  x.globalAlpha = a;
+  x.translate(0, (1 - a) * 6 * u);
+  const metal = '#2b3a33',
+    claro = '#4d6458',
+    bronce = '#b08a3a';
+  // base
+  x.fillStyle = metal;
+  x.beginPath();
+  x.roundRect((X - 20) * u, 88 * u, 44 * u, 7 * u, 3 * u);
+  x.fill();
+  // brazo curvo detrás
+  x.strokeStyle = metal;
+  x.lineWidth = 7 * u;
+  x.lineCap = 'round';
+  x.beginPath();
+  x.moveTo((X + 18) * u, 88 * u);
+  x.quadraticCurveTo((X + 26) * u, 52 * u, (X + 6) * u, 26 * u);
+  x.stroke();
+  // perillas de enfoque
+  x.fillStyle = bronce;
+  for (const [r, yy] of [
+    [4.2, 62],
+    [2.8, 72]
+  ]) {
+    x.beginPath();
+    x.arc((X + 21) * u, yy * u, r * u, 0, 7);
+    x.fill();
+  }
+  // espejo / luz bajo la platina
+  x.fillStyle = '#f3e3a0';
+  x.beginPath();
+  x.ellipse(X * u, 79 * u, 6 * u, 2.4 * u, 0, 0, 7);
+  x.fill();
+  // platina
+  x.fillStyle = claro;
+  x.fillRect((X - 18) * u, (MIC.platina + 1.4) * u, 36 * u, 3.4 * u);
+  x.fillStyle = metal;
+  x.fillRect((X - 3) * u, (MIC.platina + 4.8) * u, 6 * u, 8 * u);
+  // tubo, revólver y objetivo
+  x.fillStyle = metal;
+  x.fillRect((X - 4.5) * u, (MIC.ocular + 6) * u, 9 * u, 30 * u);
+  x.fillStyle = claro;
+  x.beginPath();
+  x.roundRect((X - 8) * u, 44 * u, 16 * u, 6 * u, 2 * u);
+  x.fill();
+  x.fillStyle = bronce;
+  x.fillRect((X - 2.6) * u, 50 * u, 5.2 * u, 9 * u);
+  x.fillStyle = metal;
+  x.fillRect((X - 1.8) * u, 59 * u, 3.6 * u, 3 * u);
+  // ocular
+  x.fillStyle = claro;
+  x.beginPath();
+  x.roundRect((X - 6) * u, MIC.ocular * u, 12 * u, 7 * u, 1.5 * u);
+  x.fill();
+  x.fillStyle = '#111';
+  x.beginPath();
+  x.ellipse(X * u, MIC.ocular * u, 5 * u, 1.4 * u, 0, 0, 7);
+  x.fill();
+  x.restore();
 }
 function moveOrg(o, dt, W, R) {
   const id = o.id;
@@ -900,7 +1002,7 @@ const DRAW = {
   }
 };
 function scopeTap(ev) {
-  if (!SCOPE.on || SCOPE.t < 2.8) return;
+  if (!SCOPE.on || SCOPE.t < SC_FIN) return;
   const cv = $('#scopeCv'),
     rc = cv.getBoundingClientRect(),
     k = cv.width / rc.width,
