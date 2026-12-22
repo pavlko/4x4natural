@@ -602,13 +602,13 @@ if ('ontouchstart' in window || navigator.maxTouchPoints > 0) {
   document.body.classList.add('tactil');
 }
 // Botones de abajo, acomodados en fila sin huecos (los que no se ven no ocupan lugar):
-// - modos: 📷, 🚙, 🚶, 🐢, bucear, micro, canoa, alineados a la izquierda;
+// - modos: 📷, salir del agua (buceando), 🚙, 🚶, 🐢, bucear, micro, canoa, alineados a la izquierda;
 // - Recargar, Seguir y Sonido como un conjunto: en la compu y en horizontal en una fila al lado del
 //   cuentakilómetros (los modos arrancan encima de Recargar en horizontal); en vertical en dos líneas
 //   entre el volante y los pedales, con Seguir solo arriba.
 {
   const B = id => $('#' + id),
-    modos = ['photoExit', 'bCam', 'carBtn', 'walkBtn', 'slowBtn', 'diveBtn', 'microBtn', 'canoeBtn']
+    modos = ['photoExit', 'bCam', 'backCar', 'carBtn', 'walkBtn', 'slowBtn', 'diveBtn', 'microBtn', 'canoeBtn']
       .map(B)
       .filter(Boolean),
     reset = B('resetBtn'),
@@ -692,6 +692,21 @@ if ('ontouchstart' in window || navigator.maxTouchPoints > 0) {
         }
         modosAbajo = ab + 56 + SEP; // y los modos justo encima
       } else linea([seguir, sonido].filter(seVe), 148);
+    }
+    // buceando, con el joystick izquierdo en pantalla: los modos (salir del agua) van justo encima de él
+    if (document.body.classList.contains('diving')) {
+      const joy = document.getElementById('joy'),
+        jr = joy && seVe(joy) ? joy.getBoundingClientRect() : null;
+      if (jr && jr.width) {
+        // si arriba del joystick no entra (choca con la barra del aire), va a su derecha, abajo
+        const aire = document.getElementById('air'),
+          ar = aire && seVe(aire) ? aire.getBoundingClientRect() : {bottom: 0};
+        if (jr.top - SEP - 56 > ar.bottom + SEP) modosAbajo = innerHeight - jr.top + SEP;
+        else {
+          x0 = jr.right + SEP;
+          modosAbajo = innerHeight - jr.bottom;
+        }
+      }
     }
     // fila de modos
     const paso = apaisado ? 6 : 8;

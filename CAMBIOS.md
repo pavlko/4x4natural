@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.303 · uy.333 · sierra.aula.303
+Buceando, al sacar la cabeza del agua, el botón para salir (🚶, o 🛶 si viniste en canoa) va alineado a la izquierda con los otros botones de modo: en el celular vertical justo encima del joystick izquierdo, en el horizontal a su lado (arriba no entra por la barra del aire) y en la compu abajo a la izquierda.
+
 ## sierra.302 · uy.332 · sierra.aula.302
 Más fotos reales en las fichas grandes: ñandú, garza, zorro, tamanduá, mulita, lechuza, yacaré y gato montés, además del tero y el carpincho. La página para elegirlas ahora también puede elegir sola cuatro fotos para cada especie que no tenga, y las deja marcadas para revisar.
 

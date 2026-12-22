@@ -811,3 +811,7 @@ La versión vigente es index.html (lista como app instalable).
 ## sierra.302 · uy.332 · sierra.aula.302
 - comun/fotos-reales.json: 10 especies con 4 fotos (elegidas a mano).
 - herramientas/fotos-reales.html: botón «Elegir 4 para las que faltan» (sobre la lista filtrada, de a una especie, ~1 pedido por segundo, se puede parar). Criterio: especie de iNaturalist con el mismo nombre científico (si no, la primera); hasta 2 fotos de la ficha del taxón; el resto de observaciones de grado investigación, primero de Uruguay, más votadas, sin las anotadas como muertas; solo licencias CC y un autor por foto. Las especies elegidas así quedan en DATA.auto (⚑, filtro «para revisar») hasta que se cambian o se confirman con «Están bien».
+
+## sierra.303 · uy.333 · sierra.aula.303
+- acomodar(): #backCar entra a la fila de modos (después de 📷). Buceando con #joy visible, la fila va encima del joystick si entra debajo de #air; si no, a su derecha y alineada con su borde de abajo.
+- herramientas/secuencias/toma_buceo_superficie.py: toma R15b (asomado) en las tres pantallas; agregada a todo.py y al documento.
