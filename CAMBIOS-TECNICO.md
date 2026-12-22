@@ -735,3 +735,7 @@ La versión vigente es index.html (lista como app instalable).
 - Silencio: localStorage sg_mute (sonido.js).
 - Personalizar: body.custon; el bucle no actualiza el juego con CUST.on; keydown ignorado; #hud oculto; sale del modo foto; #custZoom (− +), pellizco con dos dedos y rueda (CUST.zoom 0,4–2).
 - qCycle: null → 1 → 2 → 3 → 4 → 0 → null (automática → 4 → 3 → 2 → 1 → 5 → automática).
+
+## sierra.285 · uy.315 · sierra.aula.285
+- celebrate() (festejo.js, sierra/ y uy/): el canvas #confetti dibuja la noche que baja (degradé que crece 2,6 s), estrellas con titileo, tono y brillo variados (las más brillantes con halo) y estrellas fugaces cada 0,6-2 s. #party con fondo más liviano; .nbTip oculto durante el festejo.
+- Canoa: SAVE.canoaSubio al subirse; body.canoaNueva mientras no; #canoeBtn late con `scale` (no choca con el transform !important). En horizontal, #canoeBtn en calc(50% − 26px), junto a 🚙 y 🐢.

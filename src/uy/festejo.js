@@ -262,42 +262,109 @@ function celebrate(kind) {
   el.querySelector('.partynote').textContent = P0[3];
   el.classList.add('show');
   [0, 350, 700].forEach(t => setTimeout(chime, t));
+  // la noche baja desde arriba: estrellas que se encienden y titilan, y estrellas fugaces
   const cv = $('#confetti'),
-    g = cv.getContext('2d');
-  cv.width = innerWidth;
-  cv.height = innerHeight;
-  const cols = ['#F28C28', '#D9B65E', '#23402F', '#e58aa6', '#f3c614', '#5d8fbd', '#f3ebdd'];
-  const P = Array.from({length: 180}, () => ({
-    x: Math.random() * cv.width,
-    y: -Math.random() * cv.height,
-    vy: 2 + Math.random() * 3,
-    vx: (Math.random() - 0.5) * 2,
-    r: Math.random() * 6,
-    vr: (Math.random() - 0.5) * 0.3,
-    s: 6 + Math.random() * 8,
-    c: cols[(Math.random() * cols.length) | 0]
-  }));
-  const step = () => {
-    if (!el.classList.contains('show')) return;
-    g.clearRect(0, 0, cv.width, cv.height);
-    for (const p of P) {
-      p.x += p.vx;
-      p.y += p.vy;
-      p.r += p.vr;
-      if (p.y > cv.height + 20) {
-        p.y = -20;
-        p.x = Math.random() * cv.width;
+    g = cv.getContext('2d'),
+    dpr = Math.min(2, devicePixelRatio || 1);
+  cv.width = innerWidth * dpr;
+  cv.height = innerHeight * dpr;
+  const W = cv.width,
+    Hc = cv.height,
+    t0 = performance.now(),
+    tonos = ['255,255,255', '210,225,255', '255,240,215', '190,210,255'],
+    S = Array.from({length: Math.round((W * Hc) / (2600 * dpr * dpr)) + 90}, () => {
+      const y = Math.pow(Math.random(), 1.4) * Hc * 0.8,
+        m = Math.random();
+      return {
+        x: Math.random() * W,
+        y,
+        r: (m > 0.97 ? 1.7 : m > 0.85 ? 1.1 : 0.6 + Math.random() * 0.4) * dpr,
+        b: m > 0.97 ? 1 : 0.45 + Math.random() * 0.5,
+        f: 0.6 + Math.random() * 2.4,
+        ph: Math.random() * 6.28,
+        c: tonos[(Math.random() * tonos.length) | 0]
+      };
+    }),
+    F = [];
+  let prox = 700;
+  const step = now => {
+    if (!el.classList.contains('show')) {
+      g.clearRect(0, 0, W, Hc);
+      return;
+    }
+    const t = (now - t0) / 1000,
+      baja = Math.min(1, t / 2.6),
+      borde = Hc * (0.15 + 0.7 * (1 - Math.pow(1 - baja, 3)));
+    g.clearRect(0, 0, W, Hc);
+    // cielo: azul de noche arriba que se funde hacia el horizonte
+    const cielo = g.createLinearGradient(0, 0, 0, borde);
+    cielo.addColorStop(0, 'rgba(4,8,22,0.97)');
+    cielo.addColorStop(0.55, 'rgba(10,18,40,0.9)');
+    cielo.addColorStop(1, 'rgba(18,28,52,0)');
+    g.fillStyle = cielo;
+    g.fillRect(0, 0, W, borde);
+    // estrellas: aparecen a medida que las cubre la noche
+    for (const s of S) {
+      if (s.y > borde * 0.92) continue;
+      const ap = Math.min(1, (borde * 0.92 - s.y) / (Hc * 0.08)),
+        tw = 0.65 + 0.35 * Math.sin(t * s.f + s.ph),
+        a = s.b * tw * ap;
+      if (s.r > 1.4 * dpr) {
+        const gl = g.createRadialGradient(s.x, s.y, 0, s.x, s.y, s.r * 4);
+        gl.addColorStop(0, 'rgba(' + s.c + ',' + a * 0.5 + ')');
+        gl.addColorStop(1, 'rgba(' + s.c + ',0)');
+        g.fillStyle = gl;
+        g.fillRect(s.x - s.r * 4, s.y - s.r * 4, s.r * 8, s.r * 8);
       }
-      g.save();
-      g.translate(p.x, p.y);
-      g.rotate(p.r);
-      g.fillStyle = p.c;
-      g.fillRect(-p.s / 2, -p.s / 4, p.s, p.s / 2);
-      g.restore();
+      g.fillStyle = 'rgba(' + s.c + ',' + a + ')';
+      g.beginPath();
+      g.arc(s.x, s.y, s.r, 0, 6.283);
+      g.fill();
+    }
+    // estrellas fugaces
+    if (baja > 0.5 && now - t0 > prox) {
+      prox = now - t0 + 600 + Math.random() * 1400;
+      const an = 0.35 + Math.random() * 0.5,
+        dir = Math.random() < 0.5 ? 1 : -1,
+        v = (900 + Math.random() * 700) * dpr;
+      F.push({
+        x: Math.random() * W,
+        y: Math.random() * borde * 0.45,
+        vx: Math.cos(an) * v * dir,
+        vy: Math.sin(an) * v,
+        l: (90 + Math.random() * 140) * dpr,
+        t: 0,
+        d: 0.55 + Math.random() * 0.45
+      });
+    }
+    for (let i = F.length - 1; i >= 0; i--) {
+      const f = F[i];
+      f.t += 1 / 60;
+      if (f.t > f.d) {
+        F.splice(i, 1);
+        continue;
+      }
+      const x = f.x + f.vx * f.t,
+        y = f.y + f.vy * f.t,
+        n = Math.hypot(f.vx, f.vy),
+        tx = x - (f.vx / n) * f.l,
+        ty = y - (f.vy / n) * f.l,
+        vida = Math.sin((f.t / f.d) * Math.PI),
+        cola = g.createLinearGradient(x, y, tx, ty);
+      cola.addColorStop(0, 'rgba(255,255,255,' + 0.95 * vida + ')');
+      cola.addColorStop(0.25, 'rgba(210,225,255,' + 0.45 * vida + ')');
+      cola.addColorStop(1, 'rgba(200,215,255,0)');
+      g.strokeStyle = cola;
+      g.lineWidth = 1.6 * dpr;
+      g.lineCap = 'round';
+      g.beginPath();
+      g.moveTo(x, y);
+      g.lineTo(tx, ty);
+      g.stroke();
     }
     requestAnimationFrame(step);
   };
-  step();
+  requestAnimationFrame(step);
 }
 // junta todas las piezas fijas de un grupo en una malla por material (menos dibujos por cuadro)
 function bakeGroup(g) {

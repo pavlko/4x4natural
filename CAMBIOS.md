@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.285 · uy.315 · sierra.aula.285
+Los festejos ya no tiran papelitos: la noche baja desde arriba, se encienden las estrellas y titilan, y cada tanto cruza una estrella fugaz. El botón de la canoa late agrandándose mientras nunca te subiste, para que se note; y en el celular horizontal ya no queda encima de los pedales.
+
 ## sierra.284 · uy.314 · sierra.aula.284
 La pava de monte tiene la cola larga y abierta, alas grandes al volar, y cuando come se queda un ratito con un fruto de pindó en el pico. Si cerrás el juego buceando, al volver seguís en el mismo lugar del agua; y si habías silenciado el sonido, sigue silenciado. En Personalizar el juego queda en pausa (no se mueve nada y no aparecen sus botones), y la cámara se acerca y aleja con los botones − y +, pellizcando o con la rueda del mouse. El doble toque en las rayitas de calidad va de automática a 4, 3, 2, 1, después a 5 (la mejor) y vuelve a automática.
 

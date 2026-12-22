@@ -984,7 +984,7 @@ body:not(.walking) #microBtn {
     left: calc(50% - 88px) !important;
   }
   #canoeBtn {
-    left: calc(50% + 136px) !important;
+    left: calc(50% - 26px) !important;
   }
   body.canoe #walkBtn {
     left: calc(50% - 88px) !important;

@@ -632,6 +632,10 @@ function canoeSeat() {
 function enterCanoe() {
   if (!canoeNear()) return;
   trackOnce('canoa', 'Usó la canoa');
+  if (!SAVE.canoaSubio) {
+    SAVE.canoaSubio = 1;
+    save();
+  }
   const fd = $('#fade');
   fd.classList.add('show');
   setTimeout(() => {
@@ -954,6 +958,7 @@ function updateWalkUI(dt) {
   if (CANOE.on && !WALK.on && !DIVE.on) canoeOff(true);
   if (!CANOE.on && document.body.classList.contains('canoe')) document.body.classList.remove('canoe');
   $('#canoeBtn').classList.toggle('show', canoeNear());
+  document.body.classList.toggle('canoaNueva', !SAVE.canoaSubio);
   updateCanoeIdle(dt, clock.elapsedTime);
   {
     const rb = $('#resetBtn'),
