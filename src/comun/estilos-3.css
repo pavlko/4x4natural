@@ -3502,3 +3502,54 @@ body:not(.tactil) #canoeBtn {
 body:not(.tactil) #bCam {
   left: 268px !important;
 }
+/* sierra.290: Recargar, Seguir y Sonido del mismo alto que los botones de modo (56 px); 📷 centrado.
+   La posición de estos botones y de la fila de modos la calcula ayuda-trabada.js (sin huecos). */
+#resetBtn,
+#bSnd {
+  width: 56px !important;
+  height: 56px !important;
+  font-size: 26px !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 !important;
+  line-height: 1;
+}
+#camMode {
+  height: 56px;
+  border-radius: 28px;
+  padding: 0 18px !important;
+  font-size: 18px !important;
+  display: flex;
+  align-items: center;
+}
+#bCam {
+  justify-content: center !important;
+  align-items: center !important;
+  line-height: 1 !important;
+  text-align: center;
+}
+@media (orientation: landscape) and (max-height: 520px) {
+  #walkBtn,
+  #carBtn,
+  #slowBtn,
+  #diveBtn,
+  #microBtn,
+  #canoeBtn,
+  #photoExit,
+  #bCam {
+    bottom: calc(env(safe-area-inset-bottom, 0px) + 76px) !important;
+  }
+}
+@media (orientation: portrait) and (max-width: 700px) {
+  #walkBtn,
+  #carBtn,
+  #slowBtn,
+  #diveBtn,
+  #microBtn,
+  #canoeBtn,
+  #photoExit,
+  #bCam {
+    bottom: calc(env(safe-area-inset-bottom, 0px) + 276px) !important;
+  }
+}

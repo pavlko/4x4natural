@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.290 · uy.320 · sierra.aula.290
+El sol tiene ojos redondos (o o) y al guiñar hace > o o <. Los botones de modo van en fila desde la izquierda, sin huecos: 📷 primero, después camioneta, caminar, lento, bucear, microscopio y canoa, según los que haya. Recargar, Seguir y Sonido tienen el mismo alto que los botones de modo y van juntos: en la compu y en el celular horizontal, en fila al lado del cuentakilómetros; en el celular vertical, entre el volante y los pedales, con Seguir solo arriba. El 📷 quedó centrado en su botón.
+
 ## sierra.289 · uy.319 · sierra.aula.289
 El sol, si lo mirás fijo, ahora tiene la cara más grande y en negro, y guiña un solo ojo (cada vez al azar cuál) antes de ponerse los lentes. En el mapa grande lo que todavía no recorriste queda tapado con un gris casi negro y bien difuminado. Las instrucciones que aparecen una sola vez (remar en la canoa, la carrera del ñandú…) se ven por encima de las pistas. La cámara 📷 pasa a ser un botón más junto a caminar, lento, bucear y canoa, y se va mientras buceás. En la compu, Recargar y Seguir quedan a la derecha del cuentakilómetros y los modos justo encima; en el celular horizontal el cuentakilómetros es más bajito, los pedales van contra el borde derecho, el minimapa más adentro, y Recargar, Seguir y los modos se agrupan junto al volante.
 

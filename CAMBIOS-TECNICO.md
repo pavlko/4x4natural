@@ -760,3 +760,8 @@ La versión vigente es index.html (lista como app instalable).
 - body.tactil (ayuda-trabada.js, junto a #touch.show) separa PC de táctil. #bCam con estilo de botón de modo; un intervalo de 250 ms lo ubica pegado al último botón de modo visible; oculto con body.diving. #bSnd centrado.
 - PC (body:not(.tactil)): #resetBtn a la derecha de #gauge, #camMode a la derecha de #resetBtn, fila de modos a 98 px del borde de abajo.
 - Horizontal ≤520 px: #gauge más bajo (#spd 30 px), #wheel a 64 px, #tU/#tD contra el borde derecho, #mapwrap a 98 px, #resetBtn en x 150, #camMode a su derecha, fila de modos desde x 150 encima de Recargar (#photoExit también).
+
+## sierra.290 · uy.320 · sierra.aula.290
+- sol-cara.js: ojos abiertos como anillos (radio 0,085·r); guiño en chevron (> izquierdo, < derecho), lineJoin round.
+- ayuda-trabada.js: `acomodar()` reemplaza el intervalo de 289. Fila de modos en orden #photoExit, #bCam, #carBtn, #walkBtn, #slowBtn, #diveBtn, #microBtn, #canoeBtn; solo los visibles, con left inline !important (paso 56+8, o 56+6 en horizontal). Conjunto #resetBtn/#camMode/#bSnd: en PC y horizontal en fila desde el borde derecho de #gauge (PC centrado con él, horizontal apoyado abajo, y ahí la fila de modos arranca en la misma x); en vertical (≤700 px) centrado entre #wheel y #tU, con Recargar+Sonido a 148 px y Seguir arriba. Corre con MutationObserver (clase de body y de los botones), resize y cada 300 ms.
+- CSS: #resetBtn, #bSnd 56×56; #camMode 56 de alto en píldora; #bCam centrado; fila de modos a 76 px (horizontal) y 276 px (vertical).

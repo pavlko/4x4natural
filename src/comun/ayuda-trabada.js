@@ -601,31 +601,93 @@ if ('ontouchstart' in window || navigator.maxTouchPoints > 0) {
   $('#touch').classList.add('show');
   document.body.classList.add('tactil');
 }
-// 📷 va pegado al último botón de modo que se esté viendo (caminar, lento, bucear, micro, canoa)
+// Botones de abajo, acomodados en fila sin huecos (los que no se ven no ocupan lugar):
+// - modos: 📷, 🚙, 🚶, 🐢, bucear, micro, canoa, alineados a la izquierda;
+// - Recargar, Seguir y Sonido como un conjunto: en la compu y en horizontal en una fila al lado del
+//   cuentakilómetros (los modos arrancan encima de Recargar en horizontal); en vertical en dos líneas
+//   entre el volante y los pedales, con Seguir solo arriba.
 {
-  const modos = ['walkBtn', 'carBtn', 'slowBtn', 'diveBtn', 'microBtn', 'canoeBtn']
-      .map(id => $('#' + id))
+  const B = id => $('#' + id),
+    modos = ['photoExit', 'bCam', 'carBtn', 'walkBtn', 'slowBtn', 'diveBtn', 'microBtn', 'canoeBtn']
+      .map(B)
       .filter(Boolean),
-    cam = $('#bCam');
-  let ult = '';
-  setInterval(() => {
-    if (!cam) return;
-    let der = 0,
-      izq = 1e9;
-    for (const b of modos) {
-      if (getComputedStyle(b).display === 'none') continue;
-      const r = b.getBoundingClientRect();
-      if (r.width) {
-        der = Math.max(der, r.right);
-        izq = Math.min(izq, r.left);
+    reset = B('resetBtn'),
+    seguir = B('camMode'),
+    sonido = B('bSnd'),
+    gauge = B('gauge'),
+    wheel = B('wheel'),
+    tU = B('tU'),
+    seVe = e => e && getComputedStyle(e).display !== 'none',
+    fija = (e, prop, v) => {
+      if (e.style.getPropertyValue(prop) !== v) e.style.setProperty(prop, v, 'important');
+    },
+    abajo = px => 'calc(env(safe-area-inset-bottom, 0px) + ' + Math.round(px) + 'px)',
+    // con abajo: distancia al borde de abajo (más el margen seguro); con arriba: posición desde arriba
+    poner = (e, left, {abajo: ab, arriba} = {}) => {
+      fija(e, 'left', Math.round(left) + 'px');
+      fija(e, 'right', 'auto');
+      fija(e, 'top', arriba != null ? Math.round(arriba) + 'px' : 'auto');
+      fija(e, 'bottom', arriba != null ? 'auto' : abajo(ab));
+    },
+    SEP = 8;
+  const acomodar = () => {
+    const tactil = document.body.classList.contains('tactil'),
+      apaisado = tactil && innerWidth > innerHeight && innerHeight <= 520,
+      vertical = tactil && innerWidth < innerHeight && innerWidth <= 700,
+      g = seVe(gauge) ? gauge.getBoundingClientRect() : null;
+    let x0 = 12;
+    // conjunto Recargar · Seguir · Sonido
+    const grupo = [reset, seguir, sonido].filter(seVe);
+    if (!tactil || apaisado) {
+      if (g && g.width) {
+        let x = g.right + 10;
+        x0 = apaisado ? x : 12;
+        // en horizontal apoyados abajo como el cuentakilómetros; en la compu centrados con él
+        const arriba = apaisado ? g.bottom - 56 : g.top + g.height / 2 - 28;
+        for (const e of grupo) {
+          poner(e, x, {arriba});
+          x += e.getBoundingClientRect().width + SEP;
+        }
       }
+    } else if (vertical && wheel && tU) {
+      const wr = wheel.getBoundingClientRect(),
+        tr = tU.getBoundingClientRect(),
+        cx = wr.width && tr.width ? (wr.right + tr.left) / 2 : innerWidth / 2,
+        fila = [reset, sonido].filter(seVe),
+        ancho = fila.reduce((a, e) => a + e.getBoundingClientRect().width, 0) + SEP * Math.max(0, fila.length - 1);
+      let x = cx - ancho / 2;
+      for (const e of fila) {
+        poner(e, x, {abajo: 148});
+        x += e.getBoundingClientRect().width + SEP;
+      }
+      if (seVe(seguir)) poner(seguir, cx - seguir.getBoundingClientRect().width / 2, {abajo: 148 + 56 + SEP});
     }
-    const v = der ? Math.round(der + (innerHeight <= 520 && innerWidth > innerHeight ? 6 : 8)) + 'px' : '';
-    if (v === ult) return;
-    ult = v;
-    if (v) cam.style.setProperty('left', v, 'important');
-    else cam.style.removeProperty('left');
-  }, 250);
+    // fila de modos
+    const paso = apaisado ? 6 : 8;
+    let x = x0;
+    for (const e of modos) {
+      if (!seVe(e)) continue;
+      fija(e, 'left', Math.round(x) + 'px');
+      x += 56 + paso;
+    }
+  };
+  let pend = 0;
+  const pedir = () => {
+    if (!pend) pend = requestAnimationFrame(() => ((pend = 0), acomodar()));
+  };
+  new MutationObserver(pedir).observe(document.body, {attributes: true, attributeFilter: ['class']});
+  for (const e of [...modos, reset, seguir, sonido])
+    if (e)
+      new MutationObserver(pedir).observe(e, {
+        attributes: true,
+        attributeFilter: ['class'],
+        childList: true,
+        characterData: true,
+        subtree: true
+      });
+  addEventListener('resize', pedir);
+  setInterval(acomodar, 300);
+  pedir();
 }
 for (const [id, key] of [
   ['tL', 'left'],

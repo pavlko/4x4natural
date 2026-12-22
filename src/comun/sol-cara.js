@@ -1,4 +1,4 @@
-// ===== EL SOL QUE TE MIRA: si lo mirás 3 segundos le aparecen los ojos, guiña uno (al azar), y se pone lentes negros hasta que dejes de mirarlo =====
+// ===== EL SOL QUE TE MIRA: si lo mirás 3 segundos le aparecen los ojos (o o), guiña uno al azar (> o / o <), y se pone lentes negros hasta que dejes de mirarlo =====
 {
   const cv = document.createElement('canvas');
   cv.width = cv.height = 256;
@@ -27,17 +27,21 @@
     cx.globalAlpha = a;
     cx.lineCap = 'round';
     cx.strokeStyle = '#141414';
-    cx.lineWidth = r * 0.075;
-    const ojo = (x, estado) => {
+    cx.lineWidth = r * 0.06;
+    cx.lineJoin = 'round';
+    const ojo = (x, estado, s) => {
       const y = c - r * 0.08;
       cx.beginPath();
       if (estado === 'a') {
-        // abierto: una rayita
-        cx.moveTo(x, y - r * 0.16);
-        cx.lineTo(x, y + r * 0.16);
+        // abierto: un circulito, como una o
+        cx.arc(x, y, r * 0.085, 0, 6.283);
       } else {
-        // guiñando: un arquito
-        cx.arc(x, y + r * 0.09, r * 0.17, Math.PI * 1.15, Math.PI * 1.85);
+        // guiñando: > en el ojo izquierdo, < en el derecho (la punta hacia la nariz)
+        const w = r * 0.08,
+          h = r * 0.09;
+        cx.moveTo(x - s * w, y - h);
+        cx.lineTo(x + s * w, y);
+        cx.lineTo(x - s * w, y + h);
       }
       cx.stroke();
     };
@@ -66,8 +70,8 @@
       cx.lineTo(c + r * 0.66, c - r * 0.18);
       cx.stroke();
     } else {
-      ojo(c - r * 0.24, ojoI);
-      ojo(c + r * 0.24, ojoD);
+      ojo(c - r * 0.24, ojoI, 1);
+      ojo(c + r * 0.24, ojoD, -1);
     }
     cx.globalAlpha = 1;
     tex.needsUpdate = true;
