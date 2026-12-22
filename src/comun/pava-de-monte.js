@@ -22,8 +22,17 @@ BUILD.pava = g => {
   b.children.filter(c => c.geometry === CONE && c.position.z < -L * 0.5).forEach(c => (c.position.z -= L * 0.12));
   part(SPH, M(0x4a4636, 0.7), 0, L * 1.12, -L * 0.42, L * 0.14, L * 0.2, L * 0.2, b);
   // cola larga, cuello largo y la garganta roja pelada
-  const cola = part(BOX, M(0x2e2a1e, 0.75), 0, L * 0.62, L * 1.0, L * 0.3, L * 0.1, L * 1.0, b);
-  cola.rotation.x = 0.95;
+  // cola larga y abierta, como un abanico de plumas
+  const cola = new THREE.Group();
+  cola.position.set(0, L * 0.86, L * 0.42);
+  cola.rotation.x = 0.85;
+  for (let i = -2; i <= 2; i++) {
+    const pl = new THREE.Group();
+    pl.rotation.y = i * 0.13;
+    part(BOX, M(i % 2 ? 0x2a261b : 0x332e22, 0.75), 0, 0, L * 0.65, L * 0.11, L * 0.035, L * 1.3, pl);
+    cola.add(pl);
+  }
+  b.add(cola);
   part(SPH, M(0x4a4636, 0.7), 0, L * 1.05, -L * 0.25, L * 0.15, L * 0.28, L * 0.15, b);
   part(SPH, M(0xb8282a, 0.6), 0, L * 1.04, -L * 0.66, L * 0.07, L * 0.12, L * 0.06, b);
   // pecho con escamitas claras
@@ -33,8 +42,15 @@ BUILD.pava = g => {
   for (const s of [-1, 1])
     part(SPH, M(0x5a6a78, 0.6), s * L * 0.15, L * 1.32, -L * 0.64, L * 0.06, L * 0.05, L * 0.04, b);
   g.add(b);
+  // un fruto de pindó en el pico, un ratito cada vez que come
+  const fr = part(SPH, M(0xe2862a, 0.55), 0, L * 1.2, -L * 1.05, 0.034, 0.038, 0.034, b);
+  fr.visible = false;
   g.userData.tick = (tt, dt, a) => {
     a.eat = !!(a.perch && a.perch.eat && a.state !== 'fly');
+    a.fruT = (a.fruT === undefined ? -2 - Math.random() * 3 : a.fruT) - dt;
+    if (a.eat && a.fruT < -4) a.fruT = 2.5;
+    fr.visible = a.fruT > 0;
+    cola.rotation.x += ((a.state === 'fly' ? 0.25 : 0.85) - cola.rotation.x) * Math.min(1, dt * 6);
     // comiendo: baja la cabeza al racimo una y otra vez
     b.rotation.x = a.eat ? Math.max(0, Math.sin(tt * 2.2 + a.phase)) * 0.35 : 0;
   };

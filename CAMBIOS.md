@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.284 · uy.314 · sierra.aula.284
+La pava de monte tiene la cola larga y abierta, alas grandes al volar, y cuando come se queda un ratito con un fruto de pindó en el pico. Si cerrás el juego buceando, al volver seguís en el mismo lugar del agua; y si habías silenciado el sonido, sigue silenciado. En Personalizar el juego queda en pausa (no se mueve nada y no aparecen sus botones), y la cámara se acerca y aleja con los botones − y +, pellizcando o con la rueda del mouse. El doble toque en las rayitas de calidad va de automática a 4, 3, 2, 1, después a 5 (la mejor) y vuelve a automática.
+
 ## sierra.283 · uy.313 · sierra.aula.283
 Al cerrar y volver a abrir el juego, cada cosa queda donde estaba: si venías caminando seguís caminando y la camioneta sigue estacionada en su lugar, y si estabas en la canoa seguís remando donde la dejaste. Caminando, tocando ▲ tres veces seguidas se corre (tres veces más rápido, con otra forma de correr), y si estaba puesta la 🐢 se saca. La cámara puede bajar y mirar hacia arriba, por ejemplo al pie de la cascada: si quedaría bajo el suelo, se acerca a la persona o a la camioneta. La pava de monte tiene la cola más baja y la cabeza más adelante. En el celular horizontal: la lista de jugadores entra en la pantalla con scroll, Personalizar va en una columna a la derecha con la camioneta a la vista, el contador de cada libreta no se parte y la piedra del cartel del baúl no se mete abajo del lomo.
 

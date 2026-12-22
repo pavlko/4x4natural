@@ -1,5 +1,17 @@
 // ===== JUGADORES =====
-let posT = 0;
+let posT = 0,
+  BUCEO_PEND = null;
+// si se cerró el juego buceando, al tocar Explorar se vuelve al agua en el mismo lugar
+function retomarBuceo() {
+  const b = BUCEO_PEND;
+  BUCEO_PEND = null;
+  if (!b || DIVE.on) return;
+  const d = b.id === 'gen' ? (b.s ? genDive(b.s[0], b.s[1], false) : null) : DIVES.find(q => q.id === b.id);
+  if (!d || (d.req && !SAVE[d.req])) return;
+  startDive(d);
+  DIVE.pos.set(b.x, b.y, b.z);
+  photoYaw = b.g || photoYaw;
+}
 // se guardan la camioneta, la persona (si se estaba caminando) y la canoa (si no está en su orilla), con el modo
 function savePos() {
   const r = q => ({x: +q.x.toFixed(1), z: +q.z.toFixed(1), h: +(q.h || 0).toFixed(2)}),
@@ -9,6 +21,15 @@ function savePos() {
     if (!CANOE.on) d.w = r(car);
   }
   if (CANOE.ok && !CANOE.moored) d.c = r(CANOE);
+  if (DIVE.on && DIVE.d)
+    d.b = {
+      id: DIVE.d.generic ? 'gen' : DIVE.d.id,
+      x: +DIVE.pos.x.toFixed(1),
+      y: +DIVE.pos.y.toFixed(2),
+      z: +DIVE.pos.z.toFixed(1),
+      g: +photoYaw.toFixed(2),
+      s: DIVE.d.generic ? [+DIVE.d.start[0].toFixed(1), +DIVE.d.start[1].toFixed(1)] : null
+    };
   try {
     localStorage.setItem(curKey() + '_pos', JSON.stringify(d));
   } catch (e) {}
@@ -37,6 +58,7 @@ function loadPos() {
   try {
     canoeHome();
   } catch (e) {}
+  BUCEO_PEND = p && p.b && isFinite(p.b.x) && isFinite(p.b.z) ? p.b : null;
   if (posOk(p)) {
     car.x = p.x;
     car.z = p.z;
@@ -294,6 +316,7 @@ $('#go').onclick = () => {
     }
   }
   firstGo = false;
+  if (BUCEO_PEND) setTimeout(retomarBuceo, 400);
 };
 $('#goBook').onclick = () => toggleBook(true);
 document.querySelectorAll('.htabs [data-hb]').forEach(
@@ -379,17 +402,36 @@ function phJoyShow() {
 }
 // personalizar: arrastrando se mueve la cámara (alrededor y de arriba); la rueda acerca; solo se sale con Listo
 {
-  let cd = null;
-  const cv = renderer.domElement;
+  let cd = null,
+    pinch = null;
+  const cv = renderer.domElement,
+    dedos = new Map(),
+    sep = () => {
+      const [a, b] = [...dedos.values()];
+      return Math.hypot(a.x - b.x, a.y - b.y);
+    };
   cv.addEventListener('pointerdown', e => {
     if (!CUST.on) return;
+    dedos.set(e.pointerId, {x: e.clientX, y: e.clientY});
+    if (dedos.size === 2) {
+      // dos dedos: pellizcar acerca o aleja
+      pinch = {d: sep(), z: CUST.zoom || 1};
+      cd = null;
+      return;
+    }
     cd = {x: e.clientX, y: e.clientY, id: e.pointerId};
     try {
       cv.setPointerCapture(e.pointerId);
     } catch (_) {}
   });
   cv.addEventListener('pointermove', e => {
-    if (!CUST.on || !cd || e.pointerId !== cd.id) return;
+    if (!CUST.on) return;
+    if (dedos.has(e.pointerId)) dedos.set(e.pointerId, {x: e.clientX, y: e.clientY});
+    if (pinch && dedos.size === 2) {
+      CUST.zoom = Math.max(0.4, Math.min(2, (pinch.z * pinch.d) / Math.max(20, sep())));
+      return;
+    }
+    if (!cd || e.pointerId !== cd.id) return;
     const dx = e.clientX - cd.x,
       dy = e.clientY - cd.y;
     cd.x = e.clientX;
@@ -398,7 +440,9 @@ function phJoyShow() {
     CUST.yaw -= dx * 0.008;
     CUST.pitch = Math.max(0.02, Math.min(1.45, CUST.pitch + dy * 0.006));
   });
-  const end = () => {
+  const end = e => {
+    dedos.delete(e.pointerId);
+    if (dedos.size < 2) pinch = null;
     cd = null;
   };
   cv.addEventListener('pointerup', end);
@@ -407,7 +451,7 @@ function phJoyShow() {
     'wheel',
     e => {
       if (!CUST.on) return;
-      CUST.zoom = Math.max(0.55, Math.min(1.8, (CUST.zoom || 1) * (e.deltaY > 0 ? 1.08 : 0.93)));
+      CUST.zoom = Math.max(0.4, Math.min(2, (CUST.zoom || 1) * (e.deltaY > 0 ? 1.08 : 0.93)));
     },
     {passive: true}
   );

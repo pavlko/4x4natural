@@ -220,11 +220,12 @@ BUILD.arana = (g, L) => {
 function flapW(a, time, on) {
   (a.g.userData.wingsAll || []).forEach((w, i) => {
     const s = Math.sign(w.position.x) || 1;
+    const K = (a.sp.hop && a.sp.hop.wingK) || 1;
     if (on) {
-      w.scale.x = 1;
+      w.scale.set(K, 1, K);
       w.rotation.z = s * Math.sin(time * 18 + i) * 0.85;
     } else {
-      w.scale.x = 0.35;
+      w.scale.set(0.35, 1, 1);
       w.rotation.z = s * (a.sp.hop && a.sp.hop.fold !== undefined ? a.sp.hop.fold : 1.25);
     }
   });

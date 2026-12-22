@@ -1606,6 +1606,7 @@ function openCustom() {
     }
   }
   trackOnce('personalizar', 'Abrió personalizar');
+  if (typeof photo !== 'undefined' && photo) togglePhoto(false);
   CUST.on = true;
   CUST.tab = 'truck';
   CUST.yaw = null;
@@ -1614,6 +1615,21 @@ function openCustom() {
   CUST.avRot = AV.rotation.y;
   $('#start').style.display = 'none';
   $('#custom').classList.add('show');
+  document.body.classList.add('custon');
+  {
+    // acercar y alejar la cámara (también con la rueda o pellizcando)
+    let z = $('#custZoom');
+    if (!z) {
+      z = document.createElement('div');
+      z.id = 'custZoom';
+      z.innerHTML =
+        '<button type="button" data-z="1.18" aria-label="Alejar">−</button><button type="button" data-z="0.85" aria-label="Acercar">+</button>';
+      z.querySelectorAll('button').forEach(
+        b => (b.onclick = () => (CUST.zoom = Math.max(0.4, Math.min(2, (CUST.zoom || 1) * +b.dataset.z))))
+      );
+      document.body.appendChild(z);
+    }
+  }
   renderCustom();
   AV.visible = false;
 }
@@ -1625,6 +1641,7 @@ function closeCustom() {
   }
   CUST.on = false;
   $('#custom').classList.remove('show');
+  document.body.classList.remove('custon');
   $('#start').style.display = started ? 'none' : 'flex';
   if (CUST.avPos) {
     AV.position.copy(CUST.avPos);

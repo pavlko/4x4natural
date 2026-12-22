@@ -1,7 +1,7 @@
 {
   "base": "sierra",
   "salida": "aula/index.html",
-  "version": "sierra.aula.283",
+  "version": "sierra.aula.284",
   "reemplazos": [
     [
       "<link rel=\"manifest\" href=\"manifest.webmanifest\">",

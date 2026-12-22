@@ -343,7 +343,8 @@ function loop() {
   const dt = Math.min(0.05, clock.getDelta()),
     time = clock.elapsedTime;
   if (started) perfCheck();
-  if (started) {
+  // personalizando, el juego queda en pausa
+  if (started && !CUST.on) {
     if (WALK.on) updateWalk(dt, time);
     else updateCar(dt, time);
     updateWalkUI(dt);

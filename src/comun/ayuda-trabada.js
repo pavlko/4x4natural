@@ -122,7 +122,7 @@ function resetCarX() {
   toast('No había lugar cerca: de vuelta al último lugar seguro');
 }
 addEventListener('keydown', e => {
-  if (!started) return;
+  if (!started || CUST.on) return;
   keys[e.code] = true;
   if (e.code === 'KeyF' && !e.repeat) togglePhoto();
   else if ((e.code === 'KeyN' || e.code === 'Tab') && !e.repeat) {

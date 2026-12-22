@@ -3264,3 +3264,34 @@ body.menu #touch {
     margin-right: 22px;
   }
 }
+
+/* personalizando: el juego en pausa, sin sus controles; botones para acercar y alejar */
+body.custon #hud {
+  visibility: hidden;
+}
+#custZoom {
+  display: none;
+  position: fixed;
+  top: calc(env(safe-area-inset-top, 0px) + 12px);
+  left: 12px;
+  z-index: 21;
+  gap: 8px;
+}
+body.custon #custZoom {
+  display: flex;
+}
+#custZoom button {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 2px solid #d9b65e;
+  background: rgba(27, 23, 18, 0.85);
+  color: #f3ebdd;
+  font:
+    700 26px/1 "Barlow Condensed",
+    sans-serif;
+}
+body.custon #nbTip,
+body.custon #finder {
+  display: none !important;
+}

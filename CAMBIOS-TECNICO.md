@@ -728,3 +728,10 @@ La versión vigente es index.html (lista como app instalable).
 - Cámara (camara.js): camTilt mínimo −0,8 (antes −0,3); con cEl < 0,12 la cámara se acerca por la misma línea hasta quedar 0,35 m sobre el suelo (0,6 con la camioneta) y la mirada sube según cuánto baja.
 - Pava: cola más baja (rotación 0,95), cabeza y pico corridos hacia adelante con cuello.
 - Horizontal (≤520 px de alto): #profDrop con maxHeight según el lugar disponible (jugadores.js); #custom como columna derecha y setViewOffset en la cámara de personalizar (bucle.js), clearViewOffset en las otras cámaras; .pstat .prow b nowrap; #introD .idst margin-right.
+
+## sierra.284 · uy.314 · sierra.aula.284
+- Pava: cola en abanico de 5 plumas (horizontal al volar), hop.wingK 1.8 (flapW escala las alas solo en vuelo), fruto en el pico 2,5 s cada vez que come (a.fruT).
+- savePos guarda d.b (buceo: id o 'gen' con su start, posición y photoYaw); BUCEO_PEND y retomarBuceo() lo retoman al tocar Explorar.
+- Silencio: localStorage sg_mute (sonido.js).
+- Personalizar: body.custon; el bucle no actualiza el juego con CUST.on; keydown ignorado; #hud oculto; sale del modo foto; #custZoom (− +), pellizco con dos dedos y rueda (CUST.zoom 0,4–2).
+- qCycle: null → 1 → 2 → 3 → 4 → 0 → null (automática → 4 → 3 → 2 → 1 → 5 → automática).

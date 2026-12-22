@@ -119,7 +119,8 @@ function qHud() {
   q.classList.toggle('dv', dv);
 }
 function qCycle() {
-  perfMan = perfMan === null ? Math.min(4, perfLvl + 1) : perfMan >= 4 ? null : perfMan + 1;
+  // automática → 4 → 3 → 2 → 1 → 5 (la mejor) → automática
+  perfMan = perfMan === null ? 1 : perfMan >= 4 ? 0 : perfMan === 0 ? null : perfMan + 1;
   try {
     localStorage.setItem('sg_perfm', perfMan === null ? '' : String(perfMan));
   } catch (e) {}

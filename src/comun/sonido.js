@@ -43,7 +43,16 @@ function initAudio() {
 function toggleMute() {
   muted = !muted;
   $('#bSnd').firstChild.textContent = muted ? '🔇' : '🔊';
+  try {
+    localStorage.setItem('sg_mute', muted ? '1' : '');
+  } catch (e) {}
 }
+try {
+  if (localStorage.getItem('sg_mute') === '1') {
+    muted = true;
+    $('#bSnd').firstChild.textContent = '🔇';
+  }
+} catch (e) {}
 function shutterSound() {
   if (!AC || muted) return;
   const len = AC.sampleRate * 0.09,
