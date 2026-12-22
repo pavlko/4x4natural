@@ -3572,3 +3572,14 @@ body:not(.tactil) #bCam {
 body.walking:not(.canoe) #gauge {
   display: none !important;
 }
+/* vertical caminando: minimapa abajo a la izquierda, del tamaño del volante */
+@media (orientation: portrait) and (max-width: 700px) {
+  body.walking:not(.canoe):not(.diving) #mapwrap {
+    left: 14px;
+    right: auto;
+    transform: none;
+    width: 150px;
+    height: 150px;
+    bottom: calc(env(safe-area-inset-bottom, 0px) + 12px);
+  }
+}

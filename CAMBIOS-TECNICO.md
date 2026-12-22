@@ -775,3 +775,7 @@ La versión vigente es index.html (lista como app instalable).
 ## sierra.292 · uy.322 · sierra.aula.292
 - body.walking:not(.canoe) #gauge oculto.
 - acomodar(): sin #gauge visible usa un rectángulo virtual abajo a la izquierda (x 12, 56 de alto) para el conjunto y la fila de modos (PC y horizontal). En vertical sin Recargar ni cuentakilómetros, Seguir + Sonido en una línea desde x 12, a 12 px del borde o encima de #mapwrap si se pisarían.
+
+## sierra.293 · uy.323 · sierra.aula.293
+- Vertical, body.walking:not(.canoe):not(.diving): #mapwrap 150×150 en x 14, a 12 px de abajo.
+- acomodar(): en ese caso la fila de modos recibe bottom inline justo encima de Seguir/Sonido (se quita en los otros casos).

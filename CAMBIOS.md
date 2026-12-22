@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.293 · uy.323 · sierra.aula.293
+En el celular vertical, caminando, el minimapa pasa abajo a la izquierda y del tamaño del volante; encima van Seguir y Sonido, y encima los botones de modo.
+
 ## sierra.292 · uy.322 · sierra.aula.292
 Caminando ya no aparece el cuentakilómetros (en la canoa sí). En su lugar, abajo a la izquierda, van Seguir y Sonido en una sola línea; en el celular vertical, si está el minimapa, la línea queda justo encima de él.
 

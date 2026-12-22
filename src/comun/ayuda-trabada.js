@@ -638,7 +638,8 @@ if ('ontouchstart' in window || navigator.maxTouchPoints > 0) {
       // caminando no hay cuentakilómetros: el conjunto va abajo a la izquierda, donde estaba él
       sinG = !g || !g.width,
       gv = {right: 2, top: innerHeight - 68, bottom: innerHeight - 12, height: 56};
-    let x0 = 12;
+    let x0 = 12,
+      modosAbajo = null;
     // conjunto Recargar · Seguir · Sonido
     const grupo = [reset, seguir, sonido].filter(seVe);
     if (!tactil || apaisado) {
@@ -685,6 +686,7 @@ if ('ontouchstart' in window || navigator.maxTouchPoints > 0) {
           poner(e, x, {abajo: ab});
           x += e.getBoundingClientRect().width + SEP;
         }
+        modosAbajo = ab + 56 + SEP; // y los modos justo encima
       } else linea([seguir, sonido].filter(seVe), 148);
     }
     // fila de modos
@@ -693,6 +695,8 @@ if ('ontouchstart' in window || navigator.maxTouchPoints > 0) {
     for (const e of modos) {
       if (!seVe(e)) continue;
       fija(e, 'left', Math.round(x) + 'px');
+      if (modosAbajo != null) fija(e, 'bottom', abajo(modosAbajo));
+      else if (e.style.getPropertyValue('bottom')) e.style.removeProperty('bottom');
       x += 56 + paso;
     }
   };
