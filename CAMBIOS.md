@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.296 · uy.326 · sierra.aula.296
+En la compu y en el celular horizontal el orden abajo queda Recargar, Sonido y Seguir: Sonido siempre antes que Seguir cuando van en la misma línea.
+
 ## sierra.295 · uy.325 · sierra.aula.295
 Vuelve la disposición de la 293 en el celular vertical caminando (minimapa abajo a la izquierda, encima los botones), con Sonido primero y Seguir a su derecha.
 

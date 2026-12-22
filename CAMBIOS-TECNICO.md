@@ -785,3 +785,6 @@ La versión vigente es index.html (lista como app instalable).
 
 ## sierra.295 · uy.325 · sierra.aula.295
 - acomodar(): se deshace el cambio de 294 (vuelve el de 293) y la línea de vertical caminando es [#bSnd, #camMode].
+
+## sierra.296 · uy.326 · sierra.aula.296
+- acomodar(): conjunto de PC y horizontal en orden [#resetBtn, #bSnd, #camMode].

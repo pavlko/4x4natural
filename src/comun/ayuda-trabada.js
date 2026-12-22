@@ -640,8 +640,8 @@ if ('ontouchstart' in window || navigator.maxTouchPoints > 0) {
       gv = {right: 2, top: innerHeight - 68, bottom: innerHeight - 12, height: 56};
     let x0 = 12,
       modosAbajo = null;
-    // conjunto Recargar · Seguir · Sonido
-    const grupo = [reset, seguir, sonido].filter(seVe);
+    // conjunto Recargar · Sonido · Seguir
+    const grupo = [reset, sonido, seguir].filter(seVe);
     if (!tactil || apaisado) {
       {
         const gg = sinG ? gv : g;
