@@ -3313,3 +3313,20 @@ body.canoaNueva #canoeBtn.show {
 body:has(#party.show) .nbTip {
   display: none;
 }
+
+/* el cartel del Baqueano: se cierra tocándolo; mientras está, sin pista encima */
+#mudBan {
+  pointer-events: auto;
+  cursor: pointer;
+}
+#mudBan i {
+  position: absolute;
+  right: 8px;
+  top: 4px;
+  font-style: normal;
+  font-size: 14px;
+  opacity: 0.7;
+}
+body.mudban #trail {
+  display: none !important;
+}

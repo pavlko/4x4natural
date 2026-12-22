@@ -23,6 +23,7 @@ bichos-tanda3.js
 bichos-tanda4.js
 insectos.js
 pava-de-monte.js
+sol-cara.js
 interfaz.js
 plantas.js
 ayuda-trabada.js

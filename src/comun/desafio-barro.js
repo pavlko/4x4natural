@@ -193,8 +193,14 @@ const deepMud = (x, z) => {
 function mudBanner(t) {
   const b = $('#mudBan');
   if (!b) return;
-  b.innerHTML = t || '';
+  b.innerHTML = t ? t + '<i aria-hidden="true">✕</i>' : '';
   b.classList.toggle('show', !!t);
+  // mientras está el cartel no se muestra la pista, para que no se encimen; tocándolo se va
+  document.body.classList.toggle('mudban', !!t);
+  b.onclick = () => {
+    MUDCH.banOff = MUDCH.near;
+    mudBanner('');
+  };
 }
 function mudLocal(k) {
   const [gx, gz] = MUDCH.gates[k],
@@ -250,10 +256,12 @@ function updateMudChallenge(dt) {
         if (MUDCH.near !== near) {
           MUDCH.near = near;
           MUDCH.marks.visible = true;
-          mudBanner('<b>🛞 Baqueano del barro</b><span>Entrá entre las banderas · 4L</span>');
+          if (MUDCH.banOff !== near)
+            mudBanner('<b>🛞 Baqueano del barro</b><span>Entrá entre las banderas · 4L</span>');
         }
       } else if (MUDCH.near >= 0) {
         MUDCH.near = -1;
+        MUDCH.banOff = -1;
         MUDCH.marks.visible = false;
         mudBanner('');
       }

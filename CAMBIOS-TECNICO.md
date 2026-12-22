@@ -744,3 +744,8 @@ La versión vigente es index.html (lista como app instalable).
 - Festejo: luna creciente en un canvas aparte (disco, mares y cráteres tenues, sombra recortada con destination-out, parte oscura al 5 %), baja en 6 s con halo; x = 0,9·W en horizontal.
 - Cielo (render.js): el shader normaliza la dirección por píxel; disco del sol con smoothstep (radio ~1,3°), oscurecimiento hacia el borde, corona en capas.
 - Personalizar cuaderno (bucle.js): CUST.nbYaw fija la orientación del cuaderno al entrar; mira a 0,35 m bajo el cuaderno (antes 0,95).
+
+## sierra.287 · uy.317 · sierra.aula.287
+- Pieza nueva comun/sol-cara.js (después de pava-de-monte.js): Sprite con CanvasTexture en la dirección del sol (a 900 m de la cámara, tamaño del disco); si la cámara mira a menos de ~9° del sol durante 3 s aparecen los ojos, guiños a +0,9/+1,6/+2,3 s y lentes desde +3,3 s; se borra al dejar de mirar (>12°). Corre en DECO_UPS; no en buceo ni en la cueva.
+- Mapa grande: niebla de lo no descubierto con alpha 0,9 y blur (canvas filter).
+- Baqueano: mudBanner con ✕, se cierra al tocarlo (MUDCH.banOff hasta alejarse); body.mudban oculta #trail.

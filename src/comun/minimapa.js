@@ -120,8 +120,11 @@ function drawBigMap() {
   clampMapV();
   x.setTransform(MAPV.z, 0, 0, MAPV.z, S / 2 - MAPV.x * S * MAPV.z, S / 2 - MAPV.y * S * MAPV.z);
   x.drawImage(mBase, 0, 0, S, S);
-  x.globalAlpha = 0.72;
+  // lo que falta descubrir, más oscuro y con el borde difuminado
+  x.globalAlpha = 0.9;
+  if ('filter' in x) x.filter = 'blur(' + Math.max(2, Math.round((S / MM) * 2.5)) + 'px)';
   x.drawImage(fogC, 0, 0, S, S);
+  if ('filter' in x) x.filter = 'none';
   x.globalAlpha = 1;
   const Z = MAPV.z,
     OX = S / 2 - MAPV.x * S * Z,

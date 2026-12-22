@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.287 · uy.317 · sierra.aula.287
+Si mirás el sol fijo unos segundos, te mira: le aparecen los ojos, te guiña uno y otro, y se pone lentes negros hasta que dejes de mirarlo. En el mapa grande lo que todavía no descubriste está más oscuro y con el borde difuminado. El cartel del Baqueano del barro se cierra tocándolo, y mientras está no se le encima la pista.
+
 ## sierra.286 · uy.316 · sierra.aula.286
 En los festejos, además de la noche y las estrellas, baja suave una luna creciente, iluminada del lado izquierdo como se ve al atardecer desde Uruguay, con sus mares y algunos cráteres apenas marcados; en el celular horizontal queda más a la derecha para que no la tape el cartel. El sol del cielo ahora es un disco redondo y nítido, con su resplandor (antes se deformaba). En Personalizar → Cuaderno, el cuaderno 3D queda quieto y la cámara gira a su alrededor.
 
