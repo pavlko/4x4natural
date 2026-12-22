@@ -57,7 +57,9 @@
       const s = document.createElement('div');
       s.className = 'fgReal';
       s.innerHTML =
-        '<h4>📷 Fotos reales</h4><div class="fgGrid">' +
+        '<h4>📷 Fotos reales</h4><div class="fgGrid n' +
+        Math.min(R.length, 4) +
+        '">' +
         R.map(
           p =>
             `<figure><img src="${esc(p.url)}" alt="Foto real" loading="lazy"><figcaption>${esc(autor(p.attr))} · <a href="${

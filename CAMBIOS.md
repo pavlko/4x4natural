@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.301 · uy.331 · sierra.aula.301
+En la ficha grande, las fotos reales ya no dejan una sola foto suelta en la última fila: en la compu van las cuatro en una fila y en el celular (vertical u horizontal) van de a dos.
+
 ## sierra.300 · uy.330 · sierra.aula.300
 Primeras fotos reales elegidas: el tero y el carpincho ya muestran cuatro fotos de iNaturalist en su ficha grande, con el autor y la licencia en castellano y un link a cada foto.
 

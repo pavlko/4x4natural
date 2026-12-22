@@ -804,3 +804,6 @@ La versión vigente es index.html (lista como app instalable).
 - comun/fotos-reales.json con las primeras elecciones (tero y carpincho, 4 cada uno).
 - ficha-grande.js: la atribución de iNaturalist se traduce («some rights reserved» → «algunos derechos reservados») y se le saca «uploaded by…»; las fotos sin observación enlazan a inaturalist.org/photos/<id>.
 - Herramientas en el repo: herramientas/recorrido/ (capturas del recorrido en tres pantallas y armado del documento; ver su LEEME) y herramientas/fotos-reales-especies.py (regenera la lista de especies de fotos-reales.html desde el juego armado).
+
+## sierra.301 · uy.331 · sierra.aula.301
+- ficha-grande.js: .fgGrid lleva la clase n1…n4 según cuántas fotos hay; CSS: n1 una columna (máx. 480 px), n2-n4 dos columnas, y desde 900 px de ancho n3 en tres y n4 en cuatro.
