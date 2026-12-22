@@ -788,3 +788,6 @@ La versión vigente es index.html (lista como app instalable).
 
 ## sierra.296 · uy.326 · sierra.aula.296
 - acomodar(): conjunto de PC y horizontal en orden [#resetBtn, #bSnd, #camMode].
+
+## sierra.297 · uy.327 · sierra.aula.297
+- acomodar(): caso nuevo `grande` (táctil, ni celular horizontal ≤520 de alto ni vertical ≤700 de ancho): el conjunto va como en PC, a la derecha de #gauge y centrado con él; la fila de modos sigue arrancando en x 12, encima del volante.

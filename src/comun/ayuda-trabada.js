@@ -642,7 +642,11 @@ if ('ontouchstart' in window || navigator.maxTouchPoints > 0) {
       modosAbajo = null;
     // conjunto Recargar · Sonido · Seguir
     const grupo = [reset, sonido, seguir].filter(seVe);
-    if (!tactil || apaisado) {
+    // pantalla táctil grande (compu con touch, tablet): volante encima del cuentakilómetros como en el
+    // celular horizontal, pero con lugar de sobra: el conjunto va a la derecha del cuentakilómetros y
+    // los modos quedan encima del volante
+    const grande = tactil && !apaisado && !vertical;
+    if (!tactil || apaisado || grande) {
       {
         const gg = sinG ? gv : g;
         let x = gg.right + 10;

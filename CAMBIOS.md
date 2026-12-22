@@ -2,6 +2,9 @@
 
 Lo nuevo del juego, de lo más reciente a lo más viejo. El detalle técnico está en [CAMBIOS-TECNICO.md](CAMBIOS-TECNICO.md).
 
+## sierra.297 · uy.327 · sierra.aula.297
+En pantallas táctiles grandes (una compu con pantalla o touchpad que el navegador toma como táctil, o una tablet), Recargar, Sonido y Seguir van en fila a la derecha del cuentakilómetros, como en la compu, y ya no quedan detrás del volante ni repartidos por la pantalla.
+
 ## sierra.296 · uy.326 · sierra.aula.296
 En la compu y en el celular horizontal el orden abajo queda Recargar, Sonido y Seguir: Sonido siempre antes que Seguir cuando van en la misma línea.
 
